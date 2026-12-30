@@ -5606,8 +5606,8 @@ Lindistatud jaanuaris 1994. Eetris 27.02.1994.
       <itunes:explicit>no</itunes:explicit>
     </item>
     <item>
-      <title>KUULDEMÄNG. Veneetsia geto</title>
-      <itunes:title>KUULDEMÄNG. Veneetsia geto</itunes:title>
+      <title>KUULDEMÄNG. Barbro Holmberg, Eira Johansson. Veneetsia geto</title>
+      <itunes:title>KUULDEMÄNG. Barbro Holmberg, Eira Johansson. Veneetsia geto</itunes:title>
       <description>Dokumentaalkuuldemäng (feature) "Veneetsia geto". Autorid Barbro Holmberg, Eira Johansson. 
 Dokumentaalkuuldemäng maailma vanimast getost võitis esikoha festivalil Prix Futura Berlin 1991 feature kategoorias.
 Tõlge Mari Tuulik. Lavastaja Härmo Saarm. Helirežissöör Külliki Valdma. Toimetaja Pille-Riin Purje. 
@@ -5826,10 +5826,18 @@ Salvestatud märtsis 1993. Eetris 02.05.1993.</itunes:summary>
       <itunes:explicit>no</itunes:explicit>
     </item>
     <item>
-      <title>KUULDEMÄNG. Häiritud elu</title>
-      <itunes:title>KUULDEMÄNG. Häiritud elu</itunes:title>
-      <description>Kuuldemäng "Häiritud elu". Autor Wolfgang Schiffer. Tõlkija Vilma Jürisalu. Režissöör Astrid Relve. Helirežissöör Külliki Valdma. Muusikaline kujundaja Silja Vahuri. Toimetaja Mari Tuulik. Osades: Andrus Vaarik (raadioreporter Guido Schneider); Maria Klenskaja (Monika); Harri Jänes (psühhiaater doktor Beckermann); Ines Aru (proua Rosenbach); Anne Margiste (proua Mavissen); Silvia Laidla (Monika ema). Lindistatud veebruaris 1993. Eetris 28.03.1993.</description>
-      <itunes:summary>Kuuldemäng "Häiritud elu". Autor Wolfgang Schiffer. Tõlkija Vilma Jürisalu. Režissöör Astrid Relve. Helirežissöör Külliki Valdma. Muusikaline kujundaja Silja Vahuri. Toimetaja Mari Tuulik. Osades: Andrus Vaarik (raadioreporter Guido Schneider); Maria Klenskaja (Monika); Harri Jänes (psühhiaater doktor Beckermann); Ines Aru (proua Rosenbach); Anne Margiste (proua Mavissen); Silvia Laidla (Monika ema). Lindistatud veebruaris 1993. Eetris 28.03.1993.</itunes:summary>
+      <title>KUULDEMÄNG. Wolfgang Schiffer. Häiritud elu</title>
+      <itunes:title>KUULDEMÄNG. Wolfgang Schiffer. Häiritud elu</itunes:title>
+      <description>Kuuldemäng "Häiritud elu". Autor Wolfgang Schiffer. 
+Teemaks meedia eetika. Võõraste elude häirijaks on raadioreporter Guido Schneider, kelle saatesari "Juhtum elust meie kõrval". Tema "uurimisobjektiks" on psüühiliste häiretega naine Monika. Monika jaoks on kohtumine Guidoga sündmus, kuid Guido suhtub temasse kui saatematerjali ja see süvendab naise skisofreeniat. 
+Tõlkija Vilma Jürisalu. Režissöör Astrid Relve. Helirežissöör Külliki Valdma. Muusikaline kujundaja Silja Vahuri. Toimetaja Mari Tuulik. Osades: Andrus Vaarik (raadioreporter Guido Schneider); Maria Klenskaja (Monika); Harri Jänes (psühhiaater doktor Beckermann); Ines Aru (proua Rosenbach); Anne Margiste (proua Mavissen); Silvia Laidla (Monika ema). 
+Algusteadustusega. 
+Lindistatud veebruaris 1993. Eetris 28.03.1993.</description>
+      <itunes:summary>Kuuldemäng "Häiritud elu". Autor Wolfgang Schiffer. 
+Teemaks meedia eetika. Võõraste elude häirijaks on raadioreporter Guido Schneider, kelle saatesari "Juhtum elust meie kõrval". Tema "uurimisobjektiks" on psüühiliste häiretega naine Monika. Monika jaoks on kohtumine Guidoga sündmus, kuid Guido suhtub temasse kui saatematerjali ja see süvendab naise skisofreeniat. 
+Tõlkija Vilma Jürisalu. Režissöör Astrid Relve. Helirežissöör Külliki Valdma. Muusikaline kujundaja Silja Vahuri. Toimetaja Mari Tuulik. Osades: Andrus Vaarik (raadioreporter Guido Schneider); Maria Klenskaja (Monika); Harri Jänes (psühhiaater doktor Beckermann); Ines Aru (proua Rosenbach); Anne Margiste (proua Mavissen); Silvia Laidla (Monika ema). 
+Algusteadustusega. 
+Lindistatud veebruaris 1993. Eetris 28.03.1993.</itunes:summary>
       <pubDate>Sun, 28 Mar 1993 00:00:00 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kuuldemang-hairitud-elu</link>
       <guid isPermaLink="false">kuuldemang-kuuldemang-hairitud-elu</guid>
@@ -6508,11 +6516,13 @@ Režissöör Aare Toikka. Muusikaline kujundaja ja helirežissöör Virve Pulver
       <itunes:explicit>no</itunes:explicit>
     </item>
     <item>
-      <title>KUULDEMÄNG. Pirgu mälukillu arhiiv. Eestlaste kaotused</title>
-      <itunes:title>KUULDEMÄNG. Pirgu mälukillu arhiiv. Eestlaste kaotused</itunes:title>
-      <description>Pirgu mälukillu arhiiv. Eestlaste kaotused (juuni 1940 - august 1941). Uno Melli päevikut loeb Viktor Lanberg. Intervjuud esitab Aksel Orav. Hääli minevikust esitavad Salme Reek, Tanel Lään ja Raimo Pass. 
+      <title>KUULDEMÄNG. Pirgu mälukillu arhiiv. 06</title>
+      <itunes:title>KUULDEMÄNG. Pirgu mälukillu arhiiv. 06</itunes:title>
+      <description>Pirgu mälukillu arhiiv VI. 
+Eestlaste kaotused (juuni 1940 - august 1941). Uno Melli päevikut loeb Viktor Lanberg. Intervjuud esitab Aksel Orav. Hääli minevikust esitavad Salme Reek, Tanel Lään ja Raimo Pass. 
 Salvestatud juunis 1991. Eetris 14.06.1991.</description>
-      <itunes:summary>Pirgu mälukillu arhiiv. Eestlaste kaotused (juuni 1940 - august 1941). Uno Melli päevikut loeb Viktor Lanberg. Intervjuud esitab Aksel Orav. Hääli minevikust esitavad Salme Reek, Tanel Lään ja Raimo Pass. 
+      <itunes:summary>Pirgu mälukillu arhiiv VI. 
+Eestlaste kaotused (juuni 1940 - august 1941). Uno Melli päevikut loeb Viktor Lanberg. Intervjuud esitab Aksel Orav. Hääli minevikust esitavad Salme Reek, Tanel Lään ja Raimo Pass. 
 Salvestatud juunis 1991. Eetris 14.06.1991.</itunes:summary>
       <pubDate>Fri, 14 Jun 1991 00:00:00 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kuuldemang-pirgu-malukillu-arhiiv-eestlaste-kaotused</link>
@@ -6628,16 +6638,16 @@ Inglise keelest tõlkinud, lavastanud ja raadiole seadnud Einar Kraut. Muusikali
       <itunes:explicit>no</itunes:explicit>
     </item>
     <item>
-      <title>KUULDEMÄNG. Pirgu mälukillu arhiiv. V</title>
-      <itunes:title>KUULDEMÄNG. Pirgu mälukillu arhiiv. V</itunes:title>
+      <title>KUULDEMÄNG. Pirgu mälukillu arhiiv. 05</title>
+      <itunes:title>KUULDEMÄNG. Pirgu mälukillu arhiiv. 05</itunes:title>
       <description>Pirgu mälukillu arhiiv V. Küüditamise päev. 
 Märtsiküüditamine 1949. 
-Esineb Pirgu Laulu- ja Näitemängu Seltskond: Merle Karusoo, Marko Matvere, Jaak Johanson, hääled Pirgu arhiivilindilt. 
+Esineb Pirgu Laulu- ja Näitemängu Seltskond: Merle Karusoo, Marko Matvere, Jaak Johanson, dokumentaalmeenutused Pirgu mälusektori arhiivilindilt. Autor ja režissöör Merle Karusoo. 
 Salvestatud märtsis 1991. Eetris 23.03.1991.
 Fotograaf: Josing Ülo | Võttekuupäev 23.05.1991</description>
       <itunes:summary>Pirgu mälukillu arhiiv V. Küüditamise päev. 
 Märtsiküüditamine 1949. 
-Esineb Pirgu Laulu- ja Näitemängu Seltskond: Merle Karusoo, Marko Matvere, Jaak Johanson, hääled Pirgu arhiivilindilt. 
+Esineb Pirgu Laulu- ja Näitemängu Seltskond: Merle Karusoo, Marko Matvere, Jaak Johanson, dokumentaalmeenutused Pirgu mälusektori arhiivilindilt. Autor ja režissöör Merle Karusoo. 
 Salvestatud märtsis 1991. Eetris 23.03.1991.
 Fotograaf: Josing Ülo | Võttekuupäev 23.05.1991</itunes:summary>
       <pubDate>Sat, 23 Mar 1991 00:00:00 -0000</pubDate>
@@ -6648,8 +6658,8 @@ Fotograaf: Josing Ülo | Võttekuupäev 23.05.1991</itunes:summary>
       <itunes:explicit>no</itunes:explicit>
     </item>
     <item>
-      <title>KUULDEMÄNG. Pirgu mälukillu arhiiv. IV</title>
-      <itunes:title>KUULDEMÄNG. Pirgu mälukillu arhiiv. IV</itunes:title>
+      <title>KUULDEMÄNG. Pirgu mälukillu arhiiv. 04</title>
+      <itunes:title>KUULDEMÄNG. Pirgu mälukillu arhiiv. 04</itunes:title>
       <description>Pirgu mälukillu arhiiv IV. Pommitamise päev. 
 Vaatleb eestlaste ajaloo traagilist päeva: 9. märtsi 1944. 
 Saate autor ja lavastaja Merle Karusoo on sündinud 1. juulil 1944. 
@@ -6668,8 +6678,8 @@ Salvestatud veebruaris 1991. Eetris 09.03.1991.</itunes:summary>
       <itunes:explicit>no</itunes:explicit>
     </item>
     <item>
-      <title>KUULDEMÄNG. Pirgu mälukillu arhiiv. III</title>
-      <itunes:title>KUULDEMÄNG. Pirgu mälukillu arhiiv. III</itunes:title>
+      <title>KUULDEMÄNG. Pirgu mälukillu arhiiv. 03</title>
+      <itunes:title>KUULDEMÄNG. Pirgu mälukillu arhiiv. 03</itunes:title>
       <description>Pirgu mälukillu arhiiv III, ENSV 18-aastased Anno Domini 1981 teine saade. Esineb Pirgu Laulu- ja Näitemängu Seltskond: Merle Karusoo, Anu Lamp, Marko Matvere, Katrin Saukas, Jaak ja Mart Johanson. 
 Salvestatud jaanuaris 1991. Eetris 23.02.1991.</description>
       <itunes:summary>Pirgu mälukillu arhiiv III, ENSV 18-aastased Anno Domini 1981 teine saade. Esineb Pirgu Laulu- ja Näitemängu Seltskond: Merle Karusoo, Anu Lamp, Marko Matvere, Katrin Saukas, Jaak ja Mart Johanson. 
@@ -6700,8 +6710,8 @@ Tõlkija Kulle Raig. Režissöör Astrid Relve. Helirežissöör ja helioperaato
       <itunes:explicit>no</itunes:explicit>
     </item>
     <item>
-      <title>KUULDEMÄNG. Pirgu mälukillu arhiiv. II</title>
-      <itunes:title>KUULDEMÄNG. Pirgu mälukillu arhiiv. II</itunes:title>
+      <title>KUULDEMÄNG. Pirgu mälukillu arhiiv. 02</title>
+      <itunes:title>KUULDEMÄNG. Pirgu mälukillu arhiiv. 02</itunes:title>
       <description>Pirgu mälukillu arhiiv II, ENSV 18-aastased Anno Domini 1981 esimene saade. Esineb Pirgu Laulu- ja Näitemängu Seltskond: Merle Karusoo, Viive Ruus, Marko Matvere, Katrin Saukas, Jaak ja Mart Johanson, Sulev Teppart. 
 Salvestatud jaanuaris 1991. Eetris 09.02.1991.</description>
       <itunes:summary>Pirgu mälukillu arhiiv II, ENSV 18-aastased Anno Domini 1981 esimene saade. Esineb Pirgu Laulu- ja Näitemängu Seltskond: Merle Karusoo, Viive Ruus, Marko Matvere, Katrin Saukas, Jaak ja Mart Johanson, Sulev Teppart. 
@@ -6714,8 +6724,8 @@ Salvestatud jaanuaris 1991. Eetris 09.02.1991.</itunes:summary>
       <itunes:explicit>no</itunes:explicit>
     </item>
     <item>
-      <title>KUULDEMÄNG. Pirgu mälukillu arhiiv. I</title>
-      <itunes:title>KUULDEMÄNG. Pirgu mälukillu arhiiv. I</itunes:title>
+      <title>KUULDEMÄNG. Pirgu mälukillu arhiiv. 01</title>
+      <itunes:title>KUULDEMÄNG. Pirgu mälukillu arhiiv. 01</itunes:title>
       <description>Pirgu mälukillu arhiiv I, esineb Pirgu Laulu- ja Näitemängu Seltskond: Merle Karusoo, Marko Matvere, Katrin Saukas, Jaak ja Mart Johanson, Sulev Teppart. 
 Salvestatud jaanuaris 1991. Eetris 26.01.1991.</description>
       <itunes:summary>Pirgu mälukillu arhiiv I, esineb Pirgu Laulu- ja Näitemängu Seltskond: Merle Karusoo, Marko Matvere, Katrin Saukas, Jaak ja Mart Johanson, Sulev Teppart. 
@@ -7986,10 +7996,14 @@ Tõlkija: Piret Saluri. Režissöör: Heino Kulvere. Toimetaja: Mari Tuulik. Muu
       <itunes:explicit>no</itunes:explicit>
     </item>
     <item>
-      <title>KUULDEMÄNG. Müts põleb</title>
-      <itunes:title>KUULDEMÄNG. Müts põleb</itunes:title>
-      <description>Kuuldemäng "Müts põleb". Autor Kazys Saja. Tõlkija Tiina Juodkiene. Režissöör ja raadiole seadja Astrid Relve. Helirežissöör Aino Lauri. Helioperaator Urve Marka. Heliinsener Jaan Tagaväli. Muusikaline kujundaja Jaak Ojakäär. Toimetaja Mari Tuulik.Osades: Maila Rästas (Regina); Gunnar Kilgas (Eduardas Muraška), Velda Otsus (Hortenzija); Anniki Kalmet (Irma); Heino Torga (Tundmatu); Jüri Karindi (I mees); Peeter Tedre (II mees), Milvi Jürgenson (Antonina). Eetris 28.02.1987.</description>
-      <itunes:summary>Kuuldemäng "Müts põleb". Autor Kazys Saja. Tõlkija Tiina Juodkiene. Režissöör ja raadiole seadja Astrid Relve. Helirežissöör Aino Lauri. Helioperaator Urve Marka. Heliinsener Jaan Tagaväli. Muusikaline kujundaja Jaak Ojakäär. Toimetaja Mari Tuulik.Osades: Maila Rästas (Regina); Gunnar Kilgas (Eduardas Muraška), Velda Otsus (Hortenzija); Anniki Kalmet (Irma); Heino Torga (Tundmatu); Jüri Karindi (I mees); Peeter Tedre (II mees), Milvi Jürgenson (Antonina). Eetris 28.02.1987.</itunes:summary>
+      <title>KUULDEMÄNG. Kazys Saja. Müts põleb</title>
+      <itunes:title>KUULDEMÄNG. Kazys Saja. Müts põleb</itunes:title>
+      <description>Kuuldemäng "Müts põleb". Autor Kazys Saja. 
+Satiiriline sulikomöödia. Juhtiva kaubandustöötaja koju ilmub hoiataja, et miilits tulemas. Kodus on majaproua, tema sahkerdaja sõbranje, iseteadev ämm ja tütar. Hakatakse kraami kokku pakkima, õues vastas kaks meest, kes kohvri "konfiskeerivad". Aga need polnudki miilitsad. Loo lõpetab pahaendeline uksekell. 
+Tõlkija Tiina Juodkiene. Režissöör ja raadiole seadja Astrid Relve. Helirežissöör Aino Lauri. Helioperaator Urve Marka. Heliinsener Jaan Tagaväli. Muusikaline kujundaja Jaak Ojakäär. Toimetaja Mari Tuulik.Osades: Maila Rästas (Regina); Gunnar Kilgas (Eduardas Muraška), Velda Otsus (Hortenzija); Anniki Kalmet (Irma); Heino Torga (Tundmatu); Jüri Karindi (I mees); Peeter Tedre (II mees), Milvi Jürgenson (Antonina). Eetris 28.02.1987.</description>
+      <itunes:summary>Kuuldemäng "Müts põleb". Autor Kazys Saja. 
+Satiiriline sulikomöödia. Juhtiva kaubandustöötaja koju ilmub hoiataja, et miilits tulemas. Kodus on majaproua, tema sahkerdaja sõbranje, iseteadev ämm ja tütar. Hakatakse kraami kokku pakkima, õues vastas kaks meest, kes kohvri "konfiskeerivad". Aga need polnudki miilitsad. Loo lõpetab pahaendeline uksekell. 
+Tõlkija Tiina Juodkiene. Režissöör ja raadiole seadja Astrid Relve. Helirežissöör Aino Lauri. Helioperaator Urve Marka. Heliinsener Jaan Tagaväli. Muusikaline kujundaja Jaak Ojakäär. Toimetaja Mari Tuulik.Osades: Maila Rästas (Regina); Gunnar Kilgas (Eduardas Muraška), Velda Otsus (Hortenzija); Anniki Kalmet (Irma); Heino Torga (Tundmatu); Jüri Karindi (I mees); Peeter Tedre (II mees), Milvi Jürgenson (Antonina). Eetris 28.02.1987.</itunes:summary>
       <pubDate>Sat, 28 Feb 1987 00:00:00 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kuuldemang-muts-poleb</link>
       <guid isPermaLink="false">kuuldemang-kuuldemang-muts-poleb</guid>
@@ -7998,10 +8012,14 @@ Tõlkija: Piret Saluri. Režissöör: Heino Kulvere. Toimetaja: Mari Tuulik. Muu
       <itunes:explicit>no</itunes:explicit>
     </item>
     <item>
-      <title>KUULDEMÄNG. Naine lahkub läbi vihma</title>
-      <itunes:title>KUULDEMÄNG. Naine lahkub läbi vihma</itunes:title>
-      <description>Kuuldemäng "Naine lahkub läbi vihma". Autor Kazys Saja. Tõlkija Tiina Juodkiene. Režissöör ja raadiole seadja Astrid Relve. Helirežissöör Aino Lauri. Helioperaator Urve Marka. Heliinsener Jaan Tagaväli. Muusikaline kujundaja Jaak Ojakäär. Toimetaja Mari Tuulik. Osades: Ain Lutsepp (Tadas); Anu Lamp (Adele); Ilmar Tammur (Isa). NB! 11. minutil tugev moonutus! Eetris 28.02.1987.</description>
-      <itunes:summary>Kuuldemäng "Naine lahkub läbi vihma". Autor Kazys Saja. Tõlkija Tiina Juodkiene. Režissöör ja raadiole seadja Astrid Relve. Helirežissöör Aino Lauri. Helioperaator Urve Marka. Heliinsener Jaan Tagaväli. Muusikaline kujundaja Jaak Ojakäär. Toimetaja Mari Tuulik. Osades: Ain Lutsepp (Tadas); Anu Lamp (Adele); Ilmar Tammur (Isa). NB! 11. minutil tugev moonutus! Eetris 28.02.1987.</itunes:summary>
+      <title>KUULDEMÄNG. Kazys Saja. Naine lahkub läbi vihma</title>
+      <itunes:title>KUULDEMÄNG. Kazys Saja. Naine lahkub läbi vihma</itunes:title>
+      <description>Kuuldemäng "Naine lahkub läbi vihma". Autor Kazys Saja. 
+Joodik mees ajas inimese alla ja põgenes sündmuskohalt. Kodus hakkab tal hirm, et äkki sõitis otsa oma lihasele isale, kes läks viina järele. Aga isa jõuab koju, selgub, et tema oligi teel, aga jumal hoidis joodikut, ajab isegi pudel jäi terveks... Isa ja poeg hakkavad viina viskama. Naine võtab sülelapse ja läheb ära, suutmata seda elu enam taluda. 
+Tõlkija Tiina Juodkiene. Režissöör ja raadiole seadja Astrid Relve. Helirežissöör Aino Lauri. Helioperaator Urve Marka. Heliinsener Jaan Tagaväli. Muusikaline kujundaja Jaak Ojakäär. Toimetaja Mari Tuulik. Osades: Ain Lutsepp (Tadas); Anu Lamp (Adele); Ilmar Tammur (Isa). NB! 11. minutil tugev moonutus! Eetris 28.02.1987.</description>
+      <itunes:summary>Kuuldemäng "Naine lahkub läbi vihma". Autor Kazys Saja. 
+Joodik mees ajas inimese alla ja põgenes sündmuskohalt. Kodus hakkab tal hirm, et äkki sõitis otsa oma lihasele isale, kes läks viina järele. Aga isa jõuab koju, selgub, et tema oligi teel, aga jumal hoidis joodikut, ajab isegi pudel jäi terveks... Isa ja poeg hakkavad viina viskama. Naine võtab sülelapse ja läheb ära, suutmata seda elu enam taluda. 
+Tõlkija Tiina Juodkiene. Režissöör ja raadiole seadja Astrid Relve. Helirežissöör Aino Lauri. Helioperaator Urve Marka. Heliinsener Jaan Tagaväli. Muusikaline kujundaja Jaak Ojakäär. Toimetaja Mari Tuulik. Osades: Ain Lutsepp (Tadas); Anu Lamp (Adele); Ilmar Tammur (Isa). NB! 11. minutil tugev moonutus! Eetris 28.02.1987.</itunes:summary>
       <pubDate>Sat, 28 Feb 1987 00:00:00 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kuuldemang-naine-lahkub-labi-vihma</link>
       <guid isPermaLink="false">kuuldemang-kuuldemang-naine-lahkub-labi-vihma</guid>
@@ -8146,16 +8164,16 @@ Eetris 27.12.1986.</itunes:summary>
       <itunes:explicit>no</itunes:explicit>
     </item>
     <item>
-      <title>KUULDEMÄNG. Kelle seadus?</title>
-      <itunes:title>KUULDEMÄNG. Kelle seadus?</itunes:title>
-      <description>Kuuldemäng "Kelle seadus?". Autor Erzsebet Galgoczi. 
+      <title>KUULDEMÄNG. Erzsébet Galgóczi. Kelle seadus?</title>
+      <itunes:title>KUULDEMÄNG. Erzsébet Galgóczi. Kelle seadus?</itunes:title>
+      <description>Kuuldemäng "Kelle seadus?". Autor Erzsébet Galgóczi. 
 Noor edasipüüdlik miilitsa-reamees järgib kuulekalt ja innukalt seadust ja jõuab jälile vargusele. Aga tubli miilitsa tee ristub kooperatiivi esimehega, kes on läbinisti korrumpeerunud, ent kellel on kena tütar. Kas noort seadusesilma annab mõjutada? 
 Tõlkija Leidi Veskis. Raadiole seadja Mari Tuulik. Režissöör Tanel Lään. Toimetaja Aili Lemmik. Muusikaline kujundaja Jaak Ojakäär. Helirežissöör Aino Lauri. Helioperaator Urve Marka. 
 Osades: 
 Peeter Kard (Mate); Siina Üksküla (Rozsika); Juta Tints-Ild (Zsoka); Jüri Vlassov (Andris); Artur Ots (Miilitsajaoskonna ülem); Aare Laanemets (Komitaadi miilitsakapten); Andres Ild (Gönczi); Enn Keerd (Ubul); Lembit Mägedi (Dönci); Jaak Hein (Mikos); Elmar Trink (Autojuht); Margus Oopkaup (Transporditööline). Episoodides: Mihkel Smeljanski, Rein Laos, Aire Johanson, Merike Tatsi. 
 Lindistatud juulis 1986. Eetris 09.10.1986. 
 Ümbervõte lintidelt PAS-4089 (1-2) Priit Kuulberg juuni 2013.</description>
-      <itunes:summary>Kuuldemäng "Kelle seadus?". Autor Erzsebet Galgoczi. 
+      <itunes:summary>Kuuldemäng "Kelle seadus?". Autor Erzsébet Galgóczi. 
 Noor edasipüüdlik miilitsa-reamees järgib kuulekalt ja innukalt seadust ja jõuab jälile vargusele. Aga tubli miilitsa tee ristub kooperatiivi esimehega, kes on läbinisti korrumpeerunud, ent kellel on kena tütar. Kas noort seadusesilma annab mõjutada? 
 Tõlkija Leidi Veskis. Raadiole seadja Mari Tuulik. Režissöör Tanel Lään. Toimetaja Aili Lemmik. Muusikaline kujundaja Jaak Ojakäär. Helirežissöör Aino Lauri. Helioperaator Urve Marka. 
 Osades: 
@@ -10678,8 +10696,12 @@ Lindistatud 16.06.1981. Eetris 05.09.1981. PSST-2954 (1-2)</itunes:summary>
     <item>
       <title>KUULDEMÄNG. Agatha Christie. Süüdistuse tunnistaja. 05</title>
       <itunes:title>KUULDEMÄNG. Agatha Christie. Süüdistuse tunnistaja. 05</itunes:title>
-      <description>Kuuldemäng "Süüdistuse tunnistaja" V osa, autor Agatha Christie. Osades: Ita Ever (Romaine); Heino Mandri (Sir Wilfried Roberts); Gunnar Kilgas (Mister Mayhew); Jüri Krjukov (Leonard Vole); Salme Reek (Janet Mackenzie); Urmas Kibuspuu (Hearne); Tõnu Aav (Mister Myers); Einar Kraut (Kohtunik); Tõnu Mikiver (Kohtuteener); Tanel Lään (Politseinik); Aare Laanemets (Doktor); Maria Klenskaja (Greta); Igor Kurve (Carter); Anne Paluver (Tüdruk); Helle Laas (Naine). Salvestatud juunis 1981. Eetris 14.08.1981.</description>
-      <itunes:summary>Kuuldemäng "Süüdistuse tunnistaja" V osa, autor Agatha Christie. Osades: Ita Ever (Romaine); Heino Mandri (Sir Wilfried Roberts); Gunnar Kilgas (Mister Mayhew); Jüri Krjukov (Leonard Vole); Salme Reek (Janet Mackenzie); Urmas Kibuspuu (Hearne); Tõnu Aav (Mister Myers); Einar Kraut (Kohtunik); Tõnu Mikiver (Kohtuteener); Tanel Lään (Politseinik); Aare Laanemets (Doktor); Maria Klenskaja (Greta); Igor Kurve (Carter); Anne Paluver (Tüdruk); Helle Laas (Naine). Salvestatud juunis 1981. Eetris 14.08.1981.</itunes:summary>
+      <description>Kuuldemäng "Süüdistuse tunnistaja" V osa, autor Agatha Christie. 
+Rikka vana daami mõrvas süüdistatav noormees Leonard Vole on võitnud advokaadi poolehoiu. Aga Vole'i abikaasa Romaine, välismaalanna, kes oli varem näitleja, tunnistab mehe vastu. Ootamatult ilmub salapärane ja tahumatu looritatud naine, kel on kaalukaid asitõendeid Romaine vastu. 
+Osades: Ita Ever (Romaine); Heino Mandri (Sir Wilfried Roberts); Gunnar Kilgas (Mister Mayhew); Jüri Krjukov (Leonard Vole); Salme Reek (Janet Mackenzie); Urmas Kibuspuu (Hearne); Tõnu Aav (Mister Myers); Einar Kraut (Kohtunik); Tõnu Mikiver (Kohtuteener); Tanel Lään (Politseinik); Aare Laanemets (Doktor); Maria Klenskaja (Greta); Igor Kurve (Carter); Anne Paluver (Tüdruk); Helle Laas (Naine). Salvestatud juunis 1981. Eetris 14.08.1981.</description>
+      <itunes:summary>Kuuldemäng "Süüdistuse tunnistaja" V osa, autor Agatha Christie. 
+Rikka vana daami mõrvas süüdistatav noormees Leonard Vole on võitnud advokaadi poolehoiu. Aga Vole'i abikaasa Romaine, välismaalanna, kes oli varem näitleja, tunnistab mehe vastu. Ootamatult ilmub salapärane ja tahumatu looritatud naine, kel on kaalukaid asitõendeid Romaine vastu. 
+Osades: Ita Ever (Romaine); Heino Mandri (Sir Wilfried Roberts); Gunnar Kilgas (Mister Mayhew); Jüri Krjukov (Leonard Vole); Salme Reek (Janet Mackenzie); Urmas Kibuspuu (Hearne); Tõnu Aav (Mister Myers); Einar Kraut (Kohtunik); Tõnu Mikiver (Kohtuteener); Tanel Lään (Politseinik); Aare Laanemets (Doktor); Maria Klenskaja (Greta); Igor Kurve (Carter); Anne Paluver (Tüdruk); Helle Laas (Naine). Salvestatud juunis 1981. Eetris 14.08.1981.</itunes:summary>
       <pubDate>Fri, 14 Aug 1981 00:00:00 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kuuldemang-suudistuse-tunnistaja-05</link>
       <guid isPermaLink="false">kuuldemang-kuuldemang-suudistuse-tunnistaja-05</guid>
@@ -10690,8 +10712,10 @@ Lindistatud 16.06.1981. Eetris 05.09.1981. PSST-2954 (1-2)</itunes:summary>
     <item>
       <title>KUULDEMÄNG. Agatha Christie. Süüdistuse tunnistaja. 04</title>
       <itunes:title>KUULDEMÄNG. Agatha Christie. Süüdistuse tunnistaja. 04</itunes:title>
-      <description>Kuuldemäng "Süüdistuse tunnistaja" IV osa, autor Agatha Christie. Osades: Ita Ever (Romaine); Heino Mandri (Sir Wilfried Roberts); Gunnar Kilgas (Mister Mayhew); Jüri Krjukov (Leonard Vole); Salme Reek (Janet Mackenzie); Urmas Kibuspuu (Hearne); Tõnu Aav (Mister Myers); Einar Kraut (Kohtunik); Tõnu Mikiver (Kohtuteener); Tanel Lään (Politseinik); Aare Laanemets (Doktor); Maria Klenskaja (Greta); Igor Kurve (Carter); Anne Paluver (Tüdruk); Helle Laas (Naine). Salvestatud juunis 1981. Eetris 13.08.1981.</description>
-      <itunes:summary>Kuuldemäng "Süüdistuse tunnistaja" IV osa, autor Agatha Christie. Osades: Ita Ever (Romaine); Heino Mandri (Sir Wilfried Roberts); Gunnar Kilgas (Mister Mayhew); Jüri Krjukov (Leonard Vole); Salme Reek (Janet Mackenzie); Urmas Kibuspuu (Hearne); Tõnu Aav (Mister Myers); Einar Kraut (Kohtunik); Tõnu Mikiver (Kohtuteener); Tanel Lään (Politseinik); Aare Laanemets (Doktor); Maria Klenskaja (Greta); Igor Kurve (Carter); Anne Paluver (Tüdruk); Helle Laas (Naine). Salvestatud juunis 1981. Eetris 13.08.1981.</itunes:summary>
+      <description>Kuuldemäng "Süüdistuse tunnistaja" IV osa, autor Agatha Christie. Sarmikas noormees Leonard Vole on kohtualune rikka vana daami mõrvaprotsessis. Ootamatult tunnistab Leonardi naine, välismaalanna, oma mehe vastu. 
+Osades: Ita Ever (Romaine); Heino Mandri (Sir Wilfried Roberts); Gunnar Kilgas (Mister Mayhew); Jüri Krjukov (Leonard Vole); Salme Reek (Janet Mackenzie); Urmas Kibuspuu (Hearne); Tõnu Aav (Mister Myers); Einar Kraut (Kohtunik); Tõnu Mikiver (Kohtuteener); Tanel Lään (Politseinik); Aare Laanemets (Doktor); Maria Klenskaja (Greta); Igor Kurve (Carter); Anne Paluver (Tüdruk); Helle Laas (Naine). Salvestatud juunis 1981. Eetris 13.08.1981.</description>
+      <itunes:summary>Kuuldemäng "Süüdistuse tunnistaja" IV osa, autor Agatha Christie. Sarmikas noormees Leonard Vole on kohtualune rikka vana daami mõrvaprotsessis. Ootamatult tunnistab Leonardi naine, välismaalanna, oma mehe vastu. 
+Osades: Ita Ever (Romaine); Heino Mandri (Sir Wilfried Roberts); Gunnar Kilgas (Mister Mayhew); Jüri Krjukov (Leonard Vole); Salme Reek (Janet Mackenzie); Urmas Kibuspuu (Hearne); Tõnu Aav (Mister Myers); Einar Kraut (Kohtunik); Tõnu Mikiver (Kohtuteener); Tanel Lään (Politseinik); Aare Laanemets (Doktor); Maria Klenskaja (Greta); Igor Kurve (Carter); Anne Paluver (Tüdruk); Helle Laas (Naine). Salvestatud juunis 1981. Eetris 13.08.1981.</itunes:summary>
       <pubDate>Thu, 13 Aug 1981 00:00:00 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kuuldemang-suudistuse-tunnistaja-04</link>
       <guid isPermaLink="false">kuuldemang-kuuldemang-suudistuse-tunnistaja-04</guid>
@@ -10742,8 +10766,10 @@ Salvestatud juunis 1981. Eetris 11.08.1981.</itunes:summary>
     <item>
       <title>KUULDEMÄNG. Agatha Christie. Süüdistuse tunnistaja. 01</title>
       <itunes:title>KUULDEMÄNG. Agatha Christie. Süüdistuse tunnistaja. 01</itunes:title>
-      <description>Kuuldemäng "Süüdistuse tunnistaja" I osa, autor Agatha Christie. Osades: Ita Ever (Romaine); Heino Mandri (Sir Wilfried Roberts); Gunnar Kilgas (Mister Mayhew); Jüri Krjukov (Leonard Vole); Salme Reek (Janet Mackenzie); Urmas Kibuspuu (Hearne); Tõnu Aav (Mister Myers); Einar Kraut (Kohtunik); Tõnu Mikiver (Kohtuteener); Tanel Lään (Politseinik); Aare Laanemets (Doktor); Maria Klenskaja (Greta); Igor Kurve (Carter); Anne Paluver (Tüdruk); Helle Laas (Naine). Salvestatud juunis 1981. Eetris 10.08.1981.</description>
-      <itunes:summary>Kuuldemäng "Süüdistuse tunnistaja" I osa, autor Agatha Christie. Osades: Ita Ever (Romaine); Heino Mandri (Sir Wilfried Roberts); Gunnar Kilgas (Mister Mayhew); Jüri Krjukov (Leonard Vole); Salme Reek (Janet Mackenzie); Urmas Kibuspuu (Hearne); Tõnu Aav (Mister Myers); Einar Kraut (Kohtunik); Tõnu Mikiver (Kohtuteener); Tanel Lään (Politseinik); Aare Laanemets (Doktor); Maria Klenskaja (Greta); Igor Kurve (Carter); Anne Paluver (Tüdruk); Helle Laas (Naine). Salvestatud juunis 1981. Eetris 10.08.1981.</itunes:summary>
+      <description>Kuuldemäng "Süüdistuse tunnistaja" I osa, autor Agatha Christie. Ootamatute pööretega kohtuprotsess, mille allhoovuseks armastuslugu. 
+Osades: Ita Ever (Romaine); Heino Mandri (Sir Wilfried Roberts); Gunnar Kilgas (Mister Mayhew); Jüri Krjukov (Leonard Vole); Salme Reek (Janet Mackenzie); Urmas Kibuspuu (Hearne); Tõnu Aav (Mister Myers); Einar Kraut (Kohtunik); Tõnu Mikiver (Kohtuteener); Tanel Lään (Politseinik); Aare Laanemets (Doktor); Maria Klenskaja (Greta); Igor Kurve (Carter); Anne Paluver (Tüdruk); Helle Laas (Naine). Salvestatud juunis 1981. Eetris 10.08.1981.</description>
+      <itunes:summary>Kuuldemäng "Süüdistuse tunnistaja" I osa, autor Agatha Christie. Ootamatute pööretega kohtuprotsess, mille allhoovuseks armastuslugu. 
+Osades: Ita Ever (Romaine); Heino Mandri (Sir Wilfried Roberts); Gunnar Kilgas (Mister Mayhew); Jüri Krjukov (Leonard Vole); Salme Reek (Janet Mackenzie); Urmas Kibuspuu (Hearne); Tõnu Aav (Mister Myers); Einar Kraut (Kohtunik); Tõnu Mikiver (Kohtuteener); Tanel Lään (Politseinik); Aare Laanemets (Doktor); Maria Klenskaja (Greta); Igor Kurve (Carter); Anne Paluver (Tüdruk); Helle Laas (Naine). Salvestatud juunis 1981. Eetris 10.08.1981.</itunes:summary>
       <pubDate>Mon, 10 Aug 1981 00:00:00 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kuuldemang-suudistuse-tunnistaja-01</link>
       <guid isPermaLink="false">kuuldemang-kuuldemang-suudistuse-tunnistaja-01</guid>
@@ -15440,16 +15466,16 @@ Salvestatud märtsis 1975. Eetris 05.04.1975. PS-2473</itunes:summary>
       <itunes:explicit>no</itunes:explicit>
     </item>
     <item>
-      <title>KUULDEMÄNG. Protsess eesli varju pärast. 02</title>
-      <itunes:title>KUULDEMÄNG. Protsess eesli varju pärast. 02</itunes:title>
+      <title>KUULDEMÄNG. Friedrich Dürrenmatt. Protsess eesli varju pärast. 02</title>
+      <itunes:title>KUULDEMÄNG. Friedrich Dürrenmatt. Protsess eesli varju pärast. 02</itunes:title>
       <description>Kuuldemäng "Protsess eesli varju pärast" 02. Autor Friedrich Dürrenmatt. 
-Satiiriline komöödia õigusemõistmisest. Kui hambaarst üürib eesli, kas talle kuulub siis ka eesli vari? 
+Satiiriline komöödia õigusemõistmisest, õiglusest ja sõgedusest. Kui hambaarst üürib eesli, kas talle kuulub siis ka eesli vari? Absurdini viidud kohtuprotsess. 
 Tõlkija Virve Aruoja. Režissöör Einar Kraut. Toimetaja Arvi Maasik. Helirežissöör Aino Lauri. Helioperaator Urve Marka. Osades: 
 Heino Mandri (Struthion, hambaarst); Rein Aren (Anthrax, eesliajaja); Einari Koppel (Tiphys, kapten); Astrid Lepa (Peleias, teenija); Laine Vaga (Krobyle, eesliajaja); Ago Saller (Physignatus, advokaat); Ines Aru (Idris, kapteni pruut); Endel Pärn (Agathyrsos, preester); Aksel Orav (Philippides, kohtunik); Jaanus Orgulas (Mastax, kiiversepp); Helle-Reet Helenurm (Telesis, tantsijanna); Gunnar Kilgas (Miltias, assessor); Vello Viisimaa (Polyphonus, advokaat); Mati Klooren (Strobylos, preester); Endel Simmermann (Loomakaitseseltsi esimees); Hermann Iila (Tsunftimeister); Eino Baskin (Thykidides, relvade aktsiaseltsi direktor); Jüri Karindi (turismiühingu esimees); Eduard Ralja (Marmori aktsiaseltsi direktor); Rein Kotkas (Makedoonia töölispartei agitaator); Kalju Karask (Senatipreester); Einar Kraut (Eesel). Episoodides: Helmut Vaag, Karl Kalkun, Ain Jürisson, Tõnu Mikk, Tõnu Saar, H. Paas, S. Tamm, Raik Raudmäe. 
 Lindistatud 10.11.1974. Eetris 15.02.1975. 
 Ümbervõte lintidelt PS-2449 (1-3) Priit Kuulberg jaanuar 2015.</description>
       <itunes:summary>Kuuldemäng "Protsess eesli varju pärast" 02. Autor Friedrich Dürrenmatt. 
-Satiiriline komöödia õigusemõistmisest. Kui hambaarst üürib eesli, kas talle kuulub siis ka eesli vari? 
+Satiiriline komöödia õigusemõistmisest, õiglusest ja sõgedusest. Kui hambaarst üürib eesli, kas talle kuulub siis ka eesli vari? Absurdini viidud kohtuprotsess. 
 Tõlkija Virve Aruoja. Režissöör Einar Kraut. Toimetaja Arvi Maasik. Helirežissöör Aino Lauri. Helioperaator Urve Marka. Osades: 
 Heino Mandri (Struthion, hambaarst); Rein Aren (Anthrax, eesliajaja); Einari Koppel (Tiphys, kapten); Astrid Lepa (Peleias, teenija); Laine Vaga (Krobyle, eesliajaja); Ago Saller (Physignatus, advokaat); Ines Aru (Idris, kapteni pruut); Endel Pärn (Agathyrsos, preester); Aksel Orav (Philippides, kohtunik); Jaanus Orgulas (Mastax, kiiversepp); Helle-Reet Helenurm (Telesis, tantsijanna); Gunnar Kilgas (Miltias, assessor); Vello Viisimaa (Polyphonus, advokaat); Mati Klooren (Strobylos, preester); Endel Simmermann (Loomakaitseseltsi esimees); Hermann Iila (Tsunftimeister); Eino Baskin (Thykidides, relvade aktsiaseltsi direktor); Jüri Karindi (turismiühingu esimees); Eduard Ralja (Marmori aktsiaseltsi direktor); Rein Kotkas (Makedoonia töölispartei agitaator); Kalju Karask (Senatipreester); Einar Kraut (Eesel). Episoodides: Helmut Vaag, Karl Kalkun, Ain Jürisson, Tõnu Mikk, Tõnu Saar, H. Paas, S. Tamm, Raik Raudmäe. 
 Lindistatud 10.11.1974. Eetris 15.02.1975. 
@@ -15462,16 +15488,16 @@ Lindistatud 10.11.1974. Eetris 15.02.1975.
       <itunes:explicit>no</itunes:explicit>
     </item>
     <item>
-      <title>KUULDEMÄNG. Protsess eesli varju pärast. 01</title>
-      <itunes:title>KUULDEMÄNG. Protsess eesli varju pärast. 01</itunes:title>
+      <title>KUULDEMÄNG. Friedrich Dürrenmatt. Protsess eesli varju pärast. 01</title>
+      <itunes:title>KUULDEMÄNG. Friedrich Dürrenmatt. Protsess eesli varju pärast. 01</itunes:title>
       <description>Kuuldemäng "Protsess eesli varju pärast" 01. Autor Friedrich Dürrenmatt. 
-Satiiriline komöödia õigusemõistmisest. Kui hambaarst üürib eesli, kas talle kuulub siis ka eesli vari? 
+Satiiriline komöödia õigusemõistmisest, õiglusest ja sõgedusest. Kui hambaarst üürib eesli, kas talle kuulub siis ka eesli vari? Absurdini viidud kohtuprotsess. 
 Tõlkija Virve Aruoja. Režissöör Einar Kraut. Toimetaja Arvi Maasik. Helirežissöör Aino Lauri. Helioperaator Urve Marka. Osades: 
 Heino Mandri (Struthion, hambaarst); Rein Aren (Anthrax, eesliajaja); Einari Koppel (Tiphys, kapten); Astrid Lepa (Peleias, teenija); Laine Vaga (Krobyle, eesliajaja); Ago Saller (Physignatus, advokaat); Ines Aru (Idris, kapteni pruut); Endel Pärn (Agathyrsos, preester); Aksel Orav (Philippides, kohtunik); Jaanus Orgulas (Mastax, kiiversepp); Helle-Reet Helenurm (Telesis, tantsijanna); Gunnar Kilgas (Miltias, assessor); Vello Viisimaa (Polyphonus, advokaat); Mati Klooren (Strobylos, preester); Endel Simmermann (Loomakaitseseltsi esimees); Hermann Iila (Tsunftimeister); Eino Baskin (Thykidides, relvade aktsiaseltsi direktor); Jüri Karindi (turismiühingu esimees); Eduard Ralja (Marmori aktsiaseltsi direktor); Rein Kotkas (Makedoonia töölispartei agitaator); Kalju Karask (Senatipreester); Einar Kraut (Eesel). Episoodides: Helmut Vaag, Karl Kalkun, Ain Jürisson, Tõnu Mikk, Tõnu Saar, H. Paas, S. Tamm, Raik Raudmäe. 
 Lindistatud 10.11.1974. Eetris 15.02.1975. 
 Ümbervõte lintidelt PS-2449 (1-3) Priit Kuulberg jaanaur 2015.</description>
       <itunes:summary>Kuuldemäng "Protsess eesli varju pärast" 01. Autor Friedrich Dürrenmatt. 
-Satiiriline komöödia õigusemõistmisest. Kui hambaarst üürib eesli, kas talle kuulub siis ka eesli vari? 
+Satiiriline komöödia õigusemõistmisest, õiglusest ja sõgedusest. Kui hambaarst üürib eesli, kas talle kuulub siis ka eesli vari? Absurdini viidud kohtuprotsess. 
 Tõlkija Virve Aruoja. Režissöör Einar Kraut. Toimetaja Arvi Maasik. Helirežissöör Aino Lauri. Helioperaator Urve Marka. Osades: 
 Heino Mandri (Struthion, hambaarst); Rein Aren (Anthrax, eesliajaja); Einari Koppel (Tiphys, kapten); Astrid Lepa (Peleias, teenija); Laine Vaga (Krobyle, eesliajaja); Ago Saller (Physignatus, advokaat); Ines Aru (Idris, kapteni pruut); Endel Pärn (Agathyrsos, preester); Aksel Orav (Philippides, kohtunik); Jaanus Orgulas (Mastax, kiiversepp); Helle-Reet Helenurm (Telesis, tantsijanna); Gunnar Kilgas (Miltias, assessor); Vello Viisimaa (Polyphonus, advokaat); Mati Klooren (Strobylos, preester); Endel Simmermann (Loomakaitseseltsi esimees); Hermann Iila (Tsunftimeister); Eino Baskin (Thykidides, relvade aktsiaseltsi direktor); Jüri Karindi (turismiühingu esimees); Eduard Ralja (Marmori aktsiaseltsi direktor); Rein Kotkas (Makedoonia töölispartei agitaator); Kalju Karask (Senatipreester); Einar Kraut (Eesel). Episoodides: Helmut Vaag, Karl Kalkun, Ain Jürisson, Tõnu Mikk, Tõnu Saar, H. Paas, S. Tamm, Raik Raudmäe. 
 Lindistatud 10.11.1974. Eetris 15.02.1975. 
@@ -16452,10 +16478,14 @@ Lindistatud septembris 1973. Eetris 01.12.1973. PS-2319</itunes:summary>
       <itunes:explicit>no</itunes:explicit>
     </item>
     <item>
-      <title>KUULDEMÄNG. Vaikimise mäng</title>
-      <itunes:title>KUULDEMÄNG. Vaikimise mäng</itunes:title>
-      <description>Kuuldemäng "Vaikimise mäng". Autor: Kazimierz Orloš. Tõlkija ja režissöör: Einar Kraut. Toimetaja: Arvi Maasik. Helirežissöör: Aino Lauri. Helioperaator: Urve Marka. Osades: Siina Üksküla (Naine); Aarne Üksküla (Mees); Arnold Sikkel (Vanamees). Lindistatud oktoobris 1973. Eetris 24.11.1973. Ümbervõte lindilt PS-2322 Priit Kuulberg märts 2014.</description>
-      <itunes:summary>Kuuldemäng "Vaikimise mäng". Autor: Kazimierz Orloš. Tõlkija ja režissöör: Einar Kraut. Toimetaja: Arvi Maasik. Helirežissöör: Aino Lauri. Helioperaator: Urve Marka. Osades: Siina Üksküla (Naine); Aarne Üksküla (Mees); Arnold Sikkel (Vanamees). Lindistatud oktoobris 1973. Eetris 24.11.1973. Ümbervõte lindilt PS-2322 Priit Kuulberg märts 2014.</itunes:summary>
+      <title>KUULDEMÄNG. Kazimierz Orłoś. Vaikimise mäng</title>
+      <itunes:title>KUULDEMÄNG. Kazimierz Orłoś. Vaikimise mäng</itunes:title>
+      <description>Kuuldemäng "Vaikimise mäng". Autor: Kazimierz Orłoś. 
+Mees ja naine sõidavad puhkuselt koju ja keeravad teele, kus nad aasta tagasi ajasid alla lapse ja sõitsid peatumata edasi. Nad on terve aasta vaikinud, nüüd teeb naine juttu kartusest, et poiss suri. Nad keeravad metsamajja sisse ja saavad vanaperemehelt teada, et lapselaps tõesti hukkus. Tugeva psühholoogilise pingega kuuldemäng. 
+Tõlkija ja režissöör: Einar Kraut. Toimetaja: Arvi Maasik. Helirežissöör: Aino Lauri. Helioperaator: Urve Marka. Osades: Siina Üksküla (Naine); Aarne Üksküla (Mees); Arnold Sikkel (Vanamees). Lindistatud oktoobris 1973. Eetris 24.11.1973. Ümbervõte lindilt PS-2322 Priit Kuulberg märts 2014.</description>
+      <itunes:summary>Kuuldemäng "Vaikimise mäng". Autor: Kazimierz Orłoś. 
+Mees ja naine sõidavad puhkuselt koju ja keeravad teele, kus nad aasta tagasi ajasid alla lapse ja sõitsid peatumata edasi. Nad on terve aasta vaikinud, nüüd teeb naine juttu kartusest, et poiss suri. Nad keeravad metsamajja sisse ja saavad vanaperemehelt teada, et lapselaps tõesti hukkus. Tugeva psühholoogilise pingega kuuldemäng. 
+Tõlkija ja režissöör: Einar Kraut. Toimetaja: Arvi Maasik. Helirežissöör: Aino Lauri. Helioperaator: Urve Marka. Osades: Siina Üksküla (Naine); Aarne Üksküla (Mees); Arnold Sikkel (Vanamees). Lindistatud oktoobris 1973. Eetris 24.11.1973. Ümbervõte lindilt PS-2322 Priit Kuulberg märts 2014.</itunes:summary>
       <pubDate>Sat, 24 Nov 1973 00:00:00 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kuuldemang-vaikimise-mang</link>
       <guid isPermaLink="false">kuuldemang-kuuldemang-vaikimise-mang</guid>
@@ -17440,10 +17470,14 @@ Režissöör Heino Kulvere. Helirežissöör Aino Lauri. Helioperaator Urve Mark
       <itunes:explicit>no</itunes:explicit>
     </item>
     <item>
-      <title>KUULDEMÄNG. Otstarve pühendab abinõu</title>
-      <itunes:title>KUULDEMÄNG. Otstarve pühendab abinõu</itunes:title>
-      <description>Kuuldemäng "Otstarve pühendab abinõu", autor Toivo Paikre. Režissöör Leo Martin. Muusikaline kujundaja Tõnis Kõrvits. Helirežissöörid Aino Lauri ja Vilhard Pilvisto. Helioperaator Urve Marka. Toimetaja Arvi Maasik. Osades: Mati Klooren (Frank); Endel Pärn (Peadirektor); Endel Simmermann (Asedirektor); Gunnar Kilgas (Peaspetsialist); Milvi Jürgenson (Eva); Velda Otsus (Arhivaar); Ain Jürisson (Toimetaja); Hans Kaldoja ja Ants Vain (Laborandid); Hermann Iila (Ajalehemüüja); Einar Kraut ja Astrid Relve (Klubikaaslased); Endel Nõmberg (Kaubmaja esindaja). Episoodides: Vello Pae, Urve Marka, Lembit Veri. Eetris 31.05.1972 ja 01.06.1972. PAS-2689 (1-2)</description>
-      <itunes:summary>Kuuldemäng "Otstarve pühendab abinõu", autor Toivo Paikre. Režissöör Leo Martin. Muusikaline kujundaja Tõnis Kõrvits. Helirežissöörid Aino Lauri ja Vilhard Pilvisto. Helioperaator Urve Marka. Toimetaja Arvi Maasik. Osades: Mati Klooren (Frank); Endel Pärn (Peadirektor); Endel Simmermann (Asedirektor); Gunnar Kilgas (Peaspetsialist); Milvi Jürgenson (Eva); Velda Otsus (Arhivaar); Ain Jürisson (Toimetaja); Hans Kaldoja ja Ants Vain (Laborandid); Hermann Iila (Ajalehemüüja); Einar Kraut ja Astrid Relve (Klubikaaslased); Endel Nõmberg (Kaubmaja esindaja). Episoodides: Vello Pae, Urve Marka, Lembit Veri. Eetris 31.05.1972 ja 01.06.1972. PAS-2689 (1-2)</itunes:summary>
+      <title>KUULDEMÄNG. Toivo Paikre. Otstarve pühendab abinõu</title>
+      <itunes:title>KUULDEMÄNG. Toivo Paikre. Otstarve pühendab abinõu</itunes:title>
+      <description>Kuuldemäng "Otstarve pühendab abinõu", autor Toivo Paikre. 
+Kapitalistlik firma tegeleb helivõltsingutega, paiskab müügile senitundmatu plaadi Caruso häälega, järgmiseks kavandab heliplaati Hitleri kõnega. Pettuse paljastab ajakirjanik, kes asub firmasse tööle elektrikuna. Kuigi juhtkond ta tabab ja helidega terroriseerib, pääseb mees põgenema ja paljastab võltsingud. 
+Režissöör Leo Martin. Muusikaline kujundaja Tõnis Kõrvits. Helirežissöörid Aino Lauri ja Vilhard Pilvisto. Helioperaator Urve Marka. Toimetaja Arvi Maasik. Osades: Mati Klooren (Frank); Endel Pärn (Peadirektor); Endel Simmermann (Asedirektor); Gunnar Kilgas (Peaspetsialist); Milvi Jürgenson (Eva); Velda Otsus (Arhivaar); Ain Jürisson (Toimetaja); Hans Kaldoja ja Ants Vain (Laborandid); Hermann Iila (Ajalehemüüja); Einar Kraut ja Astrid Relve (Klubikaaslased); Endel Nõmberg (Kaubmaja esindaja). Episoodides: Vello Pae, Urve Marka, Lembit Veri. Eetris 31.05.1972 ja 01.06.1972. PAS-2689 (1-2)</description>
+      <itunes:summary>Kuuldemäng "Otstarve pühendab abinõu", autor Toivo Paikre. 
+Kapitalistlik firma tegeleb helivõltsingutega, paiskab müügile senitundmatu plaadi Caruso häälega, järgmiseks kavandab heliplaati Hitleri kõnega. Pettuse paljastab ajakirjanik, kes asub firmasse tööle elektrikuna. Kuigi juhtkond ta tabab ja helidega terroriseerib, pääseb mees põgenema ja paljastab võltsingud. 
+Režissöör Leo Martin. Muusikaline kujundaja Tõnis Kõrvits. Helirežissöörid Aino Lauri ja Vilhard Pilvisto. Helioperaator Urve Marka. Toimetaja Arvi Maasik. Osades: Mati Klooren (Frank); Endel Pärn (Peadirektor); Endel Simmermann (Asedirektor); Gunnar Kilgas (Peaspetsialist); Milvi Jürgenson (Eva); Velda Otsus (Arhivaar); Ain Jürisson (Toimetaja); Hans Kaldoja ja Ants Vain (Laborandid); Hermann Iila (Ajalehemüüja); Einar Kraut ja Astrid Relve (Klubikaaslased); Endel Nõmberg (Kaubmaja esindaja). Episoodides: Vello Pae, Urve Marka, Lembit Veri. Eetris 31.05.1972 ja 01.06.1972. PAS-2689 (1-2)</itunes:summary>
       <pubDate>Wed, 31 May 1972 00:00:00 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kuuldemang-otstarve-puhendab-abinou</link>
       <guid isPermaLink="false">kuuldemang-kuuldemang-otstarve-puhendab-abinou</guid>
@@ -19116,7 +19150,7 @@ Režissöör Kaarel Toom, assistent Einar Kraut. Muusikaline kujundaja ja helire
       <itunes:title>KUULDEMÄNG. Tagahoovis</itunes:title>
       <description>Kuuldemäng "Tagahoovis". Oskar Lutsu samanimelise näidendi on raadiole seadnud Lidia Mölder. Osades: Oskar Põlla, Alfred Mering, Helmut Vaag, Leo Martin. Lindistatud märtsis 1954. VAS-422</description>
       <itunes:summary>Kuuldemäng "Tagahoovis". Oskar Lutsu samanimelise näidendi on raadiole seadnud Lidia Mölder. Osades: Oskar Põlla, Alfred Mering, Helmut Vaag, Leo Martin. Lindistatud märtsis 1954. VAS-422</itunes:summary>
-      <pubDate>Tue, 29 Dec 2026 10:40:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 10:29:03 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kuuldemang-tagahoovis</link>
       <guid isPermaLink="false">kuuldemang-kuuldemang-tagahoovis</guid>
       <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-kuuldemang-tagahoovis" type="audio/x-m4a" length="12510863" />
@@ -19128,7 +19162,7 @@ Režissöör Kaarel Toom, assistent Einar Kraut. Muusikaline kujundaja ja helire
       <itunes:title>KUULDEMÄNG. Piljardikuul</itunes:title>
       <description>Kuuldemäng "Piljardikuul". Autor Isaac Asimov. Režissöör Härmo Saarm. Helirežissöör Hannes Valdma. Helioperaator Külliki Kabel. Osades: Rudolf Allabert (Price); Karl Kalkun (Blum); Tõnu Mikiver (Reporter). Lindistatud oktoobris 1975. PAS-3832</description>
       <itunes:summary>Kuuldemäng "Piljardikuul". Autor Isaac Asimov. Režissöör Härmo Saarm. Helirežissöör Hannes Valdma. Helioperaator Külliki Kabel. Osades: Rudolf Allabert (Price); Karl Kalkun (Blum); Tõnu Mikiver (Reporter). Lindistatud oktoobris 1975. PAS-3832</itunes:summary>
-      <pubDate>Tue, 29 Dec 2026 10:40:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 10:29:03 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kuuldemang-piljardikuul</link>
       <guid isPermaLink="false">kuuldemang-kuuldemang-piljardikuul</guid>
       <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-kuuldemang-piljardikuul" type="audio/x-m4a" length="14529737" />
@@ -19140,7 +19174,7 @@ Režissöör Kaarel Toom, assistent Einar Kraut. Muusikaline kujundaja ja helire
       <itunes:title>KUULDEMÄNG. Rannikul</itunes:title>
       <description>Kuuldemäng "Rannikul". Raadiole seadja: Priit Jõgar. Režissöör: Kaarel Kilvet. Muusikaline kujundaja: Malle Tandre. Toimetaja: Härmo Saarm. Helirežissöör: Malle Tandre. Helioperaator: Mari Kerem. Osades: Lembit Ulfsak, Tõnu Mikiver, Enn Kraam, Rudolf Allabert. Lindistatud märtsis 1976. Ümbervõte lindilt PAS-3854 Priit Kuulberg jaanuar 2014.</description>
       <itunes:summary>Kuuldemäng "Rannikul". Raadiole seadja: Priit Jõgar. Režissöör: Kaarel Kilvet. Muusikaline kujundaja: Malle Tandre. Toimetaja: Härmo Saarm. Helirežissöör: Malle Tandre. Helioperaator: Mari Kerem. Osades: Lembit Ulfsak, Tõnu Mikiver, Enn Kraam, Rudolf Allabert. Lindistatud märtsis 1976. Ümbervõte lindilt PAS-3854 Priit Kuulberg jaanuar 2014.</itunes:summary>
-      <pubDate>Tue, 29 Dec 2026 10:40:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 10:29:03 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kuuldemang-rannikul</link>
       <guid isPermaLink="false">kuuldemang-kuuldemang-rannikul</guid>
       <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-kuuldemang-rannikul" type="audio/x-m4a" length="10749713" />
@@ -19152,7 +19186,7 @@ Režissöör Kaarel Toom, assistent Einar Kraut. Muusikaline kujundaja ja helire
       <itunes:title>KUULDEMÄNG. Äbarik</itunes:title>
       <description>Kuuldemäng "Äbarik". Autor Deniss Fonvizin. Raadiole seadnud Lembit Siimaste. Lavastaja Alfred Rebane, režissöör Kaarel Toom. Helirežissöör Saluste. Osades: Linda Tubin (Prostakova); Franz Malmsten (Prostakov); Eino Baskin (Mitrofan); Arno Suurorg (Skotinin); Aleksander Randviir (Starodum); Olev Eskola (Milon); Kulno Süvalep (Pravdin); Evi Rauer (Sofia); Ants Jõgi (Tsõfirkin); Aleksander Mägi (Kuteikin); Leida Levald (Jeremejevna). Lindistatud septembris 1952.</description>
       <itunes:summary>Kuuldemäng "Äbarik". Autor Deniss Fonvizin. Raadiole seadnud Lembit Siimaste. Lavastaja Alfred Rebane, režissöör Kaarel Toom. Helirežissöör Saluste. Osades: Linda Tubin (Prostakova); Franz Malmsten (Prostakov); Eino Baskin (Mitrofan); Arno Suurorg (Skotinin); Aleksander Randviir (Starodum); Olev Eskola (Milon); Kulno Süvalep (Pravdin); Evi Rauer (Sofia); Ants Jõgi (Tsõfirkin); Aleksander Mägi (Kuteikin); Leida Levald (Jeremejevna). Lindistatud septembris 1952.</itunes:summary>
-      <pubDate>Tue, 29 Dec 2026 10:40:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 10:29:03 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kuuldemang-abarik</link>
       <guid isPermaLink="false">kuuldemang-kuuldemang-abarik</guid>
       <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-kuuldemang-abarik" type="audio/x-m4a" length="36291152" />
@@ -19164,7 +19198,7 @@ Režissöör Kaarel Toom, assistent Einar Kraut. Muusikaline kujundaja ja helire
       <itunes:title>KUULDEMÄNG. Mašake</itunes:title>
       <description>Kuuldemäng "Mašake". Autor: Aleksander Afinogenov. Režissöör: Kaarel Toom. Helioperaator: Helju Piht. Osades Tallinna Riikliku Draamateatri näitlejad: Johannes Kaljola (Professor Vassili Ivanovitš); Ellen Liiger (Tema lapselaps Maša); Lo Tui (Matrjona Simonova); Franz Malmsten (Leonid Borissovitš); Lisl Lindau (Niina Aleksandrovna); Voldemar Panso (Viktor). Lindistatud detsembris 1946. Ümbervõte lintidelt PS-1020 (1-2) Priit Kuulberg aprill 2014.</description>
       <itunes:summary>Kuuldemäng "Mašake". Autor: Aleksander Afinogenov. Režissöör: Kaarel Toom. Helioperaator: Helju Piht. Osades Tallinna Riikliku Draamateatri näitlejad: Johannes Kaljola (Professor Vassili Ivanovitš); Ellen Liiger (Tema lapselaps Maša); Lo Tui (Matrjona Simonova); Franz Malmsten (Leonid Borissovitš); Lisl Lindau (Niina Aleksandrovna); Voldemar Panso (Viktor). Lindistatud detsembris 1946. Ümbervõte lintidelt PS-1020 (1-2) Priit Kuulberg aprill 2014.</itunes:summary>
-      <pubDate>Tue, 29 Dec 2026 10:40:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 10:29:03 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kuuldemang-masake</link>
       <guid isPermaLink="false">kuuldemang-kuuldemang-masake</guid>
       <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-kuuldemang-masake" type="audio/x-m4a" length="45000000" />
@@ -19176,7 +19210,7 @@ Režissöör Kaarel Toom, assistent Einar Kraut. Muusikaline kujundaja ja helire
       <itunes:title>KUULDEMÄNG. Vaprate salk</itunes:title>
       <description>Kuuldemäng "Vaprate salk". Autor A. Glebov, raadioseade Ellen Liiger. Osades Pioneeride Palee näiteringi liikmed. Lindistatud 1951. aastal.</description>
       <itunes:summary>Kuuldemäng "Vaprate salk". Autor A. Glebov, raadioseade Ellen Liiger. Osades Pioneeride Palee näiteringi liikmed. Lindistatud 1951. aastal.</itunes:summary>
-      <pubDate>Tue, 29 Dec 2026 10:40:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 10:29:03 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kuuldemang-vaprate-salk</link>
       <guid isPermaLink="false">kuuldemang-kuuldemang-vaprate-salk</guid>
       <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-kuuldemang-vaprate-salk" type="audio/x-m4a" length="9114498" />
@@ -19188,7 +19222,7 @@ Režissöör Kaarel Toom, assistent Einar Kraut. Muusikaline kujundaja ja helire
       <itunes:title>KUULDEMÄNG. Piip</itunes:title>
       <description>Kuuldemäng "Piip". Autor Juri Nagibin. Režissöörid Kaarel Toom ja Leo Martin. Muusikaline kujundaja Ly Tuiman. Osades Tallinna Riikliku Draamateatri näitlejad: Kaarel Karm (Narožnõi); Aleksander Mägi (Eakas vanem); Ferdinand Veike (Noor võitleja); Endel Padrik (II võitleja); Katrin Välbe (Vanaema); Jüri Martin (Kolja); Eino Baskin (Petja); Ants Jõgi (Eakas mustlane); Arno Suurorg (Baro-Sõro); Evi Rauer (Noor mustlanna); Ants Eskola (Punase peaga nooruk; Kindral); Rein Lepik (Lugeja). Lindistatud veebruaris 1953. aastal. Ümbervõte lintidelt PS-1614 (1-2) Priit Kuulberg veebruar 2017.</description>
       <itunes:summary>Kuuldemäng "Piip". Autor Juri Nagibin. Režissöörid Kaarel Toom ja Leo Martin. Muusikaline kujundaja Ly Tuiman. Osades Tallinna Riikliku Draamateatri näitlejad: Kaarel Karm (Narožnõi); Aleksander Mägi (Eakas vanem); Ferdinand Veike (Noor võitleja); Endel Padrik (II võitleja); Katrin Välbe (Vanaema); Jüri Martin (Kolja); Eino Baskin (Petja); Ants Jõgi (Eakas mustlane); Arno Suurorg (Baro-Sõro); Evi Rauer (Noor mustlanna); Ants Eskola (Punase peaga nooruk; Kindral); Rein Lepik (Lugeja). Lindistatud veebruaris 1953. aastal. Ümbervõte lintidelt PS-1614 (1-2) Priit Kuulberg veebruar 2017.</itunes:summary>
-      <pubDate>Tue, 29 Dec 2026 10:40:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 10:29:03 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-piip</link>
       <guid isPermaLink="false">kuuldemang-piip</guid>
       <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-piip" type="audio/x-m4a" length="26617788" />
@@ -19200,7 +19234,7 @@ Režissöör Kaarel Toom, assistent Einar Kraut. Muusikaline kujundaja ja helire
       <itunes:title>KUULDEMÄNG. Othello</itunes:title>
       <description>Kuuldemäng "Othello", autor William Shakespeare. Režissöör-lavastaja Andres Särev, näitejuht raadios Kaarel Toom. Osades: Ants Lauter (Othello); Hugo Laur (Brabantio); Alfred Rebane (Cassio); Ruut Tarmo (Jago); Rudolf Nuude (Rodrigo), Albert Üksip (Doodz); Voldemar Alev (Montano); Lembit Rajala (Lodovica); Heli Viisimaa (Desdemona); Katrin Välbe (Emilia); Astrid Lepa (Bianca); Aarne Ruus (Käskjalg). Episoodides: Aleksander Randviir, Ants Jõgi, Olaf Paesüld. CD1 - 52:41; CD2 - 57:10. Lindil väga tugev kahin, kopeerkaja, palju krobinaid ja krõpse. Tehniliselt ebakvaliteetne, ainult kultuuriloolise väärtusega. Lindistatud märtsis 1951.</description>
       <itunes:summary>Kuuldemäng "Othello", autor William Shakespeare. Režissöör-lavastaja Andres Särev, näitejuht raadios Kaarel Toom. Osades: Ants Lauter (Othello); Hugo Laur (Brabantio); Alfred Rebane (Cassio); Ruut Tarmo (Jago); Rudolf Nuude (Rodrigo), Albert Üksip (Doodz); Voldemar Alev (Montano); Lembit Rajala (Lodovica); Heli Viisimaa (Desdemona); Katrin Välbe (Emilia); Astrid Lepa (Bianca); Aarne Ruus (Käskjalg). Episoodides: Aleksander Randviir, Ants Jõgi, Olaf Paesüld. CD1 - 52:41; CD2 - 57:10. Lindil väga tugev kahin, kopeerkaja, palju krobinaid ja krõpse. Tehniliselt ebakvaliteetne, ainult kultuuriloolise väärtusega. Lindistatud märtsis 1951.</itunes:summary>
-      <pubDate>Tue, 29 Dec 2026 10:40:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 10:29:03 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kuuldemang-othello</link>
       <guid isPermaLink="false">kuuldemang-kuuldemang-othello</guid>
       <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-kuuldemang-othello" type="audio/x-m4a" length="53827625" />
@@ -19214,7 +19248,7 @@ Režissöör Kaarel Toom, assistent Einar Kraut. Muusikaline kujundaja ja helire
 Foto: Priit Mürk / ERR</description>
       <itunes:summary>Kuuldemäng "Ülestõusmine". Autor Lev Tolstoi. Raadiole seadnud Alfred Mering. Režissöör Kaarel Toom. Muusikaline kujundaja Asta Raamat. Helirežissöör Ernst Veber. Osades: Aino Talvi (Jekaterina Maslova); Linda Tubin (Sofia Ivanovna); Voldemar Alev (Vürst Nehljudov); Aarne Ruus (Poliitvang Simonson); Lisl Lindau (Feodosja); Oskar Põlla (Vangla velsker); Vello Rummo (Jutustaja). Teistes osades: Juhan Jürgo, Alfred Mering, Valdeko Ratassepp, Voldemar Panso, Kaarel Toom, Olev Tinn, Erna Korjus. NB! Väga halva kvaliteediga, eriti muusikapalad, kohati kopeerkajad ja moonutused. Kaarel Toomi esimesi kuuldemängulavastusi. Esietendus detsembris 1946. PAS-1839 (1-2)
 Foto: Priit Mürk / ERR</itunes:summary>
-      <pubDate>Tue, 29 Dec 2026 10:40:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 10:29:03 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kuuldemang-ulestousmine</link>
       <guid isPermaLink="false">kuuldemang-kuuldemang-ulestousmine</guid>
       <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-kuuldemang-ulestousmine" type="audio/x-m4a" length="34062828" />
@@ -19226,7 +19260,7 @@ Foto: Priit Mürk / ERR</itunes:summary>
       <itunes:title>KUULDEMÄNG. Kirsiaed</itunes:title>
       <description>Kuuldemäng "Kirsiaed", autor Anton Tšehhov, režissöör Enn Toona. Osades V. Kingissepa nim Draamateatri näitlejad: Meta Luts (Ljubov Andrejevna Ranevskaja); Ellen Liiger (tema tütar Anja); Evi Rauer (Varja, Ranevskaja kasutütar); Arno Suurorg (Simeonov-Pištšik) Hugo Laur (Leonid Andrejevitš Gajev, Ranevskaja vend); Ruut Tarmo (Jermolai Aleksejevitš Lopahhin, kaupmees); Olev Eskola (Pjotr Sergejevitš Trofimov, üliõpilane); Linda Tubin (Šarlotta); Aado Hõimre (Firss); Ita Ever (Dunjaša); Kalju Karask (Jepihhodov); Eino Baskin (Jaša). CD1 - 41.47; CD2 - 33.49. NB! Kohati kopeerkaja, moonutusi ja nivoo kõikumisi. Lindistatud mais 1948. Kuuldemängu pikem variant (ASCDR-10752) samade osatäitjatega lindistatud novembris 1955</description>
       <itunes:summary>Kuuldemäng "Kirsiaed", autor Anton Tšehhov, režissöör Enn Toona. Osades V. Kingissepa nim Draamateatri näitlejad: Meta Luts (Ljubov Andrejevna Ranevskaja); Ellen Liiger (tema tütar Anja); Evi Rauer (Varja, Ranevskaja kasutütar); Arno Suurorg (Simeonov-Pištšik) Hugo Laur (Leonid Andrejevitš Gajev, Ranevskaja vend); Ruut Tarmo (Jermolai Aleksejevitš Lopahhin, kaupmees); Olev Eskola (Pjotr Sergejevitš Trofimov, üliõpilane); Linda Tubin (Šarlotta); Aado Hõimre (Firss); Ita Ever (Dunjaša); Kalju Karask (Jepihhodov); Eino Baskin (Jaša). CD1 - 41.47; CD2 - 33.49. NB! Kohati kopeerkaja, moonutusi ja nivoo kõikumisi. Lindistatud mais 1948. Kuuldemängu pikem variant (ASCDR-10752) samade osatäitjatega lindistatud novembris 1955</itunes:summary>
-      <pubDate>Tue, 29 Dec 2026 10:40:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 10:29:03 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kuuldemang-kirsiaed-33833</link>
       <guid isPermaLink="false">kuuldemang-kuuldemang-kirsiaed-33833</guid>
       <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-kuuldemang-kirsiaed-33833" type="audio/x-m4a" length="37079301" />
@@ -19238,7 +19272,7 @@ Foto: Priit Mürk / ERR</itunes:summary>
       <itunes:title>KUULDEMÄNG. Kool</itunes:title>
       <description>Kuuldemäng "Kool". Autor: Arkadi Gaidar. Raadiole seadja: Iko Maran. Režissöör: Kaarel Toom. Helioperaator: Urve Marka. Osades Tallinna Riikliku Draamateatri näitlejad: Olev Tinn (Boriss Gorikov); Eduard Tinn (Aleksei Gorikov, tema isa); Lisl Lindau (Borissi ema); Ants Ander (Timka Štukin); Priit Raudkivi (Fedka Bašmakin); Valdeko Ratassepp (õpetaja Semjon Ivanovitš); Alfred Rebane (Kortšagin); Jüri Järvet (Juri, kadetikorpuse kasvandik); Aarne Ruus (Šabalov, partisanisalga komandör); Voldemar Alev (Tšubuk, partisanisalga võitleja); Hermann Iila (Suhharev, roodukomandör); Aado Hõimre (Valgete kapten); Eino Baskin (Külavanem) jt. Lindistatud 1952. aastal. Ümbervõte lintidelt PS-252 (1-2) Priit Kuulberg oktoober 2012.</description>
       <itunes:summary>Kuuldemäng "Kool". Autor: Arkadi Gaidar. Raadiole seadja: Iko Maran. Režissöör: Kaarel Toom. Helioperaator: Urve Marka. Osades Tallinna Riikliku Draamateatri näitlejad: Olev Tinn (Boriss Gorikov); Eduard Tinn (Aleksei Gorikov, tema isa); Lisl Lindau (Borissi ema); Ants Ander (Timka Štukin); Priit Raudkivi (Fedka Bašmakin); Valdeko Ratassepp (õpetaja Semjon Ivanovitš); Alfred Rebane (Kortšagin); Jüri Järvet (Juri, kadetikorpuse kasvandik); Aarne Ruus (Šabalov, partisanisalga komandör); Voldemar Alev (Tšubuk, partisanisalga võitleja); Hermann Iila (Suhharev, roodukomandör); Aado Hõimre (Valgete kapten); Eino Baskin (Külavanem) jt. Lindistatud 1952. aastal. Ümbervõte lintidelt PS-252 (1-2) Priit Kuulberg oktoober 2012.</itunes:summary>
-      <pubDate>Tue, 29 Dec 2026 10:40:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 10:29:03 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kuuldemang-kool</link>
       <guid isPermaLink="false">kuuldemang-kuuldemang-kool</guid>
       <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-kuuldemang-kool" type="audio/x-m4a" length="28406918" />
@@ -19250,7 +19284,7 @@ Foto: Priit Mürk / ERR</itunes:summary>
       <itunes:title>KUULDEMÄNG. Viimne pihtimus</itunes:title>
       <description>Kuuldemäng "Viimne pihtimus". Autor J. Nikulin. Raadiole seadja Karin Ruus. Režissöör Leo Martin. Osades: Kaarel Karm (Pater Grigori); Ellen Liiger (Ti-Ling). Jutustaja Endel Padrik. Lindistatud aprillis 1953. Ümbervõte lindilt PS-1221 Priit Kuulberg mai 2016.</description>
       <itunes:summary>Kuuldemäng "Viimne pihtimus". Autor J. Nikulin. Raadiole seadja Karin Ruus. Režissöör Leo Martin. Osades: Kaarel Karm (Pater Grigori); Ellen Liiger (Ti-Ling). Jutustaja Endel Padrik. Lindistatud aprillis 1953. Ümbervõte lindilt PS-1221 Priit Kuulberg mai 2016.</itunes:summary>
-      <pubDate>Tue, 29 Dec 2026 10:40:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 10:29:03 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-viimne-pihtimus</link>
       <guid isPermaLink="false">kuuldemang-viimne-pihtimus</guid>
       <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-viimne-pihtimus" type="audio/x-m4a" length="20943869" />
@@ -19262,7 +19296,7 @@ Foto: Priit Mürk / ERR</itunes:summary>
       <itunes:title>KUULDEMÄNG. Lumivalgekese kool</itunes:title>
       <description>Kuuldemäng "Lumivalgekese kool". Autor Georgi Landau. Režissöör Aarne Ruus. Toimetaja Rosalie Toom. Osades: Ott Raukas, Aasa Käsi, Ellu Puudist, Silvia Laidla, Leili Bluumer, Erna Korjus, Asta Lott, Lisl Lindau, Leida Levald, Astrid Lepa, Salme Reek. NB! Kopeerkaja, krobinad ja nivoo kõikumised! Lindistatud 1953. aastal.</description>
       <itunes:summary>Kuuldemäng "Lumivalgekese kool". Autor Georgi Landau. Režissöör Aarne Ruus. Toimetaja Rosalie Toom. Osades: Ott Raukas, Aasa Käsi, Ellu Puudist, Silvia Laidla, Leili Bluumer, Erna Korjus, Asta Lott, Lisl Lindau, Leida Levald, Astrid Lepa, Salme Reek. NB! Kopeerkaja, krobinad ja nivoo kõikumised! Lindistatud 1953. aastal.</itunes:summary>
-      <pubDate>Tue, 29 Dec 2026 10:40:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 10:29:03 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kuuldemang-lumivalgekese-kool</link>
       <guid isPermaLink="false">kuuldemang-kuuldemang-lumivalgekese-kool</guid>
       <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-kuuldemang-lumivalgekese-kool" type="audio/x-m4a" length="20522004" />
@@ -19274,7 +19308,7 @@ Foto: Priit Mürk / ERR</itunes:summary>
       <itunes:title>KUULDEMÄNG. Polgu poeg</itunes:title>
       <description>Kuuldemäng "Polgu poeg". Autor Valentin Katajev. Režissöörid Oskar Põlla ja Kaarel Toom. Osades: Valdeko Ratassepp, Salme Reek, Helle Raa, Aleksander Mägi, Valter Soosõrv, Harri Karro, Feliks Künnapuu, Artur Ots, Gottfried Falk, Bernhard Lülle, Ferdinand Veike. Lindistatud veebruaris 1948. Ümbervõte lintidelt AS-65 (1-3) Priit Kuulberg november 2019.</description>
       <itunes:summary>Kuuldemäng "Polgu poeg". Autor Valentin Katajev. Režissöörid Oskar Põlla ja Kaarel Toom. Osades: Valdeko Ratassepp, Salme Reek, Helle Raa, Aleksander Mägi, Valter Soosõrv, Harri Karro, Feliks Künnapuu, Artur Ots, Gottfried Falk, Bernhard Lülle, Ferdinand Veike. Lindistatud veebruaris 1948. Ümbervõte lintidelt AS-65 (1-3) Priit Kuulberg november 2019.</itunes:summary>
-      <pubDate>Tue, 29 Dec 2026 10:40:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 10:29:03 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-polgu-poeg</link>
       <guid isPermaLink="false">kuuldemang-polgu-poeg</guid>
       <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-polgu-poeg" type="audio/x-m4a" length="27124053" />
@@ -19286,7 +19320,7 @@ Foto: Priit Mürk / ERR</itunes:summary>
       <itunes:title>KUULDEMÄNG. Šaakalid. 02</itunes:title>
       <description>Kuuldemäng "Šaakalid" 02. Autor August Jakobson. Raadiole seadnud Alfred Rebane. Režissöör Kaarel Toom. Osades: Johannes Kaljola, Meta Luts, Aino Talvi, Kaarel Karm, Eduard Tinn, Valdeko Ratassepp, Hugo Laur, Voldemar Alev, Aarne Ruus, Lisl Lindau, Olev Tinn. Jutustaja - Kaarel Toom. NB! Kongid alguses ja lõpus ning kuuldemängu vahepeal, kohati kopeerkaja, sahinad ja krõpsud. Lindistatud 1955. aastal. VAS-270</description>
       <itunes:summary>Kuuldemäng "Šaakalid" 02. Autor August Jakobson. Raadiole seadnud Alfred Rebane. Režissöör Kaarel Toom. Osades: Johannes Kaljola, Meta Luts, Aino Talvi, Kaarel Karm, Eduard Tinn, Valdeko Ratassepp, Hugo Laur, Voldemar Alev, Aarne Ruus, Lisl Lindau, Olev Tinn. Jutustaja - Kaarel Toom. NB! Kongid alguses ja lõpus ning kuuldemängu vahepeal, kohati kopeerkaja, sahinad ja krõpsud. Lindistatud 1955. aastal. VAS-270</itunes:summary>
-      <pubDate>Tue, 29 Dec 2026 10:40:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 10:29:03 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kuuldemang-saakalid-02</link>
       <guid isPermaLink="false">kuuldemang-kuuldemang-saakalid-02</guid>
       <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-kuuldemang-saakalid-02" type="audio/x-m4a" length="20395853" />
@@ -19298,7 +19332,7 @@ Foto: Priit Mürk / ERR</itunes:summary>
       <itunes:title>KUULDEMÄNG. Šaakalid. 01</itunes:title>
       <description>Kuuldemäng "Šaakalid" 01. Autor August Jakobson. Raadiole seadnud Alfred Rebane. Režissöör Kaarel Toom. Osades: Johannes Kaljola, Meta Luts, Aino Talvi, Kaarel Karm, Eduard Tinn, Valdeko Ratassepp, Hugo Laur, Voldemar Alev, Aarne Ruus, Lisl Lindau, Olev Tinn. Jutustaja - Kaarel Toom. NB! Kongid alguses ja lõpus ning kuuldemängu vahepeal, kohati kopeerkaja, sahinad ja krõpsud. Lindistatud 1955. aastal. VAS-270</description>
       <itunes:summary>Kuuldemäng "Šaakalid" 01. Autor August Jakobson. Raadiole seadnud Alfred Rebane. Režissöör Kaarel Toom. Osades: Johannes Kaljola, Meta Luts, Aino Talvi, Kaarel Karm, Eduard Tinn, Valdeko Ratassepp, Hugo Laur, Voldemar Alev, Aarne Ruus, Lisl Lindau, Olev Tinn. Jutustaja - Kaarel Toom. NB! Kongid alguses ja lõpus ning kuuldemängu vahepeal, kohati kopeerkaja, sahinad ja krõpsud. Lindistatud 1955. aastal. VAS-270</itunes:summary>
-      <pubDate>Tue, 29 Dec 2026 10:40:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 10:29:03 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kuuldemang-saakalid-01</link>
       <guid isPermaLink="false">kuuldemang-kuuldemang-saakalid-01</guid>
       <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-kuuldemang-saakalid-01" type="audio/x-m4a" length="30992683" />
@@ -19310,7 +19344,7 @@ Foto: Priit Mürk / ERR</itunes:summary>
       <itunes:title>KUULDEMÄNG. Pirni seemneke</itunes:title>
       <description>Kuuldemäng "Pirni seemneke", hiina muinasjutu ainetel raadiole seadnud Linda Algvere. Režissöör Kaarel Toom. Osades Tallinna Riikliku Draamateatri näitlejad: Voldemar Alev, Lisl Lindau, Arno Suurorg, Olev Eskola, Aado Hõimre, Voldemar Panso, Oskar Põlla, Hermann Iila, Leida Levald, Edgar Vilba ja August Mihklisoo. Lindistatud veebruaris 1952. Ümbervõte lintidelt AS-408 (1-2) Priit Kuulberg detsember 2019.</description>
       <itunes:summary>Kuuldemäng "Pirni seemneke", hiina muinasjutu ainetel raadiole seadnud Linda Algvere. Režissöör Kaarel Toom. Osades Tallinna Riikliku Draamateatri näitlejad: Voldemar Alev, Lisl Lindau, Arno Suurorg, Olev Eskola, Aado Hõimre, Voldemar Panso, Oskar Põlla, Hermann Iila, Leida Levald, Edgar Vilba ja August Mihklisoo. Lindistatud veebruaris 1952. Ümbervõte lintidelt AS-408 (1-2) Priit Kuulberg detsember 2019.</itunes:summary>
-      <pubDate>Tue, 29 Dec 2026 10:40:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 10:29:03 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-pirni-seemneke</link>
       <guid isPermaLink="false">kuuldemang-pirni-seemneke</guid>
       <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-pirni-seemneke" type="audio/x-m4a" length="17266005" />
@@ -19322,7 +19356,7 @@ Foto: Priit Mürk / ERR</itunes:summary>
       <itunes:title>KUULDEMÄNG. Ukraina steppides</itunes:title>
       <description>Kuuldemäng "Ukraina steppides". Autor Aleksandr Korneitšuk. Režissöör Kaarel Toom. Toimetaja Ly Tuiman, Osades: Valdeko Ratassepp (Salivon Tšesnok); Meta Luts (Palaška); Ferdinand Veike (Gritško); Arno Suurorg (Kondrat Galuška); Lisl Lindau (Paraška); Laine Mesikäpp (Galja); Voldemar Panso (Filimon Dolgonossik); Kaarel Karm (Stepan Petrenko); Rudolf Adelmann (Aleksei); Astrid Lepa (Katarina); Franz Malmsten (Petro Redka); Ants Jõgi (Pup). Lindistatud märtsis 1951. Ümbervõte lintidelt PS-1222 (1-2) Priit Kuulberg mai 2016.</description>
       <itunes:summary>Kuuldemäng "Ukraina steppides". Autor Aleksandr Korneitšuk. Režissöör Kaarel Toom. Toimetaja Ly Tuiman, Osades: Valdeko Ratassepp (Salivon Tšesnok); Meta Luts (Palaška); Ferdinand Veike (Gritško); Arno Suurorg (Kondrat Galuška); Lisl Lindau (Paraška); Laine Mesikäpp (Galja); Voldemar Panso (Filimon Dolgonossik); Kaarel Karm (Stepan Petrenko); Rudolf Adelmann (Aleksei); Astrid Lepa (Katarina); Franz Malmsten (Petro Redka); Ants Jõgi (Pup). Lindistatud märtsis 1951. Ümbervõte lintidelt PS-1222 (1-2) Priit Kuulberg mai 2016.</itunes:summary>
-      <pubDate>Tue, 29 Dec 2026 10:40:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 10:29:03 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/puudub-204049</link>
       <guid isPermaLink="false">puudub-204049</guid>
       <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/puudub-204049" type="audio/x-m4a" length="33482295" />
@@ -19334,7 +19368,7 @@ Foto: Priit Mürk / ERR</itunes:summary>
       <itunes:title>KUULDEMÄNG. Maapealne paradiis</itunes:title>
       <description>Kuuldemäng "Maapealne paradiis", autor Orlin Vassiljev. Režissöör Enn Parve. Helirežissöör Asta Raamat. Osades Rakvere teatri näitlejad: Katrin Välbe (Slavka - pesunaine, endine õpetaja); Voldemar Pahkla (Boiko - tema poeg, arstiteaduse üliõpilane); Enn Parve (Savva Velitškov - arhitekt); August Lääne (Vitan Lazarov - erumajor); Lulo Purre (Raina - tema naine); Erika Torger (Lili - nende tütar, klaverikunstnik, Velitškovi naine); Aleksander Viilma (Boris - nende poeg, ohvitser). Tegevus toimub Sofias aastail 1941 - 1944. Lindistatud 1952. aastal. Ümbervõte lintidelt S-281 (1-4).</description>
       <itunes:summary>Kuuldemäng "Maapealne paradiis", autor Orlin Vassiljev. Režissöör Enn Parve. Helirežissöör Asta Raamat. Osades Rakvere teatri näitlejad: Katrin Välbe (Slavka - pesunaine, endine õpetaja); Voldemar Pahkla (Boiko - tema poeg, arstiteaduse üliõpilane); Enn Parve (Savva Velitškov - arhitekt); August Lääne (Vitan Lazarov - erumajor); Lulo Purre (Raina - tema naine); Erika Torger (Lili - nende tütar, klaverikunstnik, Velitškovi naine); Aleksander Viilma (Boris - nende poeg, ohvitser). Tegevus toimub Sofias aastail 1941 - 1944. Lindistatud 1952. aastal. Ümbervõte lintidelt S-281 (1-4).</itunes:summary>
-      <pubDate>Tue, 29 Dec 2026 10:40:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 10:29:03 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kuuldemang-maapealne-paradiis</link>
       <guid isPermaLink="false">kuuldemang-kuuldemang-maapealne-paradiis</guid>
       <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-kuuldemang-maapealne-paradiis" type="audio/x-m4a" length="35495084" />
@@ -19346,7 +19380,7 @@ Foto: Priit Mürk / ERR</itunes:summary>
       <itunes:title>KUULDEMÄNG. Polgu poeg</itunes:title>
       <description>Kuuldemäng "Polgu poeg". Autor Valentin Katajev. Raadiole seadnud Oskar Põlla. Režissöör Aarne Ruus. Muusikaline kujundaja Asta Raamat. Helioperaator Aino Helk. Toimetaja Rose Toom. Osades: Salme Reek (Vanja Solntsev); Rudolf Nuude (Jenakijev); Kaarel Karm (Bidenko); Eino Baskin (Gorbunov); Endel Padrik (Voznessenski); Olev Tinn (Jegorov); Franz Malmsten (Kovaljov); Priit Raudkivi (Matvejev); Oskar Põlla (Ahhunbajev); Eduard Tinn (Polkovnik); Rein Aren (Adjutant); Priit Ratas (Tunnimees); Helle Raa (Frau Möller); Aado Hõimre (Fašistliku armee major). Lindistatud veebruaris 1953</description>
       <itunes:summary>Kuuldemäng "Polgu poeg". Autor Valentin Katajev. Raadiole seadnud Oskar Põlla. Režissöör Aarne Ruus. Muusikaline kujundaja Asta Raamat. Helioperaator Aino Helk. Toimetaja Rose Toom. Osades: Salme Reek (Vanja Solntsev); Rudolf Nuude (Jenakijev); Kaarel Karm (Bidenko); Eino Baskin (Gorbunov); Endel Padrik (Voznessenski); Olev Tinn (Jegorov); Franz Malmsten (Kovaljov); Priit Raudkivi (Matvejev); Oskar Põlla (Ahhunbajev); Eduard Tinn (Polkovnik); Rein Aren (Adjutant); Priit Ratas (Tunnimees); Helle Raa (Frau Möller); Aado Hõimre (Fašistliku armee major). Lindistatud veebruaris 1953</itunes:summary>
-      <pubDate>Tue, 29 Dec 2026 10:40:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 10:29:03 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kuuldemang-polgu-poeg</link>
       <guid isPermaLink="false">kuuldemang-kuuldemang-polgu-poeg</guid>
       <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-kuuldemang-polgu-poeg" type="audio/x-m4a" length="28059934" />
@@ -19358,7 +19392,7 @@ Foto: Priit Mürk / ERR</itunes:summary>
       <itunes:title>KUULDEMÄNG. Colas Breugnon</itunes:title>
       <description>Kuuldemäng "Colas Breugnon". Autor Romain Rolland. Raadiole seadnud Aino Toomaspoeg. Režissöör Kaarel Toom. Helirežissöör Ernst Veber. Helioperaator Ludmilla Oruvee. Toimetaja Ly Tuiman. Osades: Hugo Laur (Colas Breugnon); Albina Kausi (tema naine); Lisl Lindau (Martine, tema tütar); Franz Malmsten (Preester Chamaille); Aino Ripus (Nirgine); Erna Korjus (Naabrinaine ja daam Heloise); Alfred Rebane (notar Paillard ja d'Asnois); Olev Tinn (Pinon ja õpipoiss Robinet); Aado Hõimre ja Lembit Rajala (d'Asnois külalised). NB! Kohati moonutusi ja kahinaid! Lindistatud 1947. aastal.</description>
       <itunes:summary>Kuuldemäng "Colas Breugnon". Autor Romain Rolland. Raadiole seadnud Aino Toomaspoeg. Režissöör Kaarel Toom. Helirežissöör Ernst Veber. Helioperaator Ludmilla Oruvee. Toimetaja Ly Tuiman. Osades: Hugo Laur (Colas Breugnon); Albina Kausi (tema naine); Lisl Lindau (Martine, tema tütar); Franz Malmsten (Preester Chamaille); Aino Ripus (Nirgine); Erna Korjus (Naabrinaine ja daam Heloise); Alfred Rebane (notar Paillard ja d'Asnois); Olev Tinn (Pinon ja õpipoiss Robinet); Aado Hõimre ja Lembit Rajala (d'Asnois külalised). NB! Kohati moonutusi ja kahinaid! Lindistatud 1947. aastal.</itunes:summary>
-      <pubDate>Tue, 29 Dec 2026 10:40:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 10:29:03 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kuuldemang-colas-breugnon</link>
       <guid isPermaLink="false">kuuldemang-kuuldemang-colas-breugnon</guid>
       <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-kuuldemang-colas-breugnon" type="audio/x-m4a" length="29337587" />
@@ -19380,7 +19414,7 @@ Režissöör Kalju Orro. Helirežissöör Külliki Valdma.
 Osades: 
 Allan Noormets (Volli); Margus Tabor (Väinu); Piret Kalda (Meeta); Andres Raag (Raimu); Andero Ermel (Siirus); koer Erik (Koer Muri). 
 00:00 - Algusteadustus; 00:21 Kuuldemäng; 51:00 Lõputeadustus. Ergutusauhind 2009. aasta kuuldemängude võistlusel.</itunes:summary>
-      <pubDate>Tue, 29 Dec 2026 10:40:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 10:29:03 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kuuldemang-kihlvedu</link>
       <guid isPermaLink="false">kuuldemang-kuuldemang-kihlvedu</guid>
       <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-kuuldemang-kihlvedu" type="audio/x-m4a" length="25262839" />
@@ -19392,7 +19426,7 @@ Allan Noormets (Volli); Margus Tabor (Väinu); Piret Kalda (Meeta); Andres Raag 
       <itunes:title>KUULDEMÄNG. Tema sõbrad</itunes:title>
       <description>Kuuldemäng "Tema sõbrad". Autor Viktor Rozov. Režissöör Kaarel Toom. Muusikaline kujundaja ja helirežissöör Asta Raamat. Helioperaator Britta Jaanimägi. Osades: Ellen Liiger (Ludmilla Šarova ); Lisl Lindau (Tema ema Anna Grigorjeva); Voldemar Alev (Isa Dmitri Pavlovitš ); Rein Aren (Petja); Leida Levald (Olja); Laine Mesikäpp (Tanja); Inna Taarna (Svetlana); Endel Padrik (Nikita); Priit Raudkivi (Volodja); Leida Laius (Riima); Evi Rauer (Klassijuhataja); Aino Talvi (Kooli direktor); Priit Ratas (Õpetaja Aleksandr Leontjevitš). Jutustaja Kaarel Toom. Lindistatud veebruaris 1953. Ümbervõte lintidelt PS-1101 (1-2) Priit Kuulberg aprill 2016.</description>
       <itunes:summary>Kuuldemäng "Tema sõbrad". Autor Viktor Rozov. Režissöör Kaarel Toom. Muusikaline kujundaja ja helirežissöör Asta Raamat. Helioperaator Britta Jaanimägi. Osades: Ellen Liiger (Ludmilla Šarova ); Lisl Lindau (Tema ema Anna Grigorjeva); Voldemar Alev (Isa Dmitri Pavlovitš ); Rein Aren (Petja); Leida Levald (Olja); Laine Mesikäpp (Tanja); Inna Taarna (Svetlana); Endel Padrik (Nikita); Priit Raudkivi (Volodja); Leida Laius (Riima); Evi Rauer (Klassijuhataja); Aino Talvi (Kooli direktor); Priit Ratas (Õpetaja Aleksandr Leontjevitš). Jutustaja Kaarel Toom. Lindistatud veebruaris 1953. Ümbervõte lintidelt PS-1101 (1-2) Priit Kuulberg aprill 2016.</itunes:summary>
-      <pubDate>Tue, 29 Dec 2026 10:40:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 10:29:03 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-tema-sobrad</link>
       <guid isPermaLink="false">kuuldemang-tema-sobrad</guid>
       <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-tema-sobrad" type="audio/x-m4a" length="24679368" />
@@ -19404,7 +19438,7 @@ Allan Noormets (Volli); Margus Tabor (Väinu); Piret Kalda (Meeta); Andres Raag 
       <itunes:title>KUULDEMÄNG. Noorem partner</itunes:title>
       <description>Kuuldemäng "Noorem partner". Autor Arkadi Perventsev. Režissöör Kaarel Toom. Toimetaja Ly Tuiman. Muusikaline kujundaja Asta Raamat. Osades Tallinna Riikliku Akadeemilise Draamateatri näitlejad: Aarne Ruus (Henry Cook); Hermann Iila (Thores Blake); Linda Tubin (tädi Cur); Rudolf Nuude (Charles Lind); Eino Baskin (Georges Coldar); Franz Malmsten (Ernest Hesler); Ellen Liiger (Evelyn); Aado Hõimre (minister); Ants Eskola (Bill Jackson); Inna Taarna (tema naine Peg); Oskar Põlla (Richy Cravell); Linda Rummo (Francoise); Meta Luts (Lily Snake); Voldemar Alev (major Hardt) jt. Lindistatud oktoobris 1951. Ümbervõte lintidelt PS-1240 (1-2) Priit Kuulberg juuli 2016.</description>
       <itunes:summary>Kuuldemäng "Noorem partner". Autor Arkadi Perventsev. Režissöör Kaarel Toom. Toimetaja Ly Tuiman. Muusikaline kujundaja Asta Raamat. Osades Tallinna Riikliku Akadeemilise Draamateatri näitlejad: Aarne Ruus (Henry Cook); Hermann Iila (Thores Blake); Linda Tubin (tädi Cur); Rudolf Nuude (Charles Lind); Eino Baskin (Georges Coldar); Franz Malmsten (Ernest Hesler); Ellen Liiger (Evelyn); Aado Hõimre (minister); Ants Eskola (Bill Jackson); Inna Taarna (tema naine Peg); Oskar Põlla (Richy Cravell); Linda Rummo (Francoise); Meta Luts (Lily Snake); Voldemar Alev (major Hardt) jt. Lindistatud oktoobris 1951. Ümbervõte lintidelt PS-1240 (1-2) Priit Kuulberg juuli 2016.</itunes:summary>
-      <pubDate>Tue, 29 Dec 2026 10:40:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 10:29:03 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kuuldemang-noorem-partner</link>
       <guid isPermaLink="false">kuuldemang-kuuldemang-noorem-partner</guid>
       <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-kuuldemang-noorem-partner" type="audio/x-m4a" length="38872616" />
@@ -19416,7 +19450,7 @@ Allan Noormets (Volli); Margus Tabor (Väinu); Piret Kalda (Meeta); Andres Raag 
       <itunes:title>KUULDEMÄNG. Revident. 01</itunes:title>
       <description>Kuuldemäng "Revident" 01. Autor Nikolai Gogol. Lavastaja Ants Lauter. Näitejuht raadios Kaarel Toom. Osades: Arno Suurorg (Anton Antonovitš Skvoznik, Dmuhhanovski linnapea); Johannes Kaljola (Pjotr Ivanovitš Bobtšinski, mõisnik); Lisl Lindau (Anna Andrejevna, linnapea naine); Ellen Liiger (Maria Antonovna, linnapea tütar); Frans Malmsten (Luka Lukitš Hlopov, koolideülem); Valdeko Ratassepp (Ammos Fjodorovitš Ljapkin-Tjapkin, kohtunik); Olev Tinn (Artemi Filippovitš Zemljanika, hoolekandeasutuste kuraator); Olev Eskola (Ivan Kuzmitš Špekin, postiülem); Aleksander Mägi (Pjotr Ivanovitš Dobtšinski, mõisnik); Ants Eskola (Ivan Aleksandrovitš Hlestakov, ametnik Peterburist); Hugo Laur (Ossip, tema teener); Voldemar Alev (Abdulin, kaupmees); Hermann Iila (Sandarm). Lindistatud veebruaris 1952. Ümbervõte lintidelt AS-535 (1-5) Priit Kuulberg veebruar 2020.</description>
       <itunes:summary>Kuuldemäng "Revident" 01. Autor Nikolai Gogol. Lavastaja Ants Lauter. Näitejuht raadios Kaarel Toom. Osades: Arno Suurorg (Anton Antonovitš Skvoznik, Dmuhhanovski linnapea); Johannes Kaljola (Pjotr Ivanovitš Bobtšinski, mõisnik); Lisl Lindau (Anna Andrejevna, linnapea naine); Ellen Liiger (Maria Antonovna, linnapea tütar); Frans Malmsten (Luka Lukitš Hlopov, koolideülem); Valdeko Ratassepp (Ammos Fjodorovitš Ljapkin-Tjapkin, kohtunik); Olev Tinn (Artemi Filippovitš Zemljanika, hoolekandeasutuste kuraator); Olev Eskola (Ivan Kuzmitš Špekin, postiülem); Aleksander Mägi (Pjotr Ivanovitš Dobtšinski, mõisnik); Ants Eskola (Ivan Aleksandrovitš Hlestakov, ametnik Peterburist); Hugo Laur (Ossip, tema teener); Voldemar Alev (Abdulin, kaupmees); Hermann Iila (Sandarm). Lindistatud veebruaris 1952. Ümbervõte lintidelt AS-535 (1-5) Priit Kuulberg veebruar 2020.</itunes:summary>
-      <pubDate>Tue, 29 Dec 2026 10:40:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 10:29:03 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-revident-01</link>
       <guid isPermaLink="false">kuuldemang-revident-01</guid>
       <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-revident-01" type="audio/x-m4a" length="27051799" />
@@ -19428,7 +19462,7 @@ Allan Noormets (Volli); Margus Tabor (Väinu); Piret Kalda (Meeta); Andres Raag 
       <itunes:title>KUULDEMÄNG. Revident. 02</itunes:title>
       <description>Kuuldemäng "Revident" 02. Autor Nikolai Gogol. Lavastaja Ants Lauter. Näitejuht raadios Kaarel Toom. Osades: Arno Suurorg (Anton Antonovitš Skvoznik, Dmuhhanovski linnapea); Johannes Kaljola (Pjotr Ivanovitš Bobtšinski, mõisnik); Lisl Lindau (Anna Andrejevna, linnapea naine); Ellen Liiger (Maria Antonovna, linnapea tütar); Frans Malmsten (Luka Lukitš Hlopov, koolideülem); Valdeko Ratassepp (Ammos Fjodorovitš Ljapkin-Tjapkin, kohtunik); Olev Tinn (Artemi Filippovitš Zemljanika, hoolekandeasutuste kuraator); Olev Eskola (Ivan Kuzmitš Špekin, postiülem); Aleksander Mägi (Pjotr Ivanovitš Dobtšinski, mõisnik); Ants Eskola (Ivan Aleksandrovitš Hlestakov, ametnik Peterburist); Hugo Laur (Ossip, tema teener); Voldemar Alev (Abdulin, kaupmees); Hermann Iila (Sandarm). Lindistatud veebruaris 1952. Ümbervõte lintidelt AS-535 (1-5) Priit Kuulberg veebruar 2020.</description>
       <itunes:summary>Kuuldemäng "Revident" 02. Autor Nikolai Gogol. Lavastaja Ants Lauter. Näitejuht raadios Kaarel Toom. Osades: Arno Suurorg (Anton Antonovitš Skvoznik, Dmuhhanovski linnapea); Johannes Kaljola (Pjotr Ivanovitš Bobtšinski, mõisnik); Lisl Lindau (Anna Andrejevna, linnapea naine); Ellen Liiger (Maria Antonovna, linnapea tütar); Frans Malmsten (Luka Lukitš Hlopov, koolideülem); Valdeko Ratassepp (Ammos Fjodorovitš Ljapkin-Tjapkin, kohtunik); Olev Tinn (Artemi Filippovitš Zemljanika, hoolekandeasutuste kuraator); Olev Eskola (Ivan Kuzmitš Špekin, postiülem); Aleksander Mägi (Pjotr Ivanovitš Dobtšinski, mõisnik); Ants Eskola (Ivan Aleksandrovitš Hlestakov, ametnik Peterburist); Hugo Laur (Ossip, tema teener); Voldemar Alev (Abdulin, kaupmees); Hermann Iila (Sandarm). Lindistatud veebruaris 1952. Ümbervõte lintidelt AS-535 (1-5) Priit Kuulberg veebruar 2020.</itunes:summary>
-      <pubDate>Tue, 29 Dec 2026 10:40:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 10:29:03 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-revident-02</link>
       <guid isPermaLink="false">kuuldemang-revident-02</guid>
       <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-revident-02" type="audio/x-m4a" length="20092557" />
@@ -19440,7 +19474,7 @@ Allan Noormets (Volli); Margus Tabor (Väinu); Piret Kalda (Meeta); Andres Raag 
       <itunes:title>KUULDEMÄNG. Sinuga on seltsimehed</itunes:title>
       <description>Kuuldemäng "Sinuga on seltsimehed". Autor Maria Priležajeva. Raadiole seadnud Linda Algvere. Režissöör Kaarel Toom. Osades Helmut Vaag, Leo Martin, Priit Raudkivi, Olev Tinn, Aino Ripus, Albina Kausi, Betty Kuuskemaa, Aarne Ruus. Lindistatud 1950. aastal.</description>
       <itunes:summary>Kuuldemäng "Sinuga on seltsimehed". Autor Maria Priležajeva. Raadiole seadnud Linda Algvere. Režissöör Kaarel Toom. Osades Helmut Vaag, Leo Martin, Priit Raudkivi, Olev Tinn, Aino Ripus, Albina Kausi, Betty Kuuskemaa, Aarne Ruus. Lindistatud 1950. aastal.</itunes:summary>
-      <pubDate>Tue, 29 Dec 2026 10:40:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 10:29:03 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kuuldemang-sinuga-on-seltsimehed</link>
       <guid isPermaLink="false">kuuldemang-kuuldemang-sinuga-on-seltsimehed</guid>
       <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-kuuldemang-sinuga-on-seltsimehed" type="audio/x-m4a" length="25133413" />
@@ -19454,7 +19488,7 @@ Allan Noormets (Volli); Margus Tabor (Väinu); Piret Kalda (Meeta); Andres Raag 
 Režissöör Toomas Lõhmuste. Helirežissöör Külli Tüli. Esitaja Anu Lamp (Naine). Teadustused: Toomas lõhmuste.</description>
       <itunes:summary>Kuuldemäng "Pietá". Autor Astrid Saalbach. Tõlkija Eha Vain. Naine on hotellitoas öö veetnud mehega, kes surnud... Ta helistab armukesele, kellest lahku läinud. 
 Režissöör Toomas Lõhmuste. Helirežissöör Külli Tüli. Esitaja Anu Lamp (Naine). Teadustused: Toomas lõhmuste.</itunes:summary>
-      <pubDate>Tue, 29 Dec 2026 10:40:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 10:29:03 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kuuldemang-pieta</link>
       <guid isPermaLink="false">kuuldemang-kuuldemang-pieta</guid>
       <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-kuuldemang-pieta" type="audio/x-m4a" length="25371503" />
@@ -19472,7 +19506,7 @@ Tõlkija Silvia Luksep. Režissöör Einar Kraut. Helirežissöör Malle Tandre.
 Allegooriline kuuldemäng inimeste lõppematust loovusest, võitluses looduse stiihiaga. Selle pika järjekindla heitluse tulemusena jääb siiski võitjaks inimene. 
 
 Tõlkija Silvia Luksep. Režissöör Einar Kraut. Helirežissöör Malle Tandre. Helioperaator Külliki Kabel. Toimetaja Arvi Maasik. Osades: Andres Ots (Teru); Murel Puusild (Momo); Lia Tarmo (Vali hääl); Aarne Üksküla (Kenmun); Jüri Vlassov (Sahmerdaja); Lembit Kees (Ahnepäits); Artur Ots (Küürselg); Mihkel Smeljanski (Ninatark); Raik Raudmäe (Kergemeel); Malle Treial (Edvistaja); Ly Rebbas (Lapsemeel); Ly Tedre (Uudishimutseja); Helle Kuningas (Ilus tüdruk); Maimu Pajusaar (Mustahamba). Lindistatud novembris 1974.</itunes:summary>
-      <pubDate>Tue, 29 Dec 2026 10:40:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 10:29:03 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kuuldemang-loomine</link>
       <guid isPermaLink="false">kuuldemang-kuuldemang-loomine</guid>
       <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-kuuldemang-loomine" type="audio/x-m4a" length="27420638" />
@@ -19484,7 +19518,7 @@ Tõlkija Silvia Luksep. Režissöör Einar Kraut. Helirežissöör Malle Tandre.
       <itunes:title>KUULDEMÄNG. Vennaskond hooldab äraeksinut</itunes:title>
       <description>Kuuldemäng "Vennaskond hooldab äraeksinut". Kuuldepilt lastele jutustusest "Valge võtme vennaskond". Autor: František Langer. Raadiole seadnud: Juhan Saar. Helioperaator: Aino Helk. Osades: Salme Reek, Velda Otsus, Leili Bluumer, Leo Martin jt. Lindistatud novembris 1961. Ümbervõte lindilt S-1193 Priit Kuulberg juuli 2011.</description>
       <itunes:summary>Kuuldemäng "Vennaskond hooldab äraeksinut". Kuuldepilt lastele jutustusest "Valge võtme vennaskond". Autor: František Langer. Raadiole seadnud: Juhan Saar. Helioperaator: Aino Helk. Osades: Salme Reek, Velda Otsus, Leili Bluumer, Leo Martin jt. Lindistatud novembris 1961. Ümbervõte lindilt S-1193 Priit Kuulberg juuli 2011.</itunes:summary>
-      <pubDate>Tue, 29 Dec 2026 10:40:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 10:29:03 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kuuldemang-vennaskond-hooldab-araeksinut</link>
       <guid isPermaLink="false">kuuldemang-kuuldemang-vennaskond-hooldab-araeksinut</guid>
       <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-kuuldemang-vennaskond-hooldab-araeksinut" type="audio/x-m4a" length="7128863" />
@@ -19496,7 +19530,7 @@ Tõlkija Silvia Luksep. Režissöör Einar Kraut. Helirežissöör Malle Tandre.
       <itunes:title>KUULDEMÄNG. Rahvavalgustaja. 02</itunes:title>
       <description>Kuuldemäng "Rahvavalgustaja" 02 Ugala teatri etenduse põhjal. Autor Ernst Peterson-Särgava. Näitejuht Aleksander Sats. Toimetaja Nelly Liht. Osades Viljandi teatri Ugala näitlejad: Aleksander Juhani (Mudila köster Arnikas); Anu Murss (Arnika emand); Einari Koppel (Ruudi Arnikas); Leida Aru või Alice Mägi (Luise Kaasike); Artur Nõmmik (Opman Kurg); Tiina Suits (Kure emand); Priit Ratas (Kaupmees Annemann); Lembit Põder (Pagar Maasikas); Evi Rauer (Alviine Maasikas); Karl Liigand (Heinrich Madaras); Oskar Liigand (Jürisson); Elvi Niine (Liisa, Arnika teenija); Voldemar Ader (Jüri, Arnika sulane); Karl Ader (Mölder Reimer); Terje Kukk (Helene Reimer); Paul Ruubel (Pastor Rümpler); Aleksander Niine (Vallavanem Kreutzberg); Erna Konts (Kreutzbergi emand); Lembo Mägi (Angerja Mihkel); Salme Tamm (Angerja eit); Maimu Sonn (Angerja Anni); Votele Kuusik (Vallakirjutaja Kivi); Laine Vaga (Kivi emand); Aleksander Sats (Kooliõpetaja Oaõis); Oskar Lumi (I külapoiss); Ülo Selter (II külapoiss); Alice Mägi või Leida Aru (I külaeit); Voldemar Urbel (I külamees); Harry Tomson (II külamees). Lindistatud 1954. aastal. Ümbervõte lintidelt PS-1603 (1-3) Priit Kuulberg veebruar 2017.</description>
       <itunes:summary>Kuuldemäng "Rahvavalgustaja" 02 Ugala teatri etenduse põhjal. Autor Ernst Peterson-Särgava. Näitejuht Aleksander Sats. Toimetaja Nelly Liht. Osades Viljandi teatri Ugala näitlejad: Aleksander Juhani (Mudila köster Arnikas); Anu Murss (Arnika emand); Einari Koppel (Ruudi Arnikas); Leida Aru või Alice Mägi (Luise Kaasike); Artur Nõmmik (Opman Kurg); Tiina Suits (Kure emand); Priit Ratas (Kaupmees Annemann); Lembit Põder (Pagar Maasikas); Evi Rauer (Alviine Maasikas); Karl Liigand (Heinrich Madaras); Oskar Liigand (Jürisson); Elvi Niine (Liisa, Arnika teenija); Voldemar Ader (Jüri, Arnika sulane); Karl Ader (Mölder Reimer); Terje Kukk (Helene Reimer); Paul Ruubel (Pastor Rümpler); Aleksander Niine (Vallavanem Kreutzberg); Erna Konts (Kreutzbergi emand); Lembo Mägi (Angerja Mihkel); Salme Tamm (Angerja eit); Maimu Sonn (Angerja Anni); Votele Kuusik (Vallakirjutaja Kivi); Laine Vaga (Kivi emand); Aleksander Sats (Kooliõpetaja Oaõis); Oskar Lumi (I külapoiss); Ülo Selter (II külapoiss); Alice Mägi või Leida Aru (I külaeit); Voldemar Urbel (I külamees); Harry Tomson (II külamees). Lindistatud 1954. aastal. Ümbervõte lintidelt PS-1603 (1-3) Priit Kuulberg veebruar 2017.</itunes:summary>
-      <pubDate>Tue, 29 Dec 2026 10:40:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 10:29:03 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kuuldemang-rahvavalgustaja-02</link>
       <guid isPermaLink="false">kuuldemang-kuuldemang-rahvavalgustaja-02</guid>
       <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-kuuldemang-rahvavalgustaja-02" type="audio/x-m4a" length="11699249" />
@@ -19508,7 +19542,7 @@ Tõlkija Silvia Luksep. Režissöör Einar Kraut. Helirežissöör Malle Tandre.
       <itunes:title>KUULDEMÄNG. Rahvavalgustaja. 01</itunes:title>
       <description>Kuuldemäng "Rahvavalgustaja" 01 Ugala teatri etenduse põhjal. Autor Ernst Peterson-Särgava. Näitejuht Aleksander Sats. Toimetaja Nelly Liht. Osades Viljandi teatri Ugala näitlejad: Aleksander Juhani (Mudila köster Arnikas); Anu Murss (Arnika emand); Einari Koppel (Ruudi Arnikas); Leida Aru või Alice Mägi (Luise Kaasike); Artur Nõmmik (Opman Kurg); Tiina Suits (Kure emand); Priit Ratas (Kaupmees Annemann); Lembit Põder (Pagar Maasikas); Evi Rauer (Alviine Maasikas); Karl Liigand (Heinrich Madaras); Oskar Liigand (Jürisson); Elvi Niine (Liisa, Arnika teenija); Voldemar Ader (Jüri, Arnika sulane); Karl Ader (Mölder Reimer); Terje Kukk (Helene Reimer); Paul Ruubel (Pastor Rümpler); Aleksander Niine (Vallavanem Kreutzberg); Erna Konts (Kreutzbergi emand); Lembo Mägi (Angerja Mihkel); Salme Tamm (Angerja eit); Maimu Sonn (Angerja Anni); Votele Kuusik (Vallakirjutaja Kivi); Laine Vaga (Kivi emand); Aleksander Sats (Kooliõpetaja Oaõis); Oskar Lumi (I külapoiss); Ülo Selter (II külapoiss); Alice Mägi või Leida Aru (I külaeit); Voldemar Urbel (I külamees); Harry Tomson (II külamees). Lindistatud 1954. aastal. Ümbervõte lintidelt PS-1603 (1-3) Priit Kuulberg veebruar 2017.</description>
       <itunes:summary>Kuuldemäng "Rahvavalgustaja" 01 Ugala teatri etenduse põhjal. Autor Ernst Peterson-Särgava. Näitejuht Aleksander Sats. Toimetaja Nelly Liht. Osades Viljandi teatri Ugala näitlejad: Aleksander Juhani (Mudila köster Arnikas); Anu Murss (Arnika emand); Einari Koppel (Ruudi Arnikas); Leida Aru või Alice Mägi (Luise Kaasike); Artur Nõmmik (Opman Kurg); Tiina Suits (Kure emand); Priit Ratas (Kaupmees Annemann); Lembit Põder (Pagar Maasikas); Evi Rauer (Alviine Maasikas); Karl Liigand (Heinrich Madaras); Oskar Liigand (Jürisson); Elvi Niine (Liisa, Arnika teenija); Voldemar Ader (Jüri, Arnika sulane); Karl Ader (Mölder Reimer); Terje Kukk (Helene Reimer); Paul Ruubel (Pastor Rümpler); Aleksander Niine (Vallavanem Kreutzberg); Erna Konts (Kreutzbergi emand); Lembo Mägi (Angerja Mihkel); Salme Tamm (Angerja eit); Maimu Sonn (Angerja Anni); Votele Kuusik (Vallakirjutaja Kivi); Laine Vaga (Kivi emand); Aleksander Sats (Kooliõpetaja Oaõis); Oskar Lumi (I külapoiss); Ülo Selter (II külapoiss); Alice Mägi või Leida Aru (I külaeit); Voldemar Urbel (I külamees); Harry Tomson (II külamees). Lindistatud 1954. aastal. Ümbervõte lintidelt PS-1603 (1-3) Priit Kuulberg veebruar 2017.</itunes:summary>
-      <pubDate>Tue, 29 Dec 2026 10:40:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 10:29:03 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kuuldemang-rahvavalgustaja-01</link>
       <guid isPermaLink="false">kuuldemang-kuuldemang-rahvavalgustaja-01</guid>
       <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-kuuldemang-rahvavalgustaja-01" type="audio/x-m4a" length="35490281" />
@@ -19520,7 +19554,7 @@ Tõlkija Silvia Luksep. Režissöör Einar Kraut. Helirežissöör Malle Tandre.
       <itunes:title>KUULDEMÄNG. Meridiaani viimne öö</itunes:title>
       <description>Kuuldemäng "Meridiaani viimne öö". Autor Algimantas Polis. Tõlkija Imbi Jeletsky. Režissöör Kaarel Toom. Helirežissöör Aino Lauri. Helioperaator Urve Marka. Muusikaline kujundaja Jaan Koha. Toimetaja Arvi Maasik. Osades: Ilmar Tammur, Einari Koppel, Ain Jürisson, Aksel Orav, Einar Kraut, Ants Jõgi, Robert Gutman, Aare Laanemets. Lindistatud novembris 1976. PS-2617</description>
       <itunes:summary>Kuuldemäng "Meridiaani viimne öö". Autor Algimantas Polis. Tõlkija Imbi Jeletsky. Režissöör Kaarel Toom. Helirežissöör Aino Lauri. Helioperaator Urve Marka. Muusikaline kujundaja Jaan Koha. Toimetaja Arvi Maasik. Osades: Ilmar Tammur, Einari Koppel, Ain Jürisson, Aksel Orav, Einar Kraut, Ants Jõgi, Robert Gutman, Aare Laanemets. Lindistatud novembris 1976. PS-2617</itunes:summary>
-      <pubDate>Tue, 29 Dec 2026 10:40:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 10:29:03 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-meridiaani-viimne-oo</link>
       <guid isPermaLink="false">kuuldemang-meridiaani-viimne-oo</guid>
       <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-meridiaani-viimne-oo" type="audio/x-m4a" length="24688002" />
@@ -19532,7 +19566,7 @@ Tõlkija Silvia Luksep. Režissöör Einar Kraut. Helirežissöör Malle Tandre.
       <itunes:title>KUULDEMÄNG. Vene küsimus. 01</itunes:title>
       <description>Kuuldemäng "Vene küsimus" 01. Autor Konstantin Simonov. Helioperaator Ludmilla Oruvee. Osades Paul Pinna, Hugo Malmsten, Ants Eskola, Rudolf Nuude, Ruut Tarmo, Hugo Laur, Aleksander Randviir, Albert Üksip, Heli Viisimaa, Astrid Lepa, Ants Lauter. Lindistatud 1953. aastal. Restaureerinud lintidelt PAS-890 (1-2) ja AS-66 Priit Kuulberg detsember 2019.</description>
       <itunes:summary>Kuuldemäng "Vene küsimus" 01. Autor Konstantin Simonov. Helioperaator Ludmilla Oruvee. Osades Paul Pinna, Hugo Malmsten, Ants Eskola, Rudolf Nuude, Ruut Tarmo, Hugo Laur, Aleksander Randviir, Albert Üksip, Heli Viisimaa, Astrid Lepa, Ants Lauter. Lindistatud 1953. aastal. Restaureerinud lintidelt PAS-890 (1-2) ja AS-66 Priit Kuulberg detsember 2019.</itunes:summary>
-      <pubDate>Tue, 29 Dec 2026 10:40:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 10:29:03 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-vene-kusimus-01</link>
       <guid isPermaLink="false">kuuldemang-vene-kusimus-01</guid>
       <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-vene-kusimus-01" type="audio/x-m4a" length="18533063" />
@@ -19544,7 +19578,7 @@ Tõlkija Silvia Luksep. Režissöör Einar Kraut. Helirežissöör Malle Tandre.
       <itunes:title>KUULDEMÄNG. Vene küsimus. 02</itunes:title>
       <description>Kuuldemäng "Vene küsimus" 02. Autor Konstantin Simonov. Helioperaator Ludmilla Oruvee. Osades: Paul Pinna, Hugo Malmsten, Ants Eskola, Rudolf Nuude, Ruut Tarmo, Hugo Laur, Aleksander Randviir, Albert Üksip, Heli Viisimaa, Astrid Lepa, Ants Lauter. Lindistatud 1953. aastal. Restaureerinud lintidelt PAS-890 (1-2) ja AS-66 Priit Kuulberg detsember 2019</description>
       <itunes:summary>Kuuldemäng "Vene küsimus" 02. Autor Konstantin Simonov. Helioperaator Ludmilla Oruvee. Osades: Paul Pinna, Hugo Malmsten, Ants Eskola, Rudolf Nuude, Ruut Tarmo, Hugo Laur, Aleksander Randviir, Albert Üksip, Heli Viisimaa, Astrid Lepa, Ants Lauter. Lindistatud 1953. aastal. Restaureerinud lintidelt PAS-890 (1-2) ja AS-66 Priit Kuulberg detsember 2019</itunes:summary>
-      <pubDate>Tue, 29 Dec 2026 10:40:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 10:29:03 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-vene-kusimus-02</link>
       <guid isPermaLink="false">kuuldemang-vene-kusimus-02</guid>
       <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-vene-kusimus-02" type="audio/x-m4a" length="22907915" />
@@ -19568,7 +19602,7 @@ Raadioteatri kuuldemäng "Päev" sai PRIX EUROPA’l kõrge tunnustuse – Speci
 Esitajad: 
 Ingrid Isotamm, Marianne Kütt, Peeter Rästas, Helgur Rosenthal, Erni Kask, Anti Kobin, Tarmo Tagamets, Anneli Rahkema, Margus Grosnõi. 
 NB! Teadustused plaadil.</itunes:summary>
-      <pubDate>Tue, 29 Dec 2026 10:40:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 10:29:03 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kuuldemang-paev</link>
       <guid isPermaLink="false">kuuldemang-kuuldemang-paev</guid>
       <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-kuuldemang-paev" type="audio/x-m4a" length="45000000" />
@@ -19586,7 +19620,7 @@ Režissöör Toomas Lõhmuste. Helilooja Märt-Matis Lill. Helirežissöör Kül
 Kuidas mõjutab mehe hingeelu elu ilma mobiiltelefonita? Ja mis veel hullem: elu mobiiltelefoniga, kui mitte keegi ei helista?! 
 
 Režissöör Toomas Lõhmuste. Helilooja Märt-Matis Lill. Helirežissöör Külliki Valdma. Osades: Janek Joost (Jürka); Kersti Heinloo (Mari); Hele Kõre (Tütar); Alo Kõrve (Poeg); Tõnn Lamp (Müüja). Teadustused plaadil. Lindistatud 2007. aastal.</itunes:summary>
-      <pubDate>Tue, 29 Dec 2026 10:40:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 10:29:03 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kuuldemang-nokia</link>
       <guid isPermaLink="false">kuuldemang-kuuldemang-nokia</guid>
       <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-kuuldemang-nokia" type="audio/x-m4a" length="12036821" />
@@ -19598,7 +19632,7 @@ Režissöör Toomas Lõhmuste. Helilooja Märt-Matis Lill. Helirežissöör Kül
       <itunes:title>KUULDEMÄNG. Inimene ei alistu</itunes:title>
       <description>Kuuldemäng "Inimene ei alistu". Dokumentaalne raadiojutustus. Autor A. Semjonova. Toimetaja Lydia Mölder. Režissöör Aarne Ruus. Muusikaline kujundaja Heino Jürisalu. Helioperaator Mai Sepling. Osades: Heino Mandri, Endel Nõmberg, Hermann Iila, Valdur Himbek, Helend Peep, Ants Kivirähk, Endel Padrik, Elfriede Ilves. Ümbervõte lindilt PS-915. Lindistatud aprillis 1964. Ümbervõte lindilt PS-915 Priit Kuulberg november 2015.</description>
       <itunes:summary>Kuuldemäng "Inimene ei alistu". Dokumentaalne raadiojutustus. Autor A. Semjonova. Toimetaja Lydia Mölder. Režissöör Aarne Ruus. Muusikaline kujundaja Heino Jürisalu. Helioperaator Mai Sepling. Osades: Heino Mandri, Endel Nõmberg, Hermann Iila, Valdur Himbek, Helend Peep, Ants Kivirähk, Endel Padrik, Elfriede Ilves. Ümbervõte lindilt PS-915. Lindistatud aprillis 1964. Ümbervõte lindilt PS-915 Priit Kuulberg november 2015.</itunes:summary>
-      <pubDate>Tue, 29 Dec 2026 10:40:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 10:29:03 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kuuldemang-inimene-ei-alistu</link>
       <guid isPermaLink="false">kuuldemang-kuuldemang-inimene-ei-alistu</guid>
       <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-kuuldemang-inimene-ei-alistu" type="audio/x-m4a" length="14039134" />
@@ -19610,7 +19644,7 @@ Režissöör Toomas Lõhmuste. Helilooja Märt-Matis Lill. Helirežissöör Kül
       <itunes:title>KUULDEMÄNG. Kaitseingel Nebraskast. 02</itunes:title>
       <description>Kuuldemäng "Kaitseingel Nebraskast" 02.Autor August Jakobson. Tallinna Riikliku Draamateatri lavastuse järgi kuuldemänguks seadnud Iko Maran. Režissöör raadios Kaarel Toom. Osades: Aino Talvi (Ingeborg); Lisl Lindau (Astrid); Hugo Laur (Anker Ankersern, Ingeborgi vend, Samuel Sunne ajalehe tegevtoimetaja); Ants Eskola (Truman); Olev Eskola (Möller) jt. Lindistatud septembris 1952. Ümbervõte lintidelt PS-1521 (1-3) Priit Kuulberg jaanuar 2017.</description>
       <itunes:summary>Kuuldemäng "Kaitseingel Nebraskast" 02.Autor August Jakobson. Tallinna Riikliku Draamateatri lavastuse järgi kuuldemänguks seadnud Iko Maran. Režissöör raadios Kaarel Toom. Osades: Aino Talvi (Ingeborg); Lisl Lindau (Astrid); Hugo Laur (Anker Ankersern, Ingeborgi vend, Samuel Sunne ajalehe tegevtoimetaja); Ants Eskola (Truman); Olev Eskola (Möller) jt. Lindistatud septembris 1952. Ümbervõte lintidelt PS-1521 (1-3) Priit Kuulberg jaanuar 2017.</itunes:summary>
-      <pubDate>Tue, 29 Dec 2026 10:40:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 10:29:03 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kaitseingel-nebraskast-02</link>
       <guid isPermaLink="false">kuuldemang-kaitseingel-nebraskast-02</guid>
       <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-kaitseingel-nebraskast-02" type="audio/x-m4a" length="11057764" />
@@ -19622,7 +19656,7 @@ Režissöör Toomas Lõhmuste. Helilooja Märt-Matis Lill. Helirežissöör Kül
       <itunes:title>KUULDEMÄNG. Kaitseingel Nebraskast. 01</itunes:title>
       <description>Kuuldemäng "Kaitseingel Nebraskast" 01. Autor August Jakobson. Tallinna Riikliku Draamateatri lavastuse järgi kuuldemänguks seadnud Iko Maran. Režissöör raadios Kaarel Toom. Osades: Aino Talvi (Ingeborg); Lisl Lindau (Astrid); Hugo Laur (Anker Ankersern, Ingeborgi vend, Samuel Sunne ajalehe tegevtoimetaja); Ants Eskola (Truman); Olev Eskola (Möller) jt. Lindistatud septembris 1952. Ümbervõte lintidelt PS-1521 (1-3) Priit Kuulberg jaanuar 2017.</description>
       <itunes:summary>Kuuldemäng "Kaitseingel Nebraskast" 01. Autor August Jakobson. Tallinna Riikliku Draamateatri lavastuse järgi kuuldemänguks seadnud Iko Maran. Režissöör raadios Kaarel Toom. Osades: Aino Talvi (Ingeborg); Lisl Lindau (Astrid); Hugo Laur (Anker Ankersern, Ingeborgi vend, Samuel Sunne ajalehe tegevtoimetaja); Ants Eskola (Truman); Olev Eskola (Möller) jt. Lindistatud septembris 1952. Ümbervõte lintidelt PS-1521 (1-3) Priit Kuulberg jaanuar 2017.</itunes:summary>
-      <pubDate>Tue, 29 Dec 2026 10:40:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 10:29:03 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kaitseingel-nebraskast-01</link>
       <guid isPermaLink="false">kuuldemang-kaitseingel-nebraskast-01</guid>
       <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-kaitseingel-nebraskast-01" type="audio/x-m4a" length="38328030" />
@@ -19640,7 +19674,7 @@ Raadioteater 2008</description>
 Kosmosejutt. Koguperelugu kirjaniku loomeprotsessist ja fantaasiailmast. 
 Osades: Sten Karpov (Oliüks); Rain Simmul (Kirjanik); Riina Maidre (Terevant); Helene Vannari (Visavillem); Ines Aru (Vanaema); Liivika Hanstin (Üheksajalg); Tarmo Tagamets (Kurtulpea); Külli Teetamm (Kallerdis). Teistes osades: Kati Kivitar, Hellar Bergmann, Ajjar Ausma, Kirsi Ansper, Teisi Tubin. Teadustused: algus Rain Simmul, lõpp Pille-Riin Purje. 
 Raadioteater 2008</itunes:summary>
-      <pubDate>Tue, 29 Dec 2026 10:40:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 10:29:03 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kuuldemang-oliuks</link>
       <guid isPermaLink="false">kuuldemang-kuuldemang-oliuks</guid>
       <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-kuuldemang-oliuks" type="audio/x-m4a" length="17841811" />
@@ -19658,7 +19692,7 @@ Režissöör ja muusikaline kujundaja Tamur Tohver. Helirežissöör Külliki Va
 Jaan Kruusvallile omane dialoog sillast inimeste vahel. Mees ja naine on koos elanud pika elu. Nüüd kõlab nende kahekõne otsekui muust maailmast irdunud saarel, millele viiva silla suurvesi minema uhub. Mis on neil teineteisele veel öelda, mis jääbki ütlemata? 
 
 Režissöör ja muusikaline kujundaja Tamur Tohver. Helirežissöör Külliki Valdma. Osades: Kalju Komissarov (Mees); Mari Lill (Naine). NB! Teadustused plaadil. Lindistatud 2008. aastal.</itunes:summary>
-      <pubDate>Tue, 29 Dec 2026 10:40:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 10:29:03 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kuuldemang-sild</link>
       <guid isPermaLink="false">kuuldemang-kuuldemang-sild</guid>
       <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-kuuldemang-sild" type="audio/x-m4a" length="19711613" />
@@ -19670,7 +19704,7 @@ Režissöör ja muusikaline kujundaja Tamur Tohver. Helirežissöör Külliki Va
       <itunes:title>KUULDEMÄNG. Valendab üksik puri</itunes:title>
       <description>Kuuldemäng "Valendab üksik puri". Autor Valentin Katajev. Raadiole seadja Oskar Põlla. Režissöör Aarne Ruus. Toimetaja Rosalie Toom. Muusikaline kujundaja Eero Sepling. Helirežissöör Eero Sepling. Osades Tallinna Riikliku Akadeemilise Draamateatri näitlejad: Aleksander Mägi (Vanaisa); Salme Reek (Gavrik), Voldemar Alev (Terenti); Valdeko Ratassepp (Zokov, madrus soomuslaevalt Potjomkin); Ellen Liiger (Petja, Gavriku sõber); Olev Tinn (Ilja Borissovitš); Franz Malmsten (Jossif Karlovitš); Oskar Põlla (Nuuskur); Linda Tubin (köögitüdruk). Salvestatud novembris 1952. Ümbervõte lindilt PS-1125 Priit Kuulberg oktoober 2016.</description>
       <itunes:summary>Kuuldemäng "Valendab üksik puri". Autor Valentin Katajev. Raadiole seadja Oskar Põlla. Režissöör Aarne Ruus. Toimetaja Rosalie Toom. Muusikaline kujundaja Eero Sepling. Helirežissöör Eero Sepling. Osades Tallinna Riikliku Akadeemilise Draamateatri näitlejad: Aleksander Mägi (Vanaisa); Salme Reek (Gavrik), Voldemar Alev (Terenti); Valdeko Ratassepp (Zokov, madrus soomuslaevalt Potjomkin); Ellen Liiger (Petja, Gavriku sõber); Olev Tinn (Ilja Borissovitš); Franz Malmsten (Jossif Karlovitš); Oskar Põlla (Nuuskur); Linda Tubin (köögitüdruk). Salvestatud novembris 1952. Ümbervõte lindilt PS-1125 Priit Kuulberg oktoober 2016.</itunes:summary>
-      <pubDate>Tue, 29 Dec 2026 10:40:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 10:29:03 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-valendab-uksik-puri</link>
       <guid isPermaLink="false">kuuldemang-valendab-uksik-puri</guid>
       <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-valendab-uksik-puri" type="audio/x-m4a" length="21883758" />
@@ -19682,7 +19716,7 @@ Režissöör ja muusikaline kujundaja Tamur Tohver. Helirežissöör Külliki Va
       <itunes:title>KUULDEMÄNG. Surnud hinged 01</itunes:title>
       <description>Kuuldemäng "Surnud hinged" 01, autor Nikolai Gogol, raadiole seadnud Iko Maran, režissöör Kaarel Toom, toimetaja Ly Tuiman. Osades: Hugo Laur (Jutustaja); Voldemar Alev (Tšitšikov); Alfred Rebane (Manilov); Arno Suurorg (Sobakevitš); Voldemar Panso (Nozdrjov); Linda Tubin (Korobotška); Eino Baskin (Pljuškin). Episoodides: Lisl Lindau, Erna Korjus, Inna Taarna, Maimu Orgussaar, Leida Laius, Aado Hõimre, Ants Jõgi, Franz Malmsten, Lembit Rajala, Olev Eskola, Olev Tinn, Edgar Vilba. Lindistatud veebruar 1952, ümbervõte lintidelt VAS-3031 (1-2) Priit Kuulberg detsember 2010.</description>
       <itunes:summary>Kuuldemäng "Surnud hinged" 01, autor Nikolai Gogol, raadiole seadnud Iko Maran, režissöör Kaarel Toom, toimetaja Ly Tuiman. Osades: Hugo Laur (Jutustaja); Voldemar Alev (Tšitšikov); Alfred Rebane (Manilov); Arno Suurorg (Sobakevitš); Voldemar Panso (Nozdrjov); Linda Tubin (Korobotška); Eino Baskin (Pljuškin). Episoodides: Lisl Lindau, Erna Korjus, Inna Taarna, Maimu Orgussaar, Leida Laius, Aado Hõimre, Ants Jõgi, Franz Malmsten, Lembit Rajala, Olev Eskola, Olev Tinn, Edgar Vilba. Lindistatud veebruar 1952, ümbervõte lintidelt VAS-3031 (1-2) Priit Kuulberg detsember 2010.</itunes:summary>
-      <pubDate>Tue, 29 Dec 2026 10:40:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 10:29:03 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kuuldemang-surnud-hinged-01</link>
       <guid isPermaLink="false">kuuldemang-kuuldemang-surnud-hinged-01</guid>
       <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-kuuldemang-surnud-hinged-01" type="audio/x-m4a" length="20876682" />
@@ -19694,7 +19728,7 @@ Režissöör ja muusikaline kujundaja Tamur Tohver. Helirežissöör Külliki Va
       <itunes:title>KUULDEMÄNG. Surnud hinged 02</itunes:title>
       <description>Kuuldemäng "Surnud hinged" 02, autor Nikolai Gogol, raadiole seadnud Iko Maran, režissöör Kaarel Toom, toimetaja Ly Tuiman. Osades: Hugo Laur (Jutustaja); Voldemar Alev (Tšitšikov); Alfred Rebane (Manilov); Arno Suurorg (Sobakevitš); Voldemar Panso (Nozdrjov); Linda Tubin (Korobotška); Eino Baskin (Pljuškin). Episoodides: Lisl Lindau, Erna Korjus, Inna Taarna, Maimu Orgussaar, Leida Laius, Aado Hõimre, Ants Jõgi, Franz Malmsten, Lembit Rajala, Olev Eskola, Olev Tinn, Edgar Vilba. Lindistatud veebruar 1952, ümbervõte lintidelt VAS-3031 (1-2) Priit Kuulberg detsember 2010.</description>
       <itunes:summary>Kuuldemäng "Surnud hinged" 02, autor Nikolai Gogol, raadiole seadnud Iko Maran, režissöör Kaarel Toom, toimetaja Ly Tuiman. Osades: Hugo Laur (Jutustaja); Voldemar Alev (Tšitšikov); Alfred Rebane (Manilov); Arno Suurorg (Sobakevitš); Voldemar Panso (Nozdrjov); Linda Tubin (Korobotška); Eino Baskin (Pljuškin). Episoodides: Lisl Lindau, Erna Korjus, Inna Taarna, Maimu Orgussaar, Leida Laius, Aado Hõimre, Ants Jõgi, Franz Malmsten, Lembit Rajala, Olev Eskola, Olev Tinn, Edgar Vilba. Lindistatud veebruar 1952, ümbervõte lintidelt VAS-3031 (1-2) Priit Kuulberg detsember 2010.</itunes:summary>
-      <pubDate>Tue, 29 Dec 2026 10:40:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 10:29:03 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kuuldemang-surnud-hinged-02</link>
       <guid isPermaLink="false">kuuldemang-kuuldemang-surnud-hinged-02</guid>
       <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-kuuldemang-surnud-hinged-02" type="audio/x-m4a" length="24686467" />
@@ -19712,7 +19746,7 @@ Esitavad näitlejad Ott Aardam, Mart Aas ja muusik Tõnis Leemets. Aleksander Al
 Dokumentaal-kuuldemäng Saaremaa mehe, Vallimäe talu peremehe Aleksander Alleni (hilisema nimega Aleksander Aas) mälestuste põhjal, sünniaastast 26nda eluaastani: 1900–1926. Ehedates mälestustes on raskusi ületavat elujõudu ja inimväärikust, valu ja rõõmu, nii naeru kui pisaraid.
 
 Esitavad näitlejad Ott Aardam, Mart Aas ja muusik Tõnis Leemets. Aleksander Alleni märkmete ja Theatrumi lavastuse põhjal raadiole seadnud Mart Aas, Marius Peterson, Tõnis Leemets, Külli Tüli ja Toomas Lõhmuste. Lindistatud 2007. aastal.</itunes:summary>
-      <pubDate>Tue, 29 Dec 2026 10:40:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 10:29:03 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kuuldemang-elu-sees</link>
       <guid isPermaLink="false">kuuldemang-kuuldemang-elu-sees</guid>
       <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-kuuldemang-elu-sees" type="audio/x-m4a" length="25183482" />
@@ -19730,7 +19764,7 @@ Tõlkija Ülev Aaloe. Režissöör ja raadiole seadja Virko Annus. Helirežissö
 Ühe suguvõsa neli põlvkonda naisi on üksteisele toeks. Oma probleemid on igas eas, nii tütrel, emal kui vanaemal. Elutarkust ja elurõõmu oskab sisendada kõige vanem. 
 
 Tõlkija Ülev Aaloe. Režissöör ja raadiole seadja Virko Annus. Helirežissöör Külliki Valdma. Osades: Kirke Algma (Brita); Kaspar Kannelmäe (Markus); Loona Riia Kasemets (Maarja); Elisabet Tamm (Tiina); Anne Veesaar (Mare); Marje Metsur (Ama). Teadustaja hääl - Tarmo Tiisler. Tr 1 Algusteadustus ja kuuldemäng 44.08. Tr 2 Lõputeadustus 00.38. Lindistatud 2007. aastal.</itunes:summary>
-      <pubDate>Tue, 29 Dec 2026 10:40:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 10:29:03 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kuuldemang-tudrukud-girlpower</link>
       <guid isPermaLink="false">kuuldemang-kuuldemang-tudrukud-girlpower</guid>
       <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-kuuldemang-tudrukud-girlpower" type="audio/x-m4a" length="21980449" />
@@ -19758,7 +19792,7 @@ Osades:
 Ilmar Tammur (Joosep); Linda Tubin (Ema); Aleksander Mägi (Isa); Linda Rummo (Mari). 
 Lindistatud 1953. aastal. 
 Ümbervõte lindilt S-336 Priit Kuulberg märts 2020.</itunes:summary>
-      <pubDate>Tue, 29 Dec 2026 10:40:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 10:29:03 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-teine-joosep</link>
       <guid isPermaLink="false">kuuldemang-teine-joosep</guid>
       <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-teine-joosep" type="audio/x-m4a" length="11065237" />
@@ -19770,7 +19804,7 @@ Lindistatud 1953. aastal.
       <itunes:title>KUULDEMÄNG. Surematuse viirus</itunes:title>
       <description>Kuuldepilt "Surematuse viirus" (ulmenovell). Autor Brian Auldis. Raadiole seadnud Priit Jõgar. Režissöör ja toimetaja Härmo Saarm. Muusikaline kujundaja ja helirežissöör Hannes Valdma. Helioperaator Külliki Kabel. Osades: Katrin Karisma (Cate); Igor Kurve (Eyle); Hans Korv (Delwin). Lindistatud novembris 1975. PAS-3844</description>
       <itunes:summary>Kuuldepilt "Surematuse viirus" (ulmenovell). Autor Brian Auldis. Raadiole seadnud Priit Jõgar. Režissöör ja toimetaja Härmo Saarm. Muusikaline kujundaja ja helirežissöör Hannes Valdma. Helioperaator Külliki Kabel. Osades: Katrin Karisma (Cate); Igor Kurve (Eyle); Hans Korv (Delwin). Lindistatud novembris 1975. PAS-3844</itunes:summary>
-      <pubDate>Tue, 29 Dec 2026 10:40:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 10:29:03 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kuuldemang-surematuse-viirus</link>
       <guid isPermaLink="false">kuuldemang-kuuldemang-surematuse-viirus</guid>
       <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-kuuldemang-surematuse-viirus" type="audio/x-m4a" length="12034203" />
@@ -19806,7 +19840,7 @@ Toimetaja – Tiina Vilu
 Pikkus: 3.47
 Kuuldemäng on valminud Filmimuuseumi ja Raadioteatri ühistööna ning põhineb tõestisündinud sündmustel.
 Raadioteater 2017</itunes:summary>
-      <pubDate>Tue, 29 Dec 2026 10:40:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 10:29:03 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kaadrid-eesti-filmiloost-valgustaja</link>
       <guid isPermaLink="false">kuuldemang-kaadrid-eesti-filmiloost-valgustaja</guid>
       <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-kaadrid-eesti-filmiloost-valgustaja" type="audio/x-m4a" length="1862415" />
@@ -19842,7 +19876,7 @@ Toimetaja – Tiina Vilu
 Pikkus: 4.50
 Kuuldemäng on valminud Filmimuuseumi ja Raadioteatri ühistööna ning põhineb tõestisündinud sündmustel.
 Raadioteater 2017</itunes:summary>
-      <pubDate>Tue, 29 Dec 2026 10:40:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 10:29:03 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kaadrid-eesti-filmiloost-helindamine</link>
       <guid isPermaLink="false">kuuldemang-kaadrid-eesti-filmiloost-helindamine</guid>
       <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-kaadrid-eesti-filmiloost-helindamine" type="audio/x-m4a" length="2378555" />
@@ -19864,7 +19898,7 @@ Režissöör ja raadiole seadja Toomas Lõhmuste. Muusikalised kujundajad Jaan �
 Osades: 
 Rein Oja (Juhan Liiv); Tõnu Aav (Jaak Järv); Andrus Vaarik (Eduard Vilde); Kalju Orro (Hugo Treffner); Aita Vaher (Liisa Golding); Toomas Taimla (Prants); Salme Reek (pr. Escholtz); Iivi Lepik (Ema); Jaanus Rohumaa (vend Joosep); Andres Ots (Professor); Anu Lamp (Haiglaõde); Luule Komissarov (Libu); Viktor Lanberg (Vene keele õpetaja); Meelis Muhu (Võimlemisõpetaja); Lauri-Kare Laos ja Andre Aarniste (Kirjastajad); Raivo Maripuu ja Meelis Pai (Hääled). 
 Lindistatud novembris 1993.</itunes:summary>
-      <pubDate>Tue, 29 Dec 2026 10:40:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 10:29:03 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kuuldemang-uleliigne-inimene</link>
       <guid isPermaLink="false">kuuldemang-kuuldemang-uleliigne-inimene</guid>
       <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-kuuldemang-uleliigne-inimene" type="audio/x-m4a" length="30223934" />
@@ -19884,7 +19918,7 @@ Piirsituatsioon, surmamõistetud vangi põgenemine lugu – põgenenu sisemonolo
 “Elu eest” on lavastaja Madis Kalmeti debüüt raadioteatris ning Pedro Krusteni loomingu esimene kuuldemänguseade. Lavastus loob isikupärase kontrasti pineva piirisituatsiooni ja inimese mõttemaailma sisemiste rütmide vahel. 
 
 Režissöör Madis Kalmet. Helirežissöör Külliki Valdma. Osades: Alo Kõrve (Mees); Hele Kõrve (Naine); Kaie Mihkelson (Ema hääl); Raivo Trass (Talumees); Taavi Teplenkov (Kohtuniku hääl); Madis Kalmet, Henrik Kalmet, Karl-Andreas Kalmet (Valvurid). Algus- ja lõputeadustus.</itunes:summary>
-      <pubDate>Tue, 29 Dec 2026 10:40:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 10:29:03 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kuuldemang-elu-eest</link>
       <guid isPermaLink="false">kuuldemang-kuuldemang-elu-eest</guid>
       <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-kuuldemang-elu-eest" type="audio/x-m4a" length="22834379" />
@@ -19902,7 +19936,7 @@ Režissöör Astrid Relve. Muusikaline kujundaja Tõnis Kõrvits. Helirežissö�
 Ühel uduküllasel suvepäeval helistab Salme Reegi uksekella Rops. Aga see on alles üllatuste algus! Südamlik fantaasiapilt armastatud näitleja ja paljude kuuldemängude lavastaja Salme Reegi saatusest, kus teater ja elu sujuvalt põimumas. 
 
 Režissöör Astrid Relve. Muusikaline kujundaja Tõnis Kõrvits. Helirežissöör Külliki Valdma. Toimetaja Pille-Riin Purje. Osades: Ülle Kaljuste (Salme); Mari Lill (Rops); Elisabet Tamm (Naine tänaval); Lembit Ulfsak (Mees trammis); Ain Lutsepp (Trammijuht): Katkend Henrik Ibseni näidendi "Peer Gynt" 1962. aasta lavastusest: Ema Ase - Salme Reek, Peer Gynt - Rein Aren. tr 1 - 37.02 kuuldemäng (algusteadustusega); tr 2 - 00.46 lõputeadustus. Lindistatud 2008. aastal.</itunes:summary>
-      <pubDate>Tue, 29 Dec 2026 10:40:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 10:29:03 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kuuldemang-uks-udune-paev</link>
       <guid isPermaLink="false">kuuldemang-kuuldemang-uks-udune-paev</guid>
       <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-kuuldemang-uks-udune-paev" type="audio/x-m4a" length="18571933" />
@@ -19924,7 +19958,7 @@ Eduard Tinn (Kippar Anderson); Ellen Liiger (Maarja); Rudolf Nuude (Mait Näkisa
 Raadiole seadnud Priit Raudkivi. Režissöör Kaarel Toom. Helirežissöör Eero Sepling. Helioperaator Aino Helk-Lauri. Toimetaja Lydia Mölder. 
 Osades: 
 Eduard Tinn (Kippar Anderson); Ellen Liiger (Maarja); Rudolf Nuude (Mait Näkisaar); Evi Rauer (Leena); Aarne Ruus (Kooliõpetaja); Leo Martin (Tohter); Hugo Laur (Jutustaja).</itunes:summary>
-      <pubDate>Tue, 29 Dec 2026 10:40:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 10:29:03 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kuuldemang-kippari-unerohi</link>
       <guid isPermaLink="false">kuuldemang-kuuldemang-kippari-unerohi</guid>
       <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-kuuldemang-kippari-unerohi" type="audio/x-m4a" length="34793193" />
@@ -19938,7 +19972,7 @@ Eduard Tinn (Kippar Anderson); Ellen Liiger (Maarja); Rudolf Nuude (Mait Näkisa
 Režissöör Kaarel Toom. Helirežissöör ja muusikaline kujundaja Asta Raamat. Helioperaatorid Heli Lutter-Paun ja Britta Jaanimägi. Toimetaja Ly Tuiman. Osades: Valdeko Ratassepp (Andres); Johannes Kaljola (Pearu); Evi Rauer (Krõõt); Aino Talvi (Mari); Hugo Laur (Sauna-Madis); Franz Malmsten (Juss); Linda Rummo (Liisi); Edgar Vilba (Joosep); Aleksander Mägi (Hundipalu Tiit); Eino Baskin (Noor Andres); Arno Suurorg (Kõrtsmik); Eduard Tinn (Köster); Ants Eskola (Rätsep Taar); Olev Tinn (Pearu sulane); Rudolf Nuude ja Ants Jõgi (talumehed); Kaarel Toom (jutustaja). CD1 - 44.51, CD2 - 43.30. NB! Kohati kopeerkaja, kahin. Lindistatud aprillis 1952.</description>
       <itunes:summary>Kuuldemäng "Vargamäe". Autor Anton Hansen Tammsaare. Stseene "Tõe ja õiguse" I osast. Raadiole seadnud Viktor Mellov, Andres Särevi teatrilavastuse põhjal. 
 Režissöör Kaarel Toom. Helirežissöör ja muusikaline kujundaja Asta Raamat. Helioperaatorid Heli Lutter-Paun ja Britta Jaanimägi. Toimetaja Ly Tuiman. Osades: Valdeko Ratassepp (Andres); Johannes Kaljola (Pearu); Evi Rauer (Krõõt); Aino Talvi (Mari); Hugo Laur (Sauna-Madis); Franz Malmsten (Juss); Linda Rummo (Liisi); Edgar Vilba (Joosep); Aleksander Mägi (Hundipalu Tiit); Eino Baskin (Noor Andres); Arno Suurorg (Kõrtsmik); Eduard Tinn (Köster); Ants Eskola (Rätsep Taar); Olev Tinn (Pearu sulane); Rudolf Nuude ja Ants Jõgi (talumehed); Kaarel Toom (jutustaja). CD1 - 44.51, CD2 - 43.30. NB! Kohati kopeerkaja, kahin. Lindistatud aprillis 1952.</itunes:summary>
-      <pubDate>Tue, 29 Dec 2026 10:40:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 10:29:03 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kuuldemang-vargamae</link>
       <guid isPermaLink="false">kuuldemang-kuuldemang-vargamae</guid>
       <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-kuuldemang-vargamae" type="audio/x-m4a" length="43280421" />
@@ -19950,7 +19984,7 @@ Režissöör Kaarel Toom. Helirežissöör ja muusikaline kujundaja Asta Raamat.
       <itunes:title>KUULDEMÄNG. Kuidas karastus teras 02</itunes:title>
       <description>Kuuldemäng "Kuidas karastus teras", autor Nikolai Ostrovski, raadiole seadja Bernhard Lülle, režissöör Kaarel Toom, helirežissöör Ernst Veber, muusikaline kujundaja Asta Raamat. Osades: Gunnar Kilgas (Pavel Kortšagin); Valdeko Ratassepp (Žuhrai); Ellen Liiger (Tonja); Leida Levald (Valja); Artur Ots (Sergei); Olev Tinn (Dimka); Voldemar Panso (Lissinski); Aino Ripus (Liisa); Voldemar Alev (Komandant); Rudolf Adelmann (Konvoi); Oskar Põlla (Solomõga); Lo Tui (Naine); Aleksander Mägi (Mees); Made Varango (Kristina); Aado Hõimre (Dolinnik); Voldemar Panso (Polkovnik); Aarne Ruus (Komandör); Maimu Orgussaar (Tonja ema); Juhan Jürgo (Artjom); Eduard Tinn (Žarki); Franz Malmsten (Pankratov); Aino Ripus (Õde); Aleksander Mägi (Professor); Aado Hõimre (II arst). CD 2 - 28:01. tr 1 - tr 2. Lindistatud 1948. Ümbervõte lintidelt S-90 (1-5).</description>
       <itunes:summary>Kuuldemäng "Kuidas karastus teras", autor Nikolai Ostrovski, raadiole seadja Bernhard Lülle, režissöör Kaarel Toom, helirežissöör Ernst Veber, muusikaline kujundaja Asta Raamat. Osades: Gunnar Kilgas (Pavel Kortšagin); Valdeko Ratassepp (Žuhrai); Ellen Liiger (Tonja); Leida Levald (Valja); Artur Ots (Sergei); Olev Tinn (Dimka); Voldemar Panso (Lissinski); Aino Ripus (Liisa); Voldemar Alev (Komandant); Rudolf Adelmann (Konvoi); Oskar Põlla (Solomõga); Lo Tui (Naine); Aleksander Mägi (Mees); Made Varango (Kristina); Aado Hõimre (Dolinnik); Voldemar Panso (Polkovnik); Aarne Ruus (Komandör); Maimu Orgussaar (Tonja ema); Juhan Jürgo (Artjom); Eduard Tinn (Žarki); Franz Malmsten (Pankratov); Aino Ripus (Õde); Aleksander Mägi (Professor); Aado Hõimre (II arst). CD 2 - 28:01. tr 1 - tr 2. Lindistatud 1948. Ümbervõte lintidelt S-90 (1-5).</itunes:summary>
-      <pubDate>Tue, 29 Dec 2026 10:40:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 10:29:03 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kuuldemang-kuidas-karastus-teras-02</link>
       <guid isPermaLink="false">kuuldemang-kuuldemang-kuidas-karastus-teras-02</guid>
       <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-kuuldemang-kuidas-karastus-teras-02" type="audio/x-m4a" length="13740071" />
@@ -19962,7 +19996,7 @@ Režissöör Kaarel Toom. Helirežissöör ja muusikaline kujundaja Asta Raamat.
       <itunes:title>KUULDEMÄNG. Kuidas karastus teras 01</itunes:title>
       <description>Kuuldemäng "Kuidas karastus teras", autor Nikolai Ostrovski, raadiole seadja Bernhard Lülle, režissöör Kaarel Toom, helirežissöör Ernst Veber, muusikaline kujundaja Asta Raamat. Osades: Gunnar Kilgas (Pavel Kortšagin); Valdeko Ratassepp (Žuhrai); Ellen Liiger (Tonja); Leida Levald (Valja); Artur Ots (Sergei); Olev Tinn (Dimka); Voldemar Panso (Lissinski); Aino Ripus (Liisa); Voldemar Alev (Komandant); Rudolf Adelmann (Konvoi); Oskar Põlla (Solomõga); Lo Tui (Naine); Aleksander Mägi (Mees); Made Varango (Kristina); Aado Hõimre (Dolinnik); Voldemar Panso (Polkovnik); Aarne Ruus (Komandör); Maimu Orgussaar (Tonja ema); Juhan Jürgo (Artjom); Eduard Tinn (Žarki); Franz Malmsten (Pankratov); Aino Ripus (Õde); Aleksander Mägi (Professor); Aado Hõimre (II arst). CD 1 - 59:07. tr 1 - tr 3. Lindistatud 1948. Ümbervõte lintidelt S-90 (1-5).</description>
       <itunes:summary>Kuuldemäng "Kuidas karastus teras", autor Nikolai Ostrovski, raadiole seadja Bernhard Lülle, režissöör Kaarel Toom, helirežissöör Ernst Veber, muusikaline kujundaja Asta Raamat. Osades: Gunnar Kilgas (Pavel Kortšagin); Valdeko Ratassepp (Žuhrai); Ellen Liiger (Tonja); Leida Levald (Valja); Artur Ots (Sergei); Olev Tinn (Dimka); Voldemar Panso (Lissinski); Aino Ripus (Liisa); Voldemar Alev (Komandant); Rudolf Adelmann (Konvoi); Oskar Põlla (Solomõga); Lo Tui (Naine); Aleksander Mägi (Mees); Made Varango (Kristina); Aado Hõimre (Dolinnik); Voldemar Panso (Polkovnik); Aarne Ruus (Komandör); Maimu Orgussaar (Tonja ema); Juhan Jürgo (Artjom); Eduard Tinn (Žarki); Franz Malmsten (Pankratov); Aino Ripus (Õde); Aleksander Mägi (Professor); Aado Hõimre (II arst). CD 1 - 59:07. tr 1 - tr 3. Lindistatud 1948. Ümbervõte lintidelt S-90 (1-5).</itunes:summary>
-      <pubDate>Tue, 29 Dec 2026 10:40:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 10:29:03 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kuuldemang-kuidas-karastus-teras-01</link>
       <guid isPermaLink="false">kuuldemang-kuuldemang-kuidas-karastus-teras-01</guid>
       <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-kuuldemang-kuidas-karastus-teras-01" type="audio/x-m4a" length="28997343" />
@@ -19984,7 +20018,7 @@ probleemidele: süvenev üksindus, pidetus, adekvaatse maailmataju kadu, läheda
 maskimängudesse sukeldumine või hoopis kontakt läbi lapseliku ja siira mänguprisma?
 
 Lavastaja Jaanika Juhanson. Helirežissöör Külliki Valdma. Osades: Elina Reinold (Madleen); Gert Raudsep (Jason); Pille Lukin (Marta); Tambet Tuisk (Poiss, erinevates identsustes); Margus Prangel (Hääl, Markus, Piiskop). Lindistatud 2006. aastal.</itunes:summary>
-      <pubDate>Tue, 29 Dec 2026 10:40:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 10:29:03 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kuuldemang-laste-maailm</link>
       <guid isPermaLink="false">kuuldemang-kuuldemang-laste-maailm</guid>
       <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-kuuldemang-laste-maailm" type="audio/x-m4a" length="25278157" />
@@ -20002,7 +20036,7 @@ Osades: Tõnu Oja (Mauno). Lavastaja Andrus Kivirähk. Helirežissöör Külliki
 Tragikoomiline lugu Maunost, kelle kogu elu- ja koolitarkus on pärit aabitsast. Pärast vanaema surma jääb Mauno üksi, aga siis ilmub välja onu Paul, kes on vangis istunud.
 Kuuldemäng Eesti Draamateatri monolavastuse põhjal, mida teatris mängiti aastatel 2004 kuni 2015 üle 300 korra. 
 Osades: Tõnu Oja (Mauno). Lavastaja Andrus Kivirähk. Helirežissöör Külliki Valdma. Lindistatud 2006. aastal.</itunes:summary>
-      <pubDate>Tue, 29 Dec 2026 10:40:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 10:29:03 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kuuldemang-aabitsa-kukk-pikem-variant</link>
       <guid isPermaLink="false">kuuldemang-kuuldemang-aabitsa-kukk-pikem-variant</guid>
       <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-kuuldemang-aabitsa-kukk-pikem-variant" type="audio/x-m4a" length="37528371" />
@@ -20026,7 +20060,7 @@ Toomas Lõhmuste (Jutustaja); Ago Soots (Stepan Siska); Robert Annus (Heino Üla
 Muusika: "KINO", "Zapreštšjennõje barabanštšiki", "Muumi troll", Aapo Ilves. 
 Assistent Virko Annus. 
 Lindistatud 2007. aastal.</itunes:summary>
-      <pubDate>Tue, 29 Dec 2026 10:40:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 10:29:03 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kuuldemang-kroonu-1-osa</link>
       <guid isPermaLink="false">kuuldemang-kuuldemang-kroonu-1-osa</guid>
       <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-kuuldemang-kroonu-1-osa" type="audio/x-m4a" length="13147922" />
@@ -20044,7 +20078,7 @@ Lavastaja ja muusikaline kujundaja Andres Noormets. Helirežissöör Külli Tül
 Abielukomöödia käivitub kui äraspidine anekdoot: naine tuleb komandeeringust ja toob mehele kaasa üllatuse. Tekib jabur armastuse nelinurk. Kuidas muuta argipäevad imeliseks? Äkki peaks küsima teisiti: millal ja miks kaob võime näha argielus imet? 
 
 Lavastaja ja muusikaline kujundaja Andres Noormets. Helirežissöör Külli Tüli. Osades: Ülle Lichtfeldt (Anett); Allan Noormets (Fred); Piret Laurimaa (Anna); Tambet Tuisk (Manfred). Lindistatud 2005. aastal.</itunes:summary>
-      <pubDate>Tue, 29 Dec 2026 10:40:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 10:29:03 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kuuldemang-palju-onne-argipaevaks</link>
       <guid isPermaLink="false">kuuldemang-kuuldemang-palju-onne-argipaevaks</guid>
       <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-kuuldemang-palju-onne-argipaevaks" type="audio/x-m4a" length="24297889" />
@@ -20084,7 +20118,7 @@ Pikkus: 6.50
 Kuuldemäng on valminud Filmimuuseumi ja Raadioteatri ühistööna ning põhineb tõestisündinud sündmustel.
 Raadioteater 2017
 Foto: Kuvatõmmis videost</itunes:summary>
-      <pubDate>Tue, 29 Dec 2026 10:40:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 10:29:03 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kaadrid-eesti-filmiloost-nukufilmi-maja</link>
       <guid isPermaLink="false">kuuldemang-kaadrid-eesti-filmiloost-nukufilmi-maja</guid>
       <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-kaadrid-eesti-filmiloost-nukufilmi-maja" type="audio/x-m4a" length="3361887" />
@@ -20120,7 +20154,7 @@ Toimetaja – Tiina Vilu
 Pikkus: 8.02
 Kuuldemäng on valminud Filmimuuseumi ja Raadioteatri ühistööna ning põhineb tõestisündinud sündmustel.
 Raadioteater 2017</itunes:summary>
-      <pubDate>Tue, 29 Dec 2026 10:40:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 10:29:03 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kaadrid-eesti-filmiloost-ainult-hulludele</link>
       <guid isPermaLink="false">kuuldemang-kaadrid-eesti-filmiloost-ainult-hulludele</guid>
       <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-kaadrid-eesti-filmiloost-ainult-hulludele" type="audio/x-m4a" length="3952847" />
@@ -20158,7 +20192,7 @@ Toimetaja – Tiina Vilu
 Pikkus: 4.58
 Kuuldemäng on valminud Filmimuuseumi ja Raadioteatri ühistööna ning põhineb tõestisündinud sündmustel.
 Raadioteater 2017</itunes:summary>
-      <pubDate>Tue, 29 Dec 2026 10:40:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 10:29:03 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kaadrid-eesti-filmiloost-tutarlaps-mustas</link>
       <guid isPermaLink="false">kuuldemang-kaadrid-eesti-filmiloost-tutarlaps-mustas</guid>
       <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-kaadrid-eesti-filmiloost-tutarlaps-mustas" type="audio/x-m4a" length="2444323" />
@@ -20184,7 +20218,7 @@ Toomas Lõhmuste (Jutustaja); Ago Soots (Stepan Siska); Robert Annus (Heino Üla
 Muusika: "KINO", "Muumi troll", Aapo Ilves. 
 Assistent Virko Annus. 
 Lindistatud 2007. aastal.</itunes:summary>
-      <pubDate>Tue, 29 Dec 2026 10:40:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 10:29:03 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kuuldemang-kroonu-5-osa</link>
       <guid isPermaLink="false">kuuldemang-kuuldemang-kroonu-5-osa</guid>
       <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-kuuldemang-kroonu-5-osa" type="audio/x-m4a" length="14686953" />
@@ -20210,7 +20244,7 @@ Toomas Lõhmuste (Jutustaja); Ago Soots (Stepan Siska); Robert Annus (Heino Üla
 Muusika: "KINO", "Zapreštšjennõje barabanštšiki", "Muumi troll", Aapo Ilves. 
 Assistent Virko Annus. 
 Lindistatud 2007. aastal.</itunes:summary>
-      <pubDate>Tue, 29 Dec 2026 10:40:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 10:29:03 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kuuldemang-kroonu-3-osa</link>
       <guid isPermaLink="false">kuuldemang-kuuldemang-kroonu-3-osa</guid>
       <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-kuuldemang-kroonu-3-osa" type="audio/x-m4a" length="12337539" />
@@ -20230,7 +20264,7 @@ Tragikoomiline lugu Maunost, kelle kogu elu- ja koolitarkus on pärit aabitsast.
 Kuuldemäng Eesti Draamateatri monolavastuse põhjal, mida teatris mängiti aastatel 2004 kuni 2015 üle 300 korra. 
 Osades: Tõnu Oja (Mauno). Lavastaja Andrus Kivirähk. Helirežissöör Külliki Valdma. Lindistatud 2006. aastal.
 Foto: Kuvatõmmis videost - Ringvaade: 342 / 28.04.2011</itunes:summary>
-      <pubDate>Tue, 29 Dec 2026 10:40:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 10:29:03 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kuuldemang-aabitsa-kukk-luhem-variant</link>
       <guid isPermaLink="false">kuuldemang-kuuldemang-aabitsa-kukk-luhem-variant</guid>
       <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-kuuldemang-aabitsa-kukk-luhem-variant" type="audio/x-m4a" length="29017033" />
@@ -20256,7 +20290,7 @@ Toomas Lõhmuste (Jutustaja); Ago Soots (Stepan Siska); Robert Annus (Heino Üla
 Muusika: "KINO", "Zapreštšjennõje barabanštšiki", "Muumi troll", Aapo Ilves. 
 Assistent Virko Annus. 
 Lindistatud 2007. astal.</itunes:summary>
-      <pubDate>Tue, 29 Dec 2026 10:40:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 10:29:03 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kuuldemang-kroonu-2-osa</link>
       <guid isPermaLink="false">kuuldemang-kuuldemang-kroonu-2-osa</guid>
       <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-kuuldemang-kroonu-2-osa" type="audio/x-m4a" length="11403567" />
@@ -20292,7 +20326,7 @@ Toimetaja – Tiina Vilu
 Pikkus: 5.12
 Kuuldemäng on valminud Filmimuuseumi ja Raadioteatri ühistööna ning põhineb tõestisündinud sündmustel.
 Raadioteater 2017</itunes:summary>
-      <pubDate>Tue, 29 Dec 2026 10:40:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 10:29:03 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kaadrid-eesti-filmiloost-maran-ja-linnud</link>
       <guid isPermaLink="false">kuuldemang-kaadrid-eesti-filmiloost-maran-ja-linnud</guid>
       <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-kaadrid-eesti-filmiloost-maran-ja-linnud" type="audio/x-m4a" length="2558313" />
@@ -20312,7 +20346,7 @@ Südamlik koguperelugu üksildase tõreda vanamehe jõuluimest. Esimene versioon
 
 Tõlkija ja toimetaja Mari Tuulik. Režissöör Dajan Ahmetov. Helirežissöör, helioperaator ja muusikaline kujundaja Aino Lauri. Osades: 
 Dajan Ahmetov (Oskar Alexander); Ines Aru (Üksik troll); Marika Vaarik (Roosinupp ja Rott); Tiina Rebane (Luud Kaseliine); Aarne Mägi (Kass); Rein Kirss (Müüja); Aare Toikka (Inimesed poes) jt. Lindistatud detsembris 1990. PAS-4242</itunes:summary>
-      <pubDate>Tue, 29 Dec 2026 10:40:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 10:29:03 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kuuldemang-oskar-alexanderi-joulud-34093</link>
       <guid isPermaLink="false">kuuldemang-kuuldemang-oskar-alexanderi-joulud-34093</guid>
       <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-kuuldemang-oskar-alexanderi-joulud-34093" type="audio/x-m4a" length="12631540" />
@@ -20330,7 +20364,7 @@ Lavastaja: Enn Parve. Näitejuht raadios: Kaarel Toom. Toimetaja: Veera Kononova
 (Näidend "Uus miniister", 1922) 
 Kirjaniku satiirilise koega ja värvikate tüüpidega lugude tegevuspaik Mudila on mõistagi Eesti võrdkuju.
 Lavastaja: Enn Parve. Näitejuht raadios: Kaarel Toom. Toimetaja: Veera Kononova. Helioperaator: Heli Lutter. Osades Rakvere teatri näitlejad: Voldemar Pahkla (Heinrich Luik, koolidirektor Mudilas); Fausti Turban (Kata Luik, tema naine); Lulo Purre (Lonni, nende tütar); Erika Torger (Kostja, nende poeg); Aleksander Viilma (Herman Link, pangadirektor Mudilas); August Lääne (John Andresen, matemaatik ja Mudila Teataja toimetaja); Harald Metsis (Karl Annemann, kaupmees Mudilas); Edgar Valge (Aismann). Episoodides: Maret Simmo, Leonid Lehtla, Eduard Turban, Ants Toiger, Sulev Saarup jt. Jutustaja Enn Parve. Lindistatud 1952. aastal. Ümbervõte lintidelt PS-45 (1-3) Priit Kuulberg veebruar 2012.</itunes:summary>
-      <pubDate>Tue, 29 Dec 2026 10:40:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 10:29:03 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kuuldemang-uus-minister-02</link>
       <guid isPermaLink="false">kuuldemang-kuuldemang-uus-minister-02</guid>
       <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-kuuldemang-uus-minister-02" type="audio/x-m4a" length="28366093" />
@@ -20350,7 +20384,7 @@ Osades Rakvere teatri näitlejad: Voldemar Pahkla (Heinrich Luik, koolidirektor 
 Kirjaniku satiirilise koega ja värvikate tüüpidega lugude tegevuspaik Mudila on mõistagi Eesti võrdkuju.
 Lavastaja: Enn Parve. Näitejuht raadios: Kaarel Toom. Toimetaja: Veera Kononova. Helioperaator: Heli Lutter. 
 Osades Rakvere teatri näitlejad: Voldemar Pahkla (Heinrich Luik, koolidirektor Mudilas); Fausti Turban (Kata Luik, tema naine); Lulo Purre (Lonni, nende tütar); Erika Torger (Kostja, nende poeg); Aleksander Viilma (Herman Link, pangadirektor Mudilas); August Lääne (John Andresen, matemaatik ja Mudila Teataja toimetaja); Harald Metsis (Karl Annemann, kaupmees Mudilas); Edgar Valge (Aismann). Episoodides: Maret Simmo, Leonid Lehtla, Eduard Turban, Ants Toiger, Sulev Saarup jt. Jutustaja Enn Parve. Lindistatud 1952. aastal. Ümbervõte lintidelt PS-45 (1-3) Priit Kuulberg veebruar 2012.</itunes:summary>
-      <pubDate>Tue, 29 Dec 2026 10:40:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 10:29:03 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kuuldemang-uus-minister-01</link>
       <guid isPermaLink="false">kuuldemang-kuuldemang-uus-minister-01</guid>
       <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-kuuldemang-uus-minister-01" type="audio/x-m4a" length="19750502" />
@@ -20376,7 +20410,7 @@ Toomas Lõhmuste (Jutustaja); Ago Soots (Stepan Siska); Robert Annus (Heino Üla
 Muusika: "KINO", "Muumi troll", Aapo Ilves. 
 Assistent Virko Annus. 
 Lindistatud 2007. aastal.</itunes:summary>
-      <pubDate>Tue, 29 Dec 2026 10:40:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 10:29:03 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kuuldemang-kroonu-4-osa</link>
       <guid isPermaLink="false">kuuldemang-kuuldemang-kroonu-4-osa</guid>
       <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-kuuldemang-kroonu-4-osa" type="audio/x-m4a" length="14309974" />
@@ -20402,7 +20436,7 @@ Mis juhtub, kui rahumeelne kommipoepidaja satub üleöö ajakirja kaanepoisiks? 
 
 Lavastaja Eero Spriit. Muusikaline kujundaja Jaan Elgula. Helirežissöör Külliki Valdma. Osades: Indrek Ojari (Måvens); 
 Raivo E. Tamm (Peder); Margus Tabor (Rode); Ingrid Isotamm (Zara); Karin Rask (Julie); Laura Nõlvak (Laura); Argo Aadli (Kelner); Elisabet Tamm (Anita); Anti Kobin (Sune); Hele Kõre (Vivian); Eero Spriit (Telemees). Lindistatud 2006. aastal.</itunes:summary>
-      <pubDate>Tue, 29 Dec 2026 10:40:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 10:29:03 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kuuldemang-mavens-ja-peder-meedia-rambivalguses</link>
       <guid isPermaLink="false">kuuldemang-kuuldemang-mavens-ja-peder-meedia-rambivalguses</guid>
       <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-kuuldemang-mavens-ja-peder-meedia-rambivalguses" type="audio/x-m4a" length="25971321" />
@@ -20414,7 +20448,7 @@ Raivo E. Tamm (Peder); Margus Tabor (Rode); Ingrid Isotamm (Zara); Karin Rask (J
       <itunes:title>KUULDEMÄNG. Lugu mehest, kes hakkas usklikuks</itunes:title>
       <description>Romulus Tiituse (sünd 1906) kuuldelugu "Lugu mehest, kes hakkas usklikuks". Osades: Franz Malmsten (palvevend Mõigas), Katrin Välbe (Juuli), Ants Jõgi (Jaak). Teadustaja Kaarel Toom. Lindistatud märtsis 1960.</description>
       <itunes:summary>Romulus Tiituse (sünd 1906) kuuldelugu "Lugu mehest, kes hakkas usklikuks". Osades: Franz Malmsten (palvevend Mõigas), Katrin Välbe (Juuli), Ants Jõgi (Jaak). Teadustaja Kaarel Toom. Lindistatud märtsis 1960.</itunes:summary>
-      <pubDate>Tue, 29 Dec 2026 10:40:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 10:29:03 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kuuldemang-lugu-mehest-kes-hakkas-usklikuks</link>
       <guid isPermaLink="false">kuuldemang-kuuldemang-lugu-mehest-kes-hakkas-usklikuks</guid>
       <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-kuuldemang-lugu-mehest-kes-hakkas-usklikuks" type="audio/x-m4a" length="7718890" />
@@ -20428,7 +20462,7 @@ Raivo E. Tamm (Peder); Margus Tabor (Rode); Ingrid Isotamm (Zara); Karin Rask (J
 (Algusteadus ja sisukokkuvõte iga osa ees)</description>
       <itunes:summary>Järjekuuldemäng "Käpipuu vennaskond" II osa, autorid Üllar Saaremäe ja Rünno Saaremäe, režissöör Üllar Saaremäe. Helirežissöör Külli Tüli. Osades: Tambet Tuisk (Käpipuu, käpipuu); Marii Ingriin Saaremäe (Käpik, istik); Kalju Orro (Habepea, professor); Ain Lutsepp (Veerev munamees, sinirebuline); Tiina Mälberg (Külmking, üksikhing); Juhan Ulfsak (Röövel Rull, maheröövel); Aarne Üksküla (Vänt, petismetsavaht); Toomas Lõhmuste (Traat, kurikael); Lauri Nebel (Tasku, kurikael); Peeter Volkonski (Kännu-Stjopa, känd).
 (Algusteadus ja sisukokkuvõte iga osa ees)</itunes:summary>
-      <pubDate>Tue, 29 Dec 2026 10:40:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 10:29:03 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kuuldemang-kapipuu-vennaskond-02</link>
       <guid isPermaLink="false">kuuldemang-kuuldemang-kapipuu-vennaskond-02</guid>
       <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-kuuldemang-kapipuu-vennaskond-02" type="audio/x-m4a" length="7481052" />
@@ -20444,7 +20478,7 @@ Helirežissöör Külli Tüli. Osades: Tambet Tuisk (Käpipuu, käpipuu); Marii 
       <itunes:summary>Järjekuuldemäng "Käpipuu vennaskond" IV osa, autorid Üllar Saaremäe ja Rünno Saaremäe, režissöör Üllar Saaremäe. 
 Helirežissöör Külli Tüli. Osades: Tambet Tuisk (Käpipuu, käpipuu); Marii Ingriin Saaremäe (Käpik, istik); Kalju Orro (Habepea, professor); Ain Lutsepp (Veerev munamees, sinirebuline); Tiina Mälberg (Külmking, üksikhing); Juhan Ulfsak (Röövel Rull, maheröövel); Aarne Üksküla (Vänt, petismetsavaht); Toomas Lõhmuste (Traat, kurikael); Lauri Nebel (Tasku, kurikael); Peeter Volkonski (Kännu-Stjopa, känd).
 (Algusteadus ja sisukokkuvõte iga osa ees)</itunes:summary>
-      <pubDate>Tue, 29 Dec 2026 10:40:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 10:29:03 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kuuldemang-kapipuu-vennaskond-04</link>
       <guid isPermaLink="false">kuuldemang-kuuldemang-kapipuu-vennaskond-04</guid>
       <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-kuuldemang-kapipuu-vennaskond-04" type="audio/x-m4a" length="9319276" />
@@ -20462,7 +20496,7 @@ Helirežissöör Külli Tüli. Osades: Tambet Tuisk (Käpipuu, käpipuu); Marii 
 Elurõõmus koguperelugu saladuslikust Käpipuust ja tema sõpradest, kes elavad metsas, kaitsevad loodust ja võitlevad metsavarastega. 
 Helirežissöör Külli Tüli. Osades: Tambet Tuisk (Käpipuu, käpipuu); Marii Ingriin Saaremäe (Käpik, istik); Kalju Orro (Habepea, professor); Ain Lutsepp (Veerev munamees, sinirebuline); Tiina Mälberg (Külmking, üksikhing); Juhan Ulfsak (Röövel Rull, maheröövel); Aarne Üksküla (Vänt, petismetsavaht); Toomas Lõhmuste (Traat, kurikael); Lauri Nebel (Tasku, kurikael); Peeter Volkonski (Kännu-Stjopa, känd).
 (Algusteadus ja sisukokkuvõte iga osa ees)</itunes:summary>
-      <pubDate>Tue, 29 Dec 2026 10:40:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 10:29:03 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kuuldemang-kapipuu-vennaskond-01</link>
       <guid isPermaLink="false">kuuldemang-kuuldemang-kapipuu-vennaskond-01</guid>
       <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-kuuldemang-kapipuu-vennaskond-01" type="audio/x-m4a" length="8463110" />
@@ -20478,7 +20512,7 @@ Helirežissöör Külli Tüli. Osades: Tambet Tuisk (Käpipuu, käpipuu); Marii 
       <itunes:summary>Järjekuuldemäng "Käpipuu vennaskond" V osa, autorid Üllar Saaremäe ja Rünno Saaremäe, režissöör Üllar Saaremäe. 
 Helirežissöör Külli Tüli. Osades: Tambet Tuisk (Käpipuu, käpipuu); Marii Ingriin Saaremäe (Käpik, istik); Kalju Orro (Habepea, professor); Ain Lutsepp (Veerev munamees, sinirebuline); Tiina Mälberg (Külmking, üksikhing); Juhan Ulfsak (Röövel Rull, maheröövel); Aarne Üksküla (Vänt, petismetsavaht); Toomas Lõhmuste (Traat, kurikael); Lauri Nebel (Tasku, kurikael); Peeter Volkonski (Kännu-Stjopa, känd).
 (Algusteadus ja sisukokkuvõte iga osa ees)</itunes:summary>
-      <pubDate>Tue, 29 Dec 2026 10:40:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 10:29:03 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kuuldemang-kapipuu-vennaskond-05</link>
       <guid isPermaLink="false">kuuldemang-kuuldemang-kapipuu-vennaskond-05</guid>
       <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-kuuldemang-kapipuu-vennaskond-05" type="audio/x-m4a" length="9316046" />
@@ -20494,7 +20528,7 @@ Helirežissöör Külli Tüli. Osades: Tambet Tuisk (Käpipuu, käpipuu); Marii 
       <itunes:summary>Järjekuuldemäng "Käpipuu vennaskond" III osa, autorid Üllar Saaremäe ja Rünno Saaremäe, režissöör Üllar Saaremäe. 
 Helirežissöör Külli Tüli. Osades: Tambet Tuisk (Käpipuu, käpipuu); Marii Ingriin Saaremäe (Käpik, istik); Kalju Orro (Habepea, professor); Ain Lutsepp (Veerev munamees, sinirebuline); Tiina Mälberg (Külmking, üksikhing); Juhan Ulfsak (Röövel Rull, maheröövel); Aarne Üksküla (Vänt, petismetsavaht); Toomas Lõhmuste (Traat, kurikael); Lauri Nebel (Tasku, kurikael); Peeter Volkonski (Kännu-Stjopa, känd).
 (Algusteadus ja sisukokkuvõte iga osa ees)</itunes:summary>
-      <pubDate>Tue, 29 Dec 2026 10:40:50 -0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 10:29:03 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kuuldemang-kapipuu-vennaskond-03</link>
       <guid isPermaLink="false">kuuldemang-kuuldemang-kapipuu-vennaskond-03</guid>
       <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-kuuldemang-kapipuu-vennaskond-03" type="audio/x-m4a" length="8444919" />
@@ -21444,34 +21478,8 @@ Eetris 28.11.1968. (esietendus rahvusvahelise kuuldemängude festivali sarjas).
       <itunes:explicit>no</itunes:explicit>
     </item>
     <item>
-      <title>KUULDEMÄNG. Päev Regina elust. 01</title>
-      <itunes:title>KUULDEMÄNG. Päev Regina elust. 01</itunes:title>
-      <description>Kuuldemäng "Päev Regina elust" 01. Autor Siegfried Pfaff. 
-Peategelane Regina Bayer on hingeliselt tugev naine, üksikema, kes kavatseb edasi õppida. Kolleegid ei ole Regina plaanidest just vaimustuses.
-Tõlkija Agnes Kerge. Režissöör Leo Martin. Toimetaja Veronika Kruus. Muusikaline kujundaja Heino Jürisalu. Helirežissöör Aino Lauri. Helioperaator Urve Marka. 
-Osades: 
-Milvi Koidu (Regina Bayer); Kulno Süvalep (Helmut Krüger); Herta Elviste (Inge Katsur); Regina Tõško (Erika); Elmar Salulaht (Meister Rupprecht); Voldemar Paavel (Klarmann); Heikki Haravee (Schubert); Einari Koppel (Dieter Erfurth); Lia Laats (Sabine Erfurth); Helend Peep (Ronny); Lembit Eelmäe (Hans); Benno Mikkal (Otto); Elo Tamul (Gertrud); Vambola Kurg (Gerhard); Hilda Sooper (Inge ema). 
-Teistes osades: Arnold Kasuk, Aleksander Laar, Harry Karro, Ande Rahe, Maimu Krinal, Raine Trass, Mai Jägala, Guido Tuvi, Ants Ander jt. 
-Lindistatud septembris 1968. Eetris 24.11.1968. 
-Ümbervõte lintidelt PS-1690 (1-3) Priit Kuulberg märts 2017.</description>
-      <itunes:summary>Kuuldemäng "Päev Regina elust" 01. Autor Siegfried Pfaff. 
-Peategelane Regina Bayer on hingeliselt tugev naine, üksikema, kes kavatseb edasi õppida. Kolleegid ei ole Regina plaanidest just vaimustuses.
-Tõlkija Agnes Kerge. Režissöör Leo Martin. Toimetaja Veronika Kruus. Muusikaline kujundaja Heino Jürisalu. Helirežissöör Aino Lauri. Helioperaator Urve Marka. 
-Osades: 
-Milvi Koidu (Regina Bayer); Kulno Süvalep (Helmut Krüger); Herta Elviste (Inge Katsur); Regina Tõško (Erika); Elmar Salulaht (Meister Rupprecht); Voldemar Paavel (Klarmann); Heikki Haravee (Schubert); Einari Koppel (Dieter Erfurth); Lia Laats (Sabine Erfurth); Helend Peep (Ronny); Lembit Eelmäe (Hans); Benno Mikkal (Otto); Elo Tamul (Gertrud); Vambola Kurg (Gerhard); Hilda Sooper (Inge ema). 
-Teistes osades: Arnold Kasuk, Aleksander Laar, Harry Karro, Ande Rahe, Maimu Krinal, Raine Trass, Mai Jägala, Guido Tuvi, Ants Ander jt. 
-Lindistatud septembris 1968. Eetris 24.11.1968. 
-Ümbervõte lintidelt PS-1690 (1-3) Priit Kuulberg märts 2017.</itunes:summary>
-      <pubDate>Sun, 24 Nov 1968 00:00:00 -0000</pubDate>
-      <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kuuldemang-paev-regina-elust-01</link>
-      <guid isPermaLink="false">kuuldemang-kuuldemang-paev-regina-elust-01</guid>
-      <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-kuuldemang-paev-regina-elust-01" type="audio/x-m4a" length="20754596" />
-      <itunes:image href="https://arhiiv-images.err.ee/thumbnails/2022/502hae6b_thumb.jpg" />
-      <itunes:explicit>no</itunes:explicit>
-    </item>
-    <item>
-      <title>KUULDEMÄNG. Päev Regina elust. 02</title>
-      <itunes:title>KUULDEMÄNG. Päev Regina elust. 02</itunes:title>
+      <title>KUULDEMÄNG. Siegfried Pfaff. Päev Regina elust. 02</title>
+      <itunes:title>KUULDEMÄNG. Siegfried Pfaff. Päev Regina elust. 02</itunes:title>
       <description>Kuuldemäng "Päev Regina elust" 02. Autor Siegfried Pfaff. 
 Peategelane Regina Bayer on hingeliselt tugev naine, üksikema, kes kavatseb edasi õppida. Kolleegid ei ole Regina plaanidest just vaimustuses.
 Tõlkija Agnes Kerge. Režissöör Leo Martin. Toimetaja Veronika Kruus. Muusikaline kujundaja Heino Jürisalu. Helirežissöör Aino Lauri. Helioperaator Urve Marka. 
@@ -21492,6 +21500,32 @@ Lindistatud septembris 1968. Eetris 24.11.1968.
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kuuldemang-paev-regina-elust-02</link>
       <guid isPermaLink="false">kuuldemang-kuuldemang-paev-regina-elust-02</guid>
       <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-kuuldemang-paev-regina-elust-02" type="audio/x-m4a" length="21601972" />
+      <itunes:image href="https://arhiiv-images.err.ee/thumbnails/2022/502hae6b_thumb.jpg" />
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+      <title>KUULDEMÄNG. Siegfried Pfaff. Päev Regina elust. 01</title>
+      <itunes:title>KUULDEMÄNG. Siegfried Pfaff. Päev Regina elust. 01</itunes:title>
+      <description>Kuuldemäng "Päev Regina elust" 01. Autor Siegfried Pfaff. 
+Peategelane Regina Bayer on hingeliselt tugev naine, üksikema, kes kavatseb edasi õppida. Kolleegid ei ole Regina plaanidest just vaimustuses.
+Tõlkija Agnes Kerge. Režissöör Leo Martin. Toimetaja Veronika Kruus. Muusikaline kujundaja Heino Jürisalu. Helirežissöör Aino Lauri. Helioperaator Urve Marka. 
+Osades: 
+Milvi Koidu (Regina Bayer); Kulno Süvalep (Helmut Krüger); Herta Elviste (Inge Katsur); Regina Tõško (Erika); Elmar Salulaht (Meister Rupprecht); Voldemar Paavel (Klarmann); Heikki Haravee (Schubert); Einari Koppel (Dieter Erfurth); Lia Laats (Sabine Erfurth); Helend Peep (Ronny); Lembit Eelmäe (Hans); Benno Mikkal (Otto); Elo Tamul (Gertrud); Vambola Kurg (Gerhard); Hilda Sooper (Inge ema). 
+Teistes osades: Arnold Kasuk, Aleksander Laar, Harry Karro, Ande Rahe, Maimu Krinal, Raine Trass, Mai Jägala, Guido Tuvi, Ants Ander jt. 
+Lindistatud septembris 1968. Eetris 24.11.1968. 
+Ümbervõte lintidelt PS-1690 (1-3) Priit Kuulberg märts 2017.</description>
+      <itunes:summary>Kuuldemäng "Päev Regina elust" 01. Autor Siegfried Pfaff. 
+Peategelane Regina Bayer on hingeliselt tugev naine, üksikema, kes kavatseb edasi õppida. Kolleegid ei ole Regina plaanidest just vaimustuses.
+Tõlkija Agnes Kerge. Režissöör Leo Martin. Toimetaja Veronika Kruus. Muusikaline kujundaja Heino Jürisalu. Helirežissöör Aino Lauri. Helioperaator Urve Marka. 
+Osades: 
+Milvi Koidu (Regina Bayer); Kulno Süvalep (Helmut Krüger); Herta Elviste (Inge Katsur); Regina Tõško (Erika); Elmar Salulaht (Meister Rupprecht); Voldemar Paavel (Klarmann); Heikki Haravee (Schubert); Einari Koppel (Dieter Erfurth); Lia Laats (Sabine Erfurth); Helend Peep (Ronny); Lembit Eelmäe (Hans); Benno Mikkal (Otto); Elo Tamul (Gertrud); Vambola Kurg (Gerhard); Hilda Sooper (Inge ema). 
+Teistes osades: Arnold Kasuk, Aleksander Laar, Harry Karro, Ande Rahe, Maimu Krinal, Raine Trass, Mai Jägala, Guido Tuvi, Ants Ander jt. 
+Lindistatud septembris 1968. Eetris 24.11.1968. 
+Ümbervõte lintidelt PS-1690 (1-3) Priit Kuulberg märts 2017.</itunes:summary>
+      <pubDate>Sun, 24 Nov 1968 00:00:00 -0000</pubDate>
+      <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kuuldemang-paev-regina-elust-01</link>
+      <guid isPermaLink="false">kuuldemang-kuuldemang-paev-regina-elust-01</guid>
+      <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-kuuldemang-paev-regina-elust-01" type="audio/x-m4a" length="20754596" />
       <itunes:image href="https://arhiiv-images.err.ee/thumbnails/2022/502hae6b_thumb.jpg" />
       <itunes:explicit>no</itunes:explicit>
     </item>
@@ -23778,10 +23812,14 @@ Osades: Heino Mandri (Donath ehk Chrantox); Valdeko Ratassepp (pakikandja); Veld
       <itunes:explicit>no</itunes:explicit>
     </item>
     <item>
-      <title>KUULDEMÄNG. Tunnistus vande all</title>
-      <itunes:title>KUULDEMÄNG. Tunnistus vande all</itunes:title>
-      <description>Kuuldemäng "Tunnistus vande all", autor Günter de Bruyn, tõlkinud Oskar Kuningas. CD 1 - 41.39; II osa - 44.58. Osades: Jüri Järvet (Horst Malzmann); Ellu Puudist (Tema naine); Olev Eskola (Kurt Schwabe); Ervin Abel (Gustav Herwich); Helmut Vaag (Hans Stapf); Olev Tinn (Heinrich Beermann); Franz Malmsten (Herbert Kiesinger); Karl Kalkun (Albert Beier); Alfred Rebane (Dr. Runge); Leo Martin (Kohtu eesistuja); Mati Klooren (Prokurör); Endel Pärn (Kaitsja); Johannes Rebane (Hotelli uksehoidja); Heino Kulvere (1. kelner); Hanno Kalmet (2. kelner); Hermann Iila (Vahtmeister); Aado Hõimre (Majaomanik). Episoodides: Astrid Appel-Relve, Reet Krossmann, Erna Korjus, Kaja Krell ja Andres Trikkel. Režissöör Leo Martin, helirežissöör Aino Lauri, muusikaline kujundaja Jaan Koha, toimetaja Veronika Kruus, helioperaator Urve Marka. Salvestatud septembris 1965. Eetris 17.10.1965. PS-1154.1-2</description>
-      <itunes:summary>Kuuldemäng "Tunnistus vande all", autor Günter de Bruyn, tõlkinud Oskar Kuningas. CD 1 - 41.39; II osa - 44.58. Osades: Jüri Järvet (Horst Malzmann); Ellu Puudist (Tema naine); Olev Eskola (Kurt Schwabe); Ervin Abel (Gustav Herwich); Helmut Vaag (Hans Stapf); Olev Tinn (Heinrich Beermann); Franz Malmsten (Herbert Kiesinger); Karl Kalkun (Albert Beier); Alfred Rebane (Dr. Runge); Leo Martin (Kohtu eesistuja); Mati Klooren (Prokurör); Endel Pärn (Kaitsja); Johannes Rebane (Hotelli uksehoidja); Heino Kulvere (1. kelner); Hanno Kalmet (2. kelner); Hermann Iila (Vahtmeister); Aado Hõimre (Majaomanik). Episoodides: Astrid Appel-Relve, Reet Krossmann, Erna Korjus, Kaja Krell ja Andres Trikkel. Režissöör Leo Martin, helirežissöör Aino Lauri, muusikaline kujundaja Jaan Koha, toimetaja Veronika Kruus, helioperaator Urve Marka. Salvestatud septembris 1965. Eetris 17.10.1965. PS-1154.1-2</itunes:summary>
+      <title>KUULDEMÄNG. Günter de Bruyn. Tunnistus vande all</title>
+      <itunes:title>KUULDEMÄNG. Günter de Bruyn. Tunnistus vande all</itunes:title>
+      <description>Kuuldemäng "Tunnistus vande all", autor Günter de Bruyn, tõlkinud Oskar Kuningas. 
+Kuuldemäng käsitleb kohtuprotsessi natside sõjakuritegude üle Saksamaal, kus õiglusest tugevam on kohtualuse positsioon ja mõjuvõim. Nii võib ausaks jääda sooviv tunnistaja sattuda hoopis ise süüpinki.
+CD 1 - 41.39; II osa - 44.58. Osades: Jüri Järvet (Horst Malzmann); Ellu Puudist (Tema naine); Olev Eskola (Kurt Schwabe); Ervin Abel (Gustav Herwich); Helmut Vaag (Hans Stapf); Olev Tinn (Heinrich Beermann); Franz Malmsten (Herbert Kiesinger); Karl Kalkun (Albert Beier); Alfred Rebane (Dr. Runge); Leo Martin (Kohtu eesistuja); Mati Klooren (Prokurör); Endel Pärn (Kaitsja); Johannes Rebane (Hotelli uksehoidja); Heino Kulvere (1. kelner); Hanno Kalmet (2. kelner); Hermann Iila (Vahtmeister); Aado Hõimre (Majaomanik). Episoodides: Astrid Appel-Relve, Reet Krossmann, Erna Korjus, Kaja Krell ja Andres Trikkel. Režissöör Leo Martin, helirežissöör Aino Lauri, muusikaline kujundaja Jaan Koha, toimetaja Veronika Kruus, helioperaator Urve Marka. Salvestatud septembris 1965. Eetris 17.10.1965. PS-1154.1-2</description>
+      <itunes:summary>Kuuldemäng "Tunnistus vande all", autor Günter de Bruyn, tõlkinud Oskar Kuningas. 
+Kuuldemäng käsitleb kohtuprotsessi natside sõjakuritegude üle Saksamaal, kus õiglusest tugevam on kohtualuse positsioon ja mõjuvõim. Nii võib ausaks jääda sooviv tunnistaja sattuda hoopis ise süüpinki.
+CD 1 - 41.39; II osa - 44.58. Osades: Jüri Järvet (Horst Malzmann); Ellu Puudist (Tema naine); Olev Eskola (Kurt Schwabe); Ervin Abel (Gustav Herwich); Helmut Vaag (Hans Stapf); Olev Tinn (Heinrich Beermann); Franz Malmsten (Herbert Kiesinger); Karl Kalkun (Albert Beier); Alfred Rebane (Dr. Runge); Leo Martin (Kohtu eesistuja); Mati Klooren (Prokurör); Endel Pärn (Kaitsja); Johannes Rebane (Hotelli uksehoidja); Heino Kulvere (1. kelner); Hanno Kalmet (2. kelner); Hermann Iila (Vahtmeister); Aado Hõimre (Majaomanik). Episoodides: Astrid Appel-Relve, Reet Krossmann, Erna Korjus, Kaja Krell ja Andres Trikkel. Režissöör Leo Martin, helirežissöör Aino Lauri, muusikaline kujundaja Jaan Koha, toimetaja Veronika Kruus, helioperaator Urve Marka. Salvestatud septembris 1965. Eetris 17.10.1965. PS-1154.1-2</itunes:summary>
       <pubDate>Sun, 17 Oct 1965 00:00:00 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kuuldemang-tunnistus-vande-all</link>
       <guid isPermaLink="false">kuuldemang-kuuldemang-tunnistus-vande-all</guid>
@@ -25012,8 +25050,8 @@ Eetris 08.03.1964.</itunes:summary>
       <itunes:explicit>no</itunes:explicit>
     </item>
     <item>
-      <title>KUULDEMÄNG. Stranitzky ja rahvuskangelane. 02</title>
-      <itunes:title>KUULDEMÄNG. Stranitzky ja rahvuskangelane. 02</itunes:title>
+      <title>KUULDEMÄNG. Friedrich Dürrenmatt. Stranitzky ja rahvuskangelane. 02</title>
+      <itunes:title>KUULDEMÄNG. Friedrich Dürrenmatt. Stranitzky ja rahvuskangelane. 02</itunes:title>
       <description>Kuuldemäng "Stranitzky ja rahvuskangelane" 02. Autor Friedrich Dürrenmatt. 
 Satiir. Pidalitõbi juhtiva poliitiku suurel varbal käivitab jalutuks jäänud eksjalgpalluri Stranitzky ideaalsed unelmad: tema silme ees terendab invaliidide valitsus!
 Tõlkija Aleksander Kurtna. Režissöör Leo Martin. Helilooja Heino Jürisalu. Toimetaja Veronika Kruus. Helirežissöör Eero Sepling. Helioperaator Mai Sepling. 
@@ -25036,20 +25074,20 @@ Eetris 20.10.1963.
       <itunes:explicit>no</itunes:explicit>
     </item>
     <item>
-      <title>KUULDEMÄNG. Stranitzky ja rahvuskangelane. 01</title>
-      <itunes:title>KUULDEMÄNG. Stranitzky ja rahvuskangelane. 01</itunes:title>
+      <title>KUULDEMÄNG. Friedrich Dürrenmatt. Stranitzky ja rahvuskangelane. 01</title>
+      <itunes:title>KUULDEMÄNG. Friedrich Dürrenmatt. Stranitzky ja rahvuskangelane. 01</itunes:title>
       <description>Kuuldemäng "Stranitzky ja rahvuskangelane" 01. Autor Friedrich Dürrenmatt. 
-Satiir. Pidalitõbi poliitiku suurel varbal käivitab jalutuks jäänud eksjalgpalluri Stranitzky ideaalsed unelmad: tema silme ees terendab invaliidide valitsus!
+Satiir. Rahvuskangelasel on pidalitõbi vasaku jala suurel varbal. Agar jalutuks jäänud invaliid, endine jalgpallur Stranitzky otsustab seepeale, et nüüd peab rahvuskangelane moodustama valitsuse vigastest. Asub oma pimeda semuga, endise meretuukriga, haigla poole teele. 
 Tõlkija Aleksander Kurtna. Režissöör Leo Martin. Helilooja Heino Jürisalu. Toimetaja Veronika Kruus. Helirežissöör Eero Sepling. Helioperaator Mai Sepling. 
 Osades: 
-Jutustaja Ants Lauter. Ervin Abel (Stranitzky); Alfred Rebane (Rahvuskangelane von Moewe); Kaarel Toom (Siseminister); Endel Pärn (Härra täishabemega); Alfred Mering (Korbmacher); Olev Tinn (Anton); Meeli Sööt (Maria); Reet Krossmann, Vaike Nõmberg, Maimu Orgussaar (Ajalehepoisid); Endel Nõmberg (Plakatite müüja); Johannes Rebane (Politseinik); Voldemar Alev (Peatoimetaja Müristaja); Olev Eskola (Whiteblack); Karl Kalkun (Fleischer); Ita Ever (Preili Luise); Endel Simmermann (Bass); Ivi Kreen (Raadioteadustaja); Erna Korjus (Korbmacheri naine); Ellen Tõkke (Naishääl); Hanno Kalmet (Reporter). Lõpus väliskommentaator Vambola Põder asjakohase sõnavõtuga. 
+Jutustaja Ants Lauter. Ervin Abel (Stranitzky); Alfred Rebane (Rahvuskangelane von Moewe); Kaarel Toom (Siseminister); Endel Pärn (Härra täishabemega); Alfred Mering (Korbmacher); Olev Tinn (Anton); Meeli Sööt (Maria); Reet Krossmann, Vaike Nõmberg, Maimu Orgussaar (Ajalehepoisid); Endel Nõmberg (Plakatite müüja); Johannes Rebane (Politseinik); Voldemar Alev (Peatoimetaja Müristaja); Olev Eskola (Whiteblack); Karl Kalkun (Fleischer); Ita Ever (Preili Luise); Endel Simmermann (Bass); Ivi Kreen (Raadioteadustaja); Erna Korjus (Korbmacheri naine); Ellen Tõkke (Naishääl); Hanno Kalmet (Reporter). Kuuldemängu lõpus väliskommentaator Vambola Põder asjakohase sõnavõtuga. 
 Eetris 20.10.1963. 
 Ümbervõte lintidelt PS-755 (1-4) Priit Kuulberg september 2015.</description>
       <itunes:summary>Kuuldemäng "Stranitzky ja rahvuskangelane" 01. Autor Friedrich Dürrenmatt. 
-Satiir. Pidalitõbi poliitiku suurel varbal käivitab jalutuks jäänud eksjalgpalluri Stranitzky ideaalsed unelmad: tema silme ees terendab invaliidide valitsus!
+Satiir. Rahvuskangelasel on pidalitõbi vasaku jala suurel varbal. Agar jalutuks jäänud invaliid, endine jalgpallur Stranitzky otsustab seepeale, et nüüd peab rahvuskangelane moodustama valitsuse vigastest. Asub oma pimeda semuga, endise meretuukriga, haigla poole teele. 
 Tõlkija Aleksander Kurtna. Režissöör Leo Martin. Helilooja Heino Jürisalu. Toimetaja Veronika Kruus. Helirežissöör Eero Sepling. Helioperaator Mai Sepling. 
 Osades: 
-Jutustaja Ants Lauter. Ervin Abel (Stranitzky); Alfred Rebane (Rahvuskangelane von Moewe); Kaarel Toom (Siseminister); Endel Pärn (Härra täishabemega); Alfred Mering (Korbmacher); Olev Tinn (Anton); Meeli Sööt (Maria); Reet Krossmann, Vaike Nõmberg, Maimu Orgussaar (Ajalehepoisid); Endel Nõmberg (Plakatite müüja); Johannes Rebane (Politseinik); Voldemar Alev (Peatoimetaja Müristaja); Olev Eskola (Whiteblack); Karl Kalkun (Fleischer); Ita Ever (Preili Luise); Endel Simmermann (Bass); Ivi Kreen (Raadioteadustaja); Erna Korjus (Korbmacheri naine); Ellen Tõkke (Naishääl); Hanno Kalmet (Reporter). Lõpus väliskommentaator Vambola Põder asjakohase sõnavõtuga. 
+Jutustaja Ants Lauter. Ervin Abel (Stranitzky); Alfred Rebane (Rahvuskangelane von Moewe); Kaarel Toom (Siseminister); Endel Pärn (Härra täishabemega); Alfred Mering (Korbmacher); Olev Tinn (Anton); Meeli Sööt (Maria); Reet Krossmann, Vaike Nõmberg, Maimu Orgussaar (Ajalehepoisid); Endel Nõmberg (Plakatite müüja); Johannes Rebane (Politseinik); Voldemar Alev (Peatoimetaja Müristaja); Olev Eskola (Whiteblack); Karl Kalkun (Fleischer); Ita Ever (Preili Luise); Endel Simmermann (Bass); Ivi Kreen (Raadioteadustaja); Erna Korjus (Korbmacheri naine); Ellen Tõkke (Naishääl); Hanno Kalmet (Reporter). Kuuldemängu lõpus väliskommentaator Vambola Põder asjakohase sõnavõtuga. 
 Eetris 20.10.1963. 
 Ümbervõte lintidelt PS-755 (1-4) Priit Kuulberg september 2015.</itunes:summary>
       <pubDate>Sun, 20 Oct 1963 00:00:00 -0000</pubDate>
@@ -27298,13 +27336,13 @@ Lindistatud 06.01.1961. Eetris 15.01.1961 ja 06.04.1961. PS-125 (1-2)</itunes:su
       <itunes:title>KUULDEMÄNG. Friedrich Dürrenmatt. Sügisõhtul</itunes:title>
       <description>Kuuldemäng "Sügisõhtul". Autor Friedrich Dürrenmatt. 
 Vaimukas musta huumoriga kuuldemäng. Kuidas sünnivad maailmakuulsa menukirjaniku kriminaalromaanid? Mõrvamüsteeriume asub ootamatust aspektist uurima kirjaniku andunud fänn, kirglik raamatupidaja.
-Tõlkija Aleksander Kurtna. Režissöör Kaarel Toom. Helioperaator Aino Helk. 
+Tõlkija Aleksander Kurtna. Režissöör Kaarel Toom. Helioperaator Aino Helk-Lauri. 
 Osades: 
 Voldemar Panso (Autor, härra Korbes); Jüri Järvet (Külaline, härra Fürchtegott Hofer); Johannes Rebane (Sekretär); Aado Hõimre (Hotelli direktor). 
 Eetris 11.02.1960 ja 18.05.1961.</description>
       <itunes:summary>Kuuldemäng "Sügisõhtul". Autor Friedrich Dürrenmatt. 
 Vaimukas musta huumoriga kuuldemäng. Kuidas sünnivad maailmakuulsa menukirjaniku kriminaalromaanid? Mõrvamüsteeriume asub ootamatust aspektist uurima kirjaniku andunud fänn, kirglik raamatupidaja.
-Tõlkija Aleksander Kurtna. Režissöör Kaarel Toom. Helioperaator Aino Helk. 
+Tõlkija Aleksander Kurtna. Režissöör Kaarel Toom. Helioperaator Aino Helk-Lauri. 
 Osades: 
 Voldemar Panso (Autor, härra Korbes); Jüri Järvet (Külaline, härra Fürchtegott Hofer); Johannes Rebane (Sekretär); Aado Hõimre (Hotelli direktor). 
 Eetris 11.02.1960 ja 18.05.1961.</itunes:summary>
@@ -28872,10 +28910,14 @@ Foto: Anton Mutt / 1950-ndad.</itunes:summary>
       <itunes:explicit>no</itunes:explicit>
     </item>
     <item>
-      <title>KUULDEMÄNG. Mikumärdi</title>
-      <itunes:title>KUULDEMÄNG. Mikumärdi</itunes:title>
-      <description>Kuuldemäng "Mikumärdi". Autor Hugo Raudsepp. Lavastaja Kaarel Ird, näitejuht raadios Enn Toona. Osades Vanemuise teatri näitlejad: Ants Lauter (Jaak Jooram, Mikumärdi peremees); Virve Kiple (Maret, peretütar); Lembit Mägedi (Enn, perepoeg); Voldemar Paavel (Jüri Tomusk, pops); Elsa Ratassepp (Elts, tema naine); Johannes Saar (Juhan, nende poeg); Endla Hermann (Mimm Soekarask, lesk); Heli Viisimaa (Silvia, tema tütar); Benno Mikkal (Aadam Seeliohv, talumajanduse nõuandja); Mikumärdi teenijad: Aleksander Laar (Ants), Hilda Sooper (Maie), Marta Tarto (Emsi). Eetris 03.10.1957. Ümbervõte lintidelt AS-521 (1-6) Priit Kuulberg jaanuar 2020.</description>
-      <itunes:summary>Kuuldemäng "Mikumärdi". Autor Hugo Raudsepp. Lavastaja Kaarel Ird, näitejuht raadios Enn Toona. Osades Vanemuise teatri näitlejad: Ants Lauter (Jaak Jooram, Mikumärdi peremees); Virve Kiple (Maret, peretütar); Lembit Mägedi (Enn, perepoeg); Voldemar Paavel (Jüri Tomusk, pops); Elsa Ratassepp (Elts, tema naine); Johannes Saar (Juhan, nende poeg); Endla Hermann (Mimm Soekarask, lesk); Heli Viisimaa (Silvia, tema tütar); Benno Mikkal (Aadam Seeliohv, talumajanduse nõuandja); Mikumärdi teenijad: Aleksander Laar (Ants), Hilda Sooper (Maie), Marta Tarto (Emsi). Eetris 03.10.1957. Ümbervõte lintidelt AS-521 (1-6) Priit Kuulberg jaanuar 2020.</itunes:summary>
+      <title>KUULDEMÄNG. Hugo Raudsepp. Mikumärdi</title>
+      <itunes:title>KUULDEMÄNG. Hugo Raudsepp. Mikumärdi</itunes:title>
+      <description>Kuuldemäng "Mikumärdi". Autor Hugo Raudsepp. Kaarel Irdi Vanemuise teatri lavastuse põhjal. 
+„Mikumärdi“ aastast 1929 on olnud üks publikumenukamaid komöödiaid, kus värvikad karakterid, teemaks parasjagu poliitikat ja ilmatu palju armastust. Mõnedki ütlused sellest tekstist on käibele läinud, iseäranis sulase Antsu avaldus tema haledast ja pehmest südamest, mis mitte ei kannata, kui teisel inimesel hästi läheb, siis lõikab nagu kreissaega hingest läbi!
+Näitejuht raadios Enn Toona. Osades Vanemuise teatri näitlejad: Ants Lauter (Jaak Jooram, Mikumärdi peremees); Virve Kiple (Maret, peretütar); Lembit Mägedi (Enn, perepoeg); Voldemar Paavel (Jüri Tomusk, pops); Elsa Ratassepp (Elts, tema naine); Johannes Saar (Juhan, nende poeg); Endla Hermann (Mimm Soekarask, lesk); Heli Viisimaa (Silvia, tema tütar); Benno Mikkal (Aadam Seeliohv, talumajanduse nõuandja); Mikumärdi teenijad: Aleksander Laar (Ants), Hilda Sooper (Maie), Marta Tarto (Emsi). Eetris 03.10.1957. Ümbervõte lintidelt AS-521 (1-6) Priit Kuulberg jaanuar 2020.</description>
+      <itunes:summary>Kuuldemäng "Mikumärdi". Autor Hugo Raudsepp. Kaarel Irdi Vanemuise teatri lavastuse põhjal. 
+„Mikumärdi“ aastast 1929 on olnud üks publikumenukamaid komöödiaid, kus värvikad karakterid, teemaks parasjagu poliitikat ja ilmatu palju armastust. Mõnedki ütlused sellest tekstist on käibele läinud, iseäranis sulase Antsu avaldus tema haledast ja pehmest südamest, mis mitte ei kannata, kui teisel inimesel hästi läheb, siis lõikab nagu kreissaega hingest läbi!
+Näitejuht raadios Enn Toona. Osades Vanemuise teatri näitlejad: Ants Lauter (Jaak Jooram, Mikumärdi peremees); Virve Kiple (Maret, peretütar); Lembit Mägedi (Enn, perepoeg); Voldemar Paavel (Jüri Tomusk, pops); Elsa Ratassepp (Elts, tema naine); Johannes Saar (Juhan, nende poeg); Endla Hermann (Mimm Soekarask, lesk); Heli Viisimaa (Silvia, tema tütar); Benno Mikkal (Aadam Seeliohv, talumajanduse nõuandja); Mikumärdi teenijad: Aleksander Laar (Ants), Hilda Sooper (Maie), Marta Tarto (Emsi). Eetris 03.10.1957. Ümbervõte lintidelt AS-521 (1-6) Priit Kuulberg jaanuar 2020.</itunes:summary>
       <pubDate>Thu, 03 Oct 1957 00:00:00 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-mikumardi</link>
       <guid isPermaLink="false">kuuldemang-mikumardi</guid>
@@ -29480,42 +29522,18 @@ Foto: Priit Mürk / ERR</itunes:summary>
       <itunes:explicit>no</itunes:explicit>
     </item>
     <item>
-      <title>KUULDEMÄNG. Kummitused 01</title>
-      <itunes:title>KUULDEMÄNG. Kummitused 01</itunes:title>
-      <description>Kuuldemäng "Kummitused" 01. Autor Henrik Ibsen. 
-"Kummitused" on Ibsenile iseloomuliku psühholoogilise läbinägelikkuse ja vaimuka halastamatusega loodud lugu mineviku varjudest. Teadagi: vanemate patud nuheldakse laste kätte. 
-Näitleja Heino Mandri töötas pärast Nõukogude Vene vangilaagrist vabanemist, aastatel 1954 – 1958 Viljandi Ugalas. Üks tema suurrolle seal oli Osvald Henrik Ibseni draamas "Kummitused", lavastaja Karl Ader. Lavastusest on jäädvustatud ka kuuldemänguversioon. 
-Režissöör Enn Toona. Toimetaja Vilma Jürisalu. 
-Osades Viljandi teatri Ugala näitlejad: 
-Leida Aru (Proua Helene Alving, kapten ja kammerhärra Alvingi lesk); Heino Mandri (Osvald Alving, tema poeg, maalikunstnik); Eero Neemre (Pastor Manders); Voldemar Alev (Tisler Engstrand); Reet Leissar (Regine Engstrand, elab proua Alvingi majas); Voldemar Urbel (Hääled). Jutustaja: Karl Ader. 
-Saates 30.08.1956. Ümbervõte lintidelt S-812 (1-8) Priit Kuulberg aprill 2011.</description>
-      <itunes:summary>Kuuldemäng "Kummitused" 01. Autor Henrik Ibsen. 
-"Kummitused" on Ibsenile iseloomuliku psühholoogilise läbinägelikkuse ja vaimuka halastamatusega loodud lugu mineviku varjudest. Teadagi: vanemate patud nuheldakse laste kätte. 
-Näitleja Heino Mandri töötas pärast Nõukogude Vene vangilaagrist vabanemist, aastatel 1954 – 1958 Viljandi Ugalas. Üks tema suurrolle seal oli Osvald Henrik Ibseni draamas "Kummitused", lavastaja Karl Ader. Lavastusest on jäädvustatud ka kuuldemänguversioon. 
-Režissöör Enn Toona. Toimetaja Vilma Jürisalu. 
-Osades Viljandi teatri Ugala näitlejad: 
-Leida Aru (Proua Helene Alving, kapten ja kammerhärra Alvingi lesk); Heino Mandri (Osvald Alving, tema poeg, maalikunstnik); Eero Neemre (Pastor Manders); Voldemar Alev (Tisler Engstrand); Reet Leissar (Regine Engstrand, elab proua Alvingi majas); Voldemar Urbel (Hääled). Jutustaja: Karl Ader. 
-Saates 30.08.1956. Ümbervõte lintidelt S-812 (1-8) Priit Kuulberg aprill 2011.</itunes:summary>
-      <pubDate>Thu, 30 Aug 1956 00:00:00 -0000</pubDate>
-      <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kuuldemang-kummitused-01</link>
-      <guid isPermaLink="false">kuuldemang-kuuldemang-kummitused-01</guid>
-      <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-kuuldemang-kummitused-01" type="audio/x-m4a" length="30083943" />
-      <itunes:image href="https://arhiiv-images.err.ee/thumbnails/2022/502hae6b_thumb.jpg" />
-      <itunes:explicit>no</itunes:explicit>
-    </item>
-    <item>
-      <title>KUULDEMÄNG. Kummitused 02</title>
-      <itunes:title>KUULDEMÄNG. Kummitused 02</itunes:title>
+      <title>KUULDEMÄNG. Henrik Ibsen. Kummitused 02</title>
+      <itunes:title>KUULDEMÄNG. Henrik Ibsen. Kummitused 02</itunes:title>
       <description>Kuuldemäng "Kummitused" 02. Autor Henrik Ibsen. 
 "Kummitused" on Ibsenile iseloomuliku psühholoogilise läbinägelikkuse ja vaimuka halastamatusega loodud lugu mineviku varjudest. Teadagi: vanemate patud nuheldakse laste kätte. 
-Näitleja Heino Mandri töötas pärast Nõukogude Vene vangilaagrist vabanemist, aastatel 1954 – 1958 Viljandi Ugalas. Üks tema suurrolle seal oli Osvald Henrik Ibseni draamas "Kummitused", lavastaja Karl Ader. Lavastusest on jäädvustatud ka kuuldemänguversioon. 
+Henrik Ibseni draama "Kummitused" lavastaja Karl Ader Ugala teatris. Lavastusest on jäädvustatud ka kuuldemänguversioon. 
 Režissöör Enn Toona. Toimetaja Vilma Jürisalu. 
 Osades Viljandi teatri Ugala näitlejad: 
 Leida Aru (Proua Helene Alving, kapten ja kammerhärra Alvingi lesk); Heino Mandri (Osvald Alving, tema poeg, maalikunstnik); Eero Neemre (Pastor Manders); Voldemar Alev (Tisler Engstrand); Reet Leissar (Regine Engstrand, elab proua Alvingi majas); Voldemar Urbel (Hääled). Jutustaja: Karl Ader. 
 Saates 30.08.1956. Ümbervõte lintidelt S-812 (1-8) Priit Kuulberg aprill 2011.</description>
       <itunes:summary>Kuuldemäng "Kummitused" 02. Autor Henrik Ibsen. 
 "Kummitused" on Ibsenile iseloomuliku psühholoogilise läbinägelikkuse ja vaimuka halastamatusega loodud lugu mineviku varjudest. Teadagi: vanemate patud nuheldakse laste kätte. 
-Näitleja Heino Mandri töötas pärast Nõukogude Vene vangilaagrist vabanemist, aastatel 1954 – 1958 Viljandi Ugalas. Üks tema suurrolle seal oli Osvald Henrik Ibseni draamas "Kummitused", lavastaja Karl Ader. Lavastusest on jäädvustatud ka kuuldemänguversioon. 
+Henrik Ibseni draama "Kummitused" lavastaja Karl Ader Ugala teatris. Lavastusest on jäädvustatud ka kuuldemänguversioon. 
 Režissöör Enn Toona. Toimetaja Vilma Jürisalu. 
 Osades Viljandi teatri Ugala näitlejad: 
 Leida Aru (Proua Helene Alving, kapten ja kammerhärra Alvingi lesk); Heino Mandri (Osvald Alving, tema poeg, maalikunstnik); Eero Neemre (Pastor Manders); Voldemar Alev (Tisler Engstrand); Reet Leissar (Regine Engstrand, elab proua Alvingi majas); Voldemar Urbel (Hääled). Jutustaja: Karl Ader. 
@@ -29524,6 +29542,30 @@ Saates 30.08.1956. Ümbervõte lintidelt S-812 (1-8) Priit Kuulberg aprill 2011.
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kuuldemang-kummitused-02</link>
       <guid isPermaLink="false">kuuldemang-kuuldemang-kummitused-02</guid>
       <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-kuuldemang-kummitused-02" type="audio/x-m4a" length="36297124" />
+      <itunes:image href="https://arhiiv-images.err.ee/thumbnails/2022/502hae6b_thumb.jpg" />
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+      <title>KUULDEMÄNG. Henrik Ibsen. Kummitused 01</title>
+      <itunes:title>KUULDEMÄNG. Henrik Ibsen. Kummitused 01</itunes:title>
+      <description>Kuuldemäng "Kummitused" 01. Autor Henrik Ibsen. 
+"Kummitused" on Ibsenile iseloomuliku psühholoogilise läbinägelikkuse ja vaimuka halastamatusega loodud lugu mineviku varjudest. Teadagi: vanemate patud nuheldakse laste kätte. 
+Näitleja Heino Mandri töötas pärast Nõukogude Vene vangilaagrist vabanemist, aastatel 1954 – 1958 Viljandi Ugalas. Üks tema suurrolle seal oli Osvald Ibseni draamas "Kummitused", lavastaja Karl Ader. Lavastusest on jäädvustatud ka kuuldemänguversioon. 
+Režissöör Enn Toona. Toimetaja Vilma Jürisalu. 
+Osades Viljandi teatri Ugala näitlejad: 
+Leida Aru (Proua Helene Alving, kapten ja kammerhärra Alvingi lesk); Heino Mandri (Osvald Alving, tema poeg, maalikunstnik); Eero Neemre (Pastor Manders); Voldemar Alev (Tisler Engstrand); Reet Leissar (Regine Engstrand, elab proua Alvingi majas); Voldemar Urbel (Hääled). Jutustaja: Karl Ader. 
+Saates 30.08.1956. Ümbervõte lintidelt S-812 (1-8) Priit Kuulberg aprill 2011.</description>
+      <itunes:summary>Kuuldemäng "Kummitused" 01. Autor Henrik Ibsen. 
+"Kummitused" on Ibsenile iseloomuliku psühholoogilise läbinägelikkuse ja vaimuka halastamatusega loodud lugu mineviku varjudest. Teadagi: vanemate patud nuheldakse laste kätte. 
+Näitleja Heino Mandri töötas pärast Nõukogude Vene vangilaagrist vabanemist, aastatel 1954 – 1958 Viljandi Ugalas. Üks tema suurrolle seal oli Osvald Ibseni draamas "Kummitused", lavastaja Karl Ader. Lavastusest on jäädvustatud ka kuuldemänguversioon. 
+Režissöör Enn Toona. Toimetaja Vilma Jürisalu. 
+Osades Viljandi teatri Ugala näitlejad: 
+Leida Aru (Proua Helene Alving, kapten ja kammerhärra Alvingi lesk); Heino Mandri (Osvald Alving, tema poeg, maalikunstnik); Eero Neemre (Pastor Manders); Voldemar Alev (Tisler Engstrand); Reet Leissar (Regine Engstrand, elab proua Alvingi majas); Voldemar Urbel (Hääled). Jutustaja: Karl Ader. 
+Saates 30.08.1956. Ümbervõte lintidelt S-812 (1-8) Priit Kuulberg aprill 2011.</itunes:summary>
+      <pubDate>Thu, 30 Aug 1956 00:00:00 -0000</pubDate>
+      <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kuuldemang-kummitused-01</link>
+      <guid isPermaLink="false">kuuldemang-kuuldemang-kummitused-01</guid>
+      <enclosure url="https://arhiiv.err.ee/api/v1/audioDownload/kuuldemang-kuuldemang-kummitused-01" type="audio/x-m4a" length="30083943" />
       <itunes:image href="https://arhiiv-images.err.ee/thumbnails/2022/502hae6b_thumb.jpg" />
       <itunes:explicit>no</itunes:explicit>
     </item>
@@ -30096,10 +30138,14 @@ Foto: Priit Mürk / ERR</itunes:summary>
       <itunes:explicit>no</itunes:explicit>
     </item>
     <item>
-      <title>KUULDEMÄNG. Kuningal on külm</title>
-      <itunes:title>KUULDEMÄNG. Kuningal on külm</itunes:title>
-      <description>Kuuldemäng "Kuningal on külm". Autor Anton Hansen Tammsaare. Raadiole seadnud Voldemar Panso. Muusika Harri Otsa. Režissöör Kaarel Toom. Helirežissöör Eero Sepling. Helioperaator Mai Sepling. Osades V. Kingissepa nim Akadeemilise Draamateatri näitlejad: Voldemar Panso (Jutustaja); Arno Suurorg (Kuningas); Jüri Järvet (Narr Joosep); Olev Eskola (Noorteener Mathias); Voldemar Alev (Väeülem); Tõnis Kask (Kirjaülem); Arvo Kruusement (Siseülem); Erich Jaansoo (Väeülem); Kaarel Toom (Varaülem); Rudolf Nuude (Hüveülem); Eduard Tinn (Ülempreester); Ilmar Tammur (Karlo); Ellen Liiger (Angela); Lisl Lindau (Ema); Ruut Tarmo (Isa). CD1 - 1:04:51, CD2 - 19:28. Eetris 29.09.1955.</description>
-      <itunes:summary>Kuuldemäng "Kuningal on külm". Autor Anton Hansen Tammsaare. Raadiole seadnud Voldemar Panso. Muusika Harri Otsa. Režissöör Kaarel Toom. Helirežissöör Eero Sepling. Helioperaator Mai Sepling. Osades V. Kingissepa nim Akadeemilise Draamateatri näitlejad: Voldemar Panso (Jutustaja); Arno Suurorg (Kuningas); Jüri Järvet (Narr Joosep); Olev Eskola (Noorteener Mathias); Voldemar Alev (Väeülem); Tõnis Kask (Kirjaülem); Arvo Kruusement (Siseülem); Erich Jaansoo (Väeülem); Kaarel Toom (Varaülem); Rudolf Nuude (Hüveülem); Eduard Tinn (Ülempreester); Ilmar Tammur (Karlo); Ellen Liiger (Angela); Lisl Lindau (Ema); Ruut Tarmo (Isa). CD1 - 1:04:51, CD2 - 19:28. Eetris 29.09.1955.</itunes:summary>
+      <title>KUULDEMÄNG. A. H. Tammsaare. Kuningal on külm</title>
+      <itunes:title>KUULDEMÄNG. A. H. Tammsaare. Kuningal on külm</itunes:title>
+      <description>Kuuldemäng "Kuningal on külm". Anton Hansen Tammsaare 1936. aasta satiirilisest näidendist raadiole seadnud Voldemar Panso, Draamateatri lavastuse põhjal. 
+Allegooria külmetavast kuningast ja tema alamatest; nutikast narrist, kes soovitab kuninga soojendajaks naist, kes mehest ei tea. Poliitikud jagelevad võimu pärast ja rahvamassi ajab ärevile kahe peaga vasika sündimine. 
+Muusika Harri Otsa. Režissöör Kaarel Toom. Helirežissöör Eero Sepling. Helioperaator Mai Sepling. Osades V. Kingissepa nim Akadeemilise Draamateatri näitlejad: Voldemar Panso (Jutustaja); Arno Suurorg (Kuningas); Jüri Järvet (Narr Joosep); Olev Eskola (Noorteener Mathias); Voldemar Alev (Väeülem); Tõnis Kask (Kirjaülem); Arvo Kruusement (Siseülem); Erich Jaansoo (Väeülem); Kaarel Toom (Varaülem); Rudolf Nuude (Hüveülem); Eduard Tinn (Ülempreester); Ilmar Tammur (Karlo); Ellen Liiger (Angela); Lisl Lindau (Ema); Ruut Tarmo (Isa). CD1 - 1:04:51, CD2 - 19:28. Eetris 29.09.1955.</description>
+      <itunes:summary>Kuuldemäng "Kuningal on külm". Anton Hansen Tammsaare 1936. aasta satiirilisest näidendist raadiole seadnud Voldemar Panso, Draamateatri lavastuse põhjal. 
+Allegooria külmetavast kuningast ja tema alamatest; nutikast narrist, kes soovitab kuninga soojendajaks naist, kes mehest ei tea. Poliitikud jagelevad võimu pärast ja rahvamassi ajab ärevile kahe peaga vasika sündimine. 
+Muusika Harri Otsa. Režissöör Kaarel Toom. Helirežissöör Eero Sepling. Helioperaator Mai Sepling. Osades V. Kingissepa nim Akadeemilise Draamateatri näitlejad: Voldemar Panso (Jutustaja); Arno Suurorg (Kuningas); Jüri Järvet (Narr Joosep); Olev Eskola (Noorteener Mathias); Voldemar Alev (Väeülem); Tõnis Kask (Kirjaülem); Arvo Kruusement (Siseülem); Erich Jaansoo (Väeülem); Kaarel Toom (Varaülem); Rudolf Nuude (Hüveülem); Eduard Tinn (Ülempreester); Ilmar Tammur (Karlo); Ellen Liiger (Angela); Lisl Lindau (Ema); Ruut Tarmo (Isa). CD1 - 1:04:51, CD2 - 19:28. Eetris 29.09.1955.</itunes:summary>
       <pubDate>Thu, 29 Sep 1955 00:00:00 -0000</pubDate>
       <link>https://arhiiv.err.ee/audio/vaata/kuuldemang-kuuldemang-kuningal-on-kulm</link>
       <guid isPermaLink="false">kuuldemang-kuuldemang-kuningal-on-kulm</guid>
